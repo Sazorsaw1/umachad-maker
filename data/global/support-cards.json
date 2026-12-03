@@ -1,0 +1,1823 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-03",
+  "schemaVersion": 1,
+  "supportCards": [
+    {
+      "id": "daiwa-scarlet-nothing-hard-work-can-t-solve",
+      "nameEn": "Daiwa Scarlet",
+      "titleEn": "Nothing Hard Work Can't Solve!",
+      "nameJp": "ダイワスカーレット",
+      "titleJp": "努力は裏切らない！",
+      "characterId": "daiwa-scarlet",
+      "rarity": "SR",
+      "type": "wit",
+      "globalRelease": "2025-06-26",
+      "supportId": 20002,
+      "charId": 1009,
+      "effects": {
+        "friendshipBonus": 30,
+        "motivationBonus": 55,
+        "witBonus": 1,
+        "initialBond": 40,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "hintLevels": 2,
+        "hintFrequency": 30,
+        "specialtyPriority": 50,
+        "witFriendshipRecovery": 4
+      },
+      "hintSkillIds": [
+        "200282",
+        "200572",
+        "200582",
+        "200712",
+        "200722",
+        "201052"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20002-daiwa-scarlet",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20002-daiwa-scarlet"
+      ]
+    },
+    {
+      "id": "hishi-amazon-reach-the-top",
+      "nameEn": "Hishi Amazon",
+      "titleEn": "Reach the Top!",
+      "nameJp": "ヒシアマゾン",
+      "titleJp": "テッペンに立て！",
+      "characterId": null,
+      "rarity": "SR",
+      "type": "power",
+      "globalRelease": "2025-06-26",
+      "supportId": 20003,
+      "charId": 1012,
+      "effects": {
+        "friendshipBonus": 43,
+        "motivationBonus": 40,
+        "staminaBonus": 1,
+        "initialBond": 25,
+        "raceBonus": 10,
+        "fanBonus": 15,
+        "specialtyPriority": 50
+      },
+      "hintSkillIds": [
+        "200562",
+        "200642",
+        "201452",
+        "201532",
+        "201552"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20003-hishi-amazon",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20003-hishi-amazon"
+      ]
+    },
+    {
+      "id": "air-groove-nothing-escapes-the-vice-prez",
+      "nameEn": "Air Groove",
+      "titleEn": "Nothing Escapes the Vice Prez",
+      "nameJp": "エアグルーヴ",
+      "titleJp": "副会長の一刺し",
+      "characterId": "air-groove",
+      "rarity": "SR",
+      "type": "guts",
+      "globalRelease": "2025-06-26",
+      "supportId": 20004,
+      "charId": 1018,
+      "effects": {
+        "friendshipBonus": 20,
+        "motivationBonus": 45,
+        "gutsBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 30,
+        "raceBonus": 10,
+        "fanBonus": 15,
+        "hintLevels": 2,
+        "hintFrequency": 40,
+        "specialtyPriority": 60
+      },
+      "hintSkillIds": [
+        "200472",
+        "200722",
+        "200931",
+        "200941",
+        "201102",
+        "201601"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20004-air-groove",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20004-air-groove"
+      ]
+    },
+    {
+      "id": "mayano-top-gun-cute-cute",
+      "nameEn": "Mayano Top Gun",
+      "titleEn": "Cute + Cute = ?",
+      "nameJp": "マヤノトップガン",
+      "titleJp": "カワイイ＋カワイイは～？",
+      "characterId": "mayano-top-gun",
+      "rarity": "SR",
+      "type": "stamina",
+      "globalRelease": "2025-06-26",
+      "supportId": 20007,
+      "charId": 1024,
+      "effects": {
+        "friendshipBonus": 37.5,
+        "motivationBonus": 20,
+        "trainingEffectiveness": 10,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "specialtyPriority": 55,
+        "skillPointBonus": 1
+      },
+      "hintSkillIds": [
+        "200142",
+        "200332",
+        "200362",
+        "200382",
+        "200492",
+        "200502"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20007-mayano-top-gun",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20007-mayano-top-gun"
+      ]
+    },
+    {
+      "id": "matikanefukukitaru-fate-s-forecast",
+      "nameEn": "Matikanefukukitaru",
+      "titleEn": "Fate's Forecast",
+      "nameJp": "マチカネフクキタル",
+      "titleJp": "運の行方",
+      "characterId": null,
+      "rarity": "SR",
+      "type": "wit",
+      "globalRelease": "2025-06-26",
+      "supportId": 20016,
+      "charId": 1056,
+      "effects": {
+        "friendshipBonus": 32,
+        "motivationBonus": 50,
+        "witBonus": 1,
+        "trainingEffectiveness": 5,
+        "initialBond": 40,
+        "hintLevels": 2,
+        "hintFrequency": 40,
+        "specialtyPriority": 35,
+        "witFriendshipRecovery": 4
+      },
+      "hintSkillIds": [
+        "200092",
+        "200482",
+        "200781",
+        "201392",
+        "201422",
+        "201562",
+        "201571"
+      ],
+      "scenarioLinkIds": [
+        "unity-cup"
+      ],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20016-matikanefukukitaru",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20016-matikanefukukitaru"
+      ]
+    },
+    {
+      "id": "aoi-kiryuin-trainers-teamwork",
+      "nameEn": "Aoi Kiryuin",
+      "titleEn": "Trainers' Teamwork",
+      "nameJp": "桐生院葵",
+      "titleJp": "共に同じ道を！",
+      "characterId": null,
+      "rarity": "SR",
+      "type": "friend",
+      "globalRelease": "2025-06-26",
+      "supportId": 20021,
+      "charId": 9004,
+      "effects": {
+        "trainingEffectiveness": 5,
+        "initialBond": 25,
+        "failureProtection": 37.5,
+        "energyCostReduction": 26
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [
+        "ura-finale"
+      ],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20021-aoi-kiryuin",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20021-aoi-kiryuin"
+      ]
+    },
+    {
+      "id": "sweep-tosho-lamplit-training-of-a-witch-to-be",
+      "nameEn": "Sweep Tosho",
+      "titleEn": "Lamplit Training of a Witch-to-Be",
+      "nameJp": "スイープトウショウ",
+      "titleJp": "見習い魔女と長い夜",
+      "characterId": null,
+      "rarity": "SR",
+      "type": "speed",
+      "globalRelease": "2025-06-26",
+      "supportId": 20023,
+      "charId": 1044,
+      "effects": {
+        "friendshipBonus": 30,
+        "motivationBonus": 40,
+        "trainingEffectiveness": 10,
+        "initialBond": 25,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "specialtyPriority": 50,
+        "skillPointBonus": 1,
+        "hintFrequency": 20
+      },
+      "hintSkillIds": [
+        "200452",
+        "200771",
+        "200781",
+        "201162",
+        "201472",
+        "201482",
+        "201651"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20023-sweep-tosho",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20023-sweep-tosho"
+      ]
+    },
+    {
+      "id": "zenno-rob-roy-the-perfect-book-for-you",
+      "nameEn": "Zenno Rob Roy",
+      "titleEn": "The Perfect Book for You",
+      "nameJp": "ゼンノロブロイ",
+      "titleJp": "おすすめ本、あります！",
+      "characterId": null,
+      "rarity": "SR",
+      "type": "stamina",
+      "globalRelease": "2025-08-03",
+      "supportId": 20028,
+      "charId": 1047,
+      "effects": {
+        "friendshipBonus": 32,
+        "motivationBonus": 40,
+        "staminaBonus": 1,
+        "trainingEffectiveness": 5,
+        "initialBond": 20,
+        "hintLevels": 3,
+        "hintFrequency": 50,
+        "specialtyPriority": 60
+      },
+      "hintSkillIds": [
+        "200362",
+        "200452",
+        "200492",
+        "200502",
+        "201332",
+        "201432",
+        "201532",
+        "201542"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20028-zenno-rob-roy",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20028-zenno-rob-roy"
+      ]
+    },
+    {
+      "id": "seeking-the-pearl-the-world-s-my-oyster",
+      "nameEn": "Seeking the Pearl",
+      "titleEn": "The World's My Oyster",
+      "nameJp": "シーキングザパール",
+      "titleJp": "世界の真珠、その名は",
+      "characterId": null,
+      "rarity": "SR",
+      "type": "guts",
+      "globalRelease": "2025-08-20",
+      "supportId": 20029,
+      "charId": 1042,
+      "effects": {
+        "friendshipBonus": 43,
+        "motivationBonus": 40,
+        "initialBond": 40,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "hintLevels": 2,
+        "hintFrequency": 30,
+        "specialtyPriority": 50,
+        "skillPointBonus": 1
+      },
+      "hintSkillIds": [
+        "200152",
+        "200472",
+        "200652",
+        "200692",
+        "200962",
+        "201072"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20029-seeking-the-pearl",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20029-seeking-the-pearl"
+      ]
+    },
+    {
+      "id": "sakura-bakushin-o-the-perfect-morning-greeting",
+      "nameEn": "Sakura Bakushin O",
+      "titleEn": "The Perfect Morning Greeting!",
+      "nameJp": "サクラバクシンオー",
+      "titleJp": "響け！模範的あいさつ！",
+      "characterId": null,
+      "rarity": "SR",
+      "type": "power",
+      "globalRelease": "2026-03-12",
+      "supportId": 20042,
+      "charId": 1041,
+      "effects": {
+        "friendshipBonus": 32,
+        "powerBonus": 1,
+        "trainingEffectiveness": 5,
+        "initialBond": 20,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 70
+      },
+      "hintSkillIds": [
+        "200652",
+        "200791",
+        "200841",
+        "200962",
+        "200972",
+        "200982",
+        "200992",
+        "201012"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20042-sakura-bakushin-o",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20042-sakura-bakushin-o"
+      ]
+    },
+    {
+      "id": "curren-chan-cozy-cute-memory",
+      "nameEn": "Curren Chan",
+      "titleEn": "Cozy Cute Memory ♪",
+      "nameJp": "カレンチャン",
+      "titleJp": "ほっと♪きゅーとメモリー",
+      "characterId": null,
+      "rarity": "SR",
+      "type": "speed",
+      "globalRelease": "2026-03-22",
+      "supportId": 20044,
+      "charId": 1038,
+      "effects": {
+        "friendshipBonus": 32,
+        "speedBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 30,
+        "hintLevels": 2,
+        "hintFrequency": 30,
+        "specialtyPriority": 65,
+        "raceBonus": 5
+      },
+      "hintSkillIds": [
+        "200652",
+        "200911",
+        "200962",
+        "201002",
+        "201372"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 45,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/20044-curren-chan",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/20044-curren-chan"
+      ]
+    },
+    {
+      "id": "silence-suzuka-beyond-this-shining-moment",
+      "nameEn": "Silence Suzuka",
+      "titleEn": "Beyond This Shining Moment",
+      "nameJp": "サイレンススズカ",
+      "titleJp": "輝く景色の、その先に",
+      "characterId": "silence-suzuka",
+      "rarity": "SSR",
+      "type": "speed",
+      "globalRelease": "2025-06-26",
+      "supportId": 30002,
+      "charId": 1002,
+      "effects": {
+        "friendshipBonus": 35,
+        "motivationBonus": 55,
+        "initialBond": 25,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "specialtyPriority": 65,
+        "skillPointBonus": 1,
+        "hintFrequency": 20
+      },
+      "hintSkillIds": [
+        "200432",
+        "200532",
+        "200542",
+        "200552",
+        "200712",
+        "201242",
+        "201252",
+        "201522",
+        "201272"
+      ],
+      "scenarioLinkIds": [
+        "grand-concert"
+      ],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30002-silence-suzuka",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30002-silence-suzuka"
+      ]
+    },
+    {
+      "id": "vodka-wild-rider",
+      "nameEn": "Vodka",
+      "titleEn": "Wild Rider",
+      "nameJp": "ウオッカ",
+      "titleJp": "ロード・オブ・ウオッカ",
+      "characterId": "vodka",
+      "rarity": "SSR",
+      "type": "power",
+      "globalRelease": "2025-06-26",
+      "supportId": 30005,
+      "charId": 1008,
+      "effects": {
+        "friendshipBonus": 48.5,
+        "motivationBonus": 40,
+        "powerBonus": 1,
+        "initialBond": 25,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "hintLevels": 3,
+        "hintFrequency": 40,
+        "specialtyPriority": 85
+      },
+      "hintSkillIds": [
+        "200032",
+        "200362",
+        "200372",
+        "200382",
+        "200512",
+        "200602",
+        "200702",
+        "201032",
+        "201102"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30005-vodka",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30005-vodka"
+      ]
+    },
+    {
+      "id": "grass-wonder-fairest-fleur",
+      "nameEn": "Grass Wonder",
+      "titleEn": "Fairest Fleur",
+      "nameJp": "グラスワンダー",
+      "titleJp": "千紫万紅にまぎれぬ一凛",
+      "characterId": "grass-wonder",
+      "rarity": "SSR",
+      "type": "guts",
+      "globalRelease": "2025-06-26",
+      "supportId": 30006,
+      "charId": 1011,
+      "effects": {
+        "friendshipBonus": 35,
+        "motivationBonus": 55,
+        "gutsBonus": 1,
+        "initialBond": 40,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "specialtyPriority": 65
+      },
+      "hintSkillIds": [
+        "200042",
+        "200282",
+        "200512",
+        "200592",
+        "200602",
+        "200702",
+        "200871",
+        "201152"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30006-grass-wonder",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30006-grass-wonder"
+      ]
+    },
+    {
+      "id": "el-condor-pasa-champion-s-passion",
+      "nameEn": "El Condor Pasa",
+      "titleEn": "Champion's Passion",
+      "nameJp": "エルコンドルパサー",
+      "titleJp": "パッションチャンピオーナ！",
+      "characterId": "el-condor-pasa",
+      "rarity": "SSR",
+      "type": "power",
+      "globalRelease": "2025-06-26",
+      "supportId": 30007,
+      "charId": 1014,
+      "effects": {
+        "friendshipBonus": 32,
+        "motivationBonus": 40,
+        "powerBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 25,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 70
+      },
+      "hintSkillIds": [
+        "200132",
+        "200212",
+        "200582",
+        "200722",
+        "201102",
+        "201122",
+        "201312"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30007-el-condor-pasa",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30007-el-condor-pasa"
+      ]
+    },
+    {
+      "id": "seiun-sky-foolproof-plan",
+      "nameEn": "Seiun Sky",
+      "titleEn": "Foolproof Plan",
+      "nameJp": "セイウンスカイ",
+      "titleJp": "待望の大謀",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "stamina",
+      "globalRelease": "2025-06-26",
+      "supportId": 30008,
+      "charId": 1020,
+      "effects": {
+        "friendshipBonus": 35,
+        "motivationBonus": 55,
+        "staminaBonus": 1,
+        "initialBond": 25,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "hintLevels": 3,
+        "hintFrequency": 40,
+        "specialtyPriority": 85
+      },
+      "hintSkillIds": [
+        "200252",
+        "200302",
+        "200771",
+        "200811",
+        "200881",
+        "201611"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30008-seiun-sky",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30008-seiun-sky"
+      ]
+    },
+    {
+      "id": "fine-motion-wave-of-gratitude",
+      "nameEn": "Fine Motion",
+      "titleEn": "Wave of Gratitude",
+      "nameJp": "ファインモーション",
+      "titleJp": "感謝は指先まで込めて",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "wit",
+      "globalRelease": "2025-06-26",
+      "supportId": 30010,
+      "charId": 1022,
+      "effects": {
+        "friendshipBonus": 37.5,
+        "motivationBonus": 30,
+        "witBonus": 1,
+        "trainingEffectiveness": 15,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 35,
+        "witFriendshipRecovery": 5,
+        "initialBond": 15
+      },
+      "hintSkillIds": [
+        "200012",
+        "200192",
+        "200262",
+        "200372",
+        "200492"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30010-fine-motion",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30010-fine-motion"
+      ]
+    },
+    {
+      "id": "ines-fujin-watch-my-star-fly",
+      "nameEn": "Ines Fujin",
+      "titleEn": "Watch My Star Fly!",
+      "nameJp": "アイネスフウジン",
+      "titleJp": "飛び出せ、キラメケ",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "guts",
+      "globalRelease": "2025-06-26",
+      "supportId": 30011,
+      "charId": 1031,
+      "effects": {
+        "friendshipBonus": 20,
+        "motivationBonus": 30,
+        "speedBonus": 1,
+        "trainingEffectiveness": 15,
+        "initialBond": 35,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "hintLevels": 3,
+        "hintFrequency": 50,
+        "specialtyPriority": 80
+      },
+      "hintSkillIds": [
+        "200732",
+        "201082",
+        "201282",
+        "201651",
+        "201661"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30011-ines-fujin",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30011-ines-fujin"
+      ]
+    },
+    {
+      "id": "sakura-bakushin-o-eat-fast-yum-fast",
+      "nameEn": "Sakura Bakushin O",
+      "titleEn": "Eat Fast! Yum Fast!",
+      "nameJp": "サクラバクシンオー",
+      "titleJp": "はやい！うまい！はやい！",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "speed",
+      "globalRelease": "2025-06-26",
+      "supportId": 30015,
+      "charId": 1041,
+      "effects": {
+        "friendshipBonus": 32,
+        "motivationBonus": 40,
+        "speedBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 40,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 50
+      },
+      "hintSkillIds": [
+        "200652",
+        "200791",
+        "200841",
+        "200962",
+        "200972",
+        "200982",
+        "200992",
+        "201012"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30015-sakura-bakushin-o",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30015-sakura-bakushin-o"
+      ]
+    },
+    {
+      "id": "super-creek-piece-of-mind",
+      "nameEn": "Super Creek",
+      "titleEn": "Piece of Mind",
+      "nameJp": "スーパークリーク",
+      "titleJp": "一粒の安らぎ",
+      "characterId": "super-creek",
+      "rarity": "SSR",
+      "type": "stamina",
+      "globalRelease": "2025-06-26",
+      "supportId": 30016,
+      "charId": 1045,
+      "effects": {
+        "friendshipBonus": 37.5,
+        "staminaBonus": 1,
+        "trainingEffectiveness": 15,
+        "initialBond": 30,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 55
+      },
+      "hintSkillIds": [
+        "200152",
+        "200352",
+        "200462",
+        "200512",
+        "200881"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30016-super-creek",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30016-super-creek"
+      ]
+    },
+    {
+      "id": "haru-urara-urara-s-day-off",
+      "nameEn": "Haru Urara",
+      "titleEn": "Urara's Day Off!",
+      "nameJp": "ハルウララ",
+      "titleJp": "うらら～な休日",
+      "characterId": "haru-urara",
+      "rarity": "SSR",
+      "type": "guts",
+      "globalRelease": "2025-06-26",
+      "supportId": 30019,
+      "charId": 1052,
+      "effects": {
+        "friendshipBonus": 32,
+        "motivationBonus": 30,
+        "trainingEffectiveness": 15,
+        "raceBonus": 10,
+        "fanBonus": 10,
+        "specialtyPriority": 50,
+        "skillPointBonus": 1
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [
+        "unity-cup"
+      ],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30019-haru-urara",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30019-haru-urara"
+      ]
+    },
+    {
+      "id": "biko-pegasus-double-carrot-punch",
+      "nameEn": "Biko Pegasus",
+      "titleEn": "Double Carrot Punch!",
+      "nameJp": "ビコーペガサス",
+      "titleJp": "必殺！Wキャロットパンチ！",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "speed",
+      "globalRelease": "2025-06-26",
+      "supportId": 30020,
+      "charId": 1054,
+      "effects": {
+        "friendshipBonus": 25,
+        "speedBonus": 1,
+        "trainingEffectiveness": 20,
+        "initialBond": 30,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 55
+      },
+      "hintSkillIds": [
+        "200262",
+        "200662",
+        "200672",
+        "200682",
+        "200702",
+        "201002",
+        "201022"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30020-biko-pegasus",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30020-biko-pegasus"
+      ]
+    },
+    {
+      "id": "tazuna-hayakawa-tracen-reception",
+      "nameEn": "Tazuna Hayakawa",
+      "titleEn": "Tracen Reception",
+      "nameJp": "駿川たづな",
+      "titleJp": "ようこそ、トレセン学園へ！",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "friend",
+      "globalRelease": "2025-06-26",
+      "supportId": 30021,
+      "charId": 9001,
+      "effects": {
+        "trainingEffectiveness": 10,
+        "initialBond": 30,
+        "failureProtection": 43,
+        "energyCostReduction": 31.25
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30021-tazuna-hayakawa",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30021-tazuna-hayakawa"
+      ]
+    },
+    {
+      "id": "mejiro-palmer-go-ahead-and-laugh",
+      "nameEn": "Mejiro Palmer",
+      "titleEn": "Go Ahead and Laugh",
+      "nameJp": "メジロパーマー",
+      "titleJp": "バカと笑え",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "guts",
+      "globalRelease": "2025-07-10",
+      "supportId": 30027,
+      "charId": 1064,
+      "effects": {
+        "friendshipBonus": 35,
+        "motivationBonus": 40,
+        "powerBonus": 1,
+        "initialBond": 25,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "hintLevels": 3,
+        "hintFrequency": 40,
+        "specialtyPriority": 65,
+        "trainingEffectiveness": 5
+      },
+      "hintSkillIds": [
+        "200042",
+        "200052",
+        "200532",
+        "200542",
+        "200871",
+        "201282",
+        "201631"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30027-mejiro-palmer",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30027-mejiro-palmer"
+      ]
+    },
+    {
+      "id": "kitasan-black-fire-at-my-heels",
+      "nameEn": "Kitasan Black",
+      "titleEn": "Fire at My Heels",
+      "nameJp": "キタサンブラック",
+      "titleJp": "迫る熱に押されて",
+      "characterId": "kitasan-black",
+      "rarity": "SSR",
+      "type": "speed",
+      "globalRelease": "2025-07-16",
+      "supportId": 30028,
+      "charId": 1068,
+      "effects": {
+        "friendshipBonus": 25,
+        "motivationBonus": 30,
+        "powerBonus": 1,
+        "trainingEffectiveness": 15,
+        "initialBond": 35,
+        "raceBonus": 5,
+        "fanBonus": 15,
+        "hintLevels": 2,
+        "hintFrequency": 30,
+        "specialtyPriority": 100
+      },
+      "hintSkillIds": [
+        "200332",
+        "200352",
+        "200382",
+        "200432",
+        "200762",
+        "201182",
+        "201242",
+        "201262"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30028-kitasan-black",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30028-kitasan-black"
+      ]
+    },
+    {
+      "id": "satono-diamond-the-will-to-overtake",
+      "nameEn": "Satono Diamond",
+      "titleEn": "The Will to Overtake",
+      "nameJp": "サトノダイヤモンド",
+      "titleJp": "その背中を越えて",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "stamina",
+      "globalRelease": "2025-07-16",
+      "supportId": 30029,
+      "charId": 1067,
+      "effects": {
+        "friendshipBonus": 20,
+        "motivationBonus": 55,
+        "gutsBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 40,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 50
+      },
+      "hintSkillIds": [
+        "200152",
+        "200212",
+        "200841",
+        "201112",
+        "201152",
+        "201422",
+        "201432"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30029-satono-diamond",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30029-satono-diamond"
+      ]
+    },
+    {
+      "id": "matikanetannhauser-just-keep-going",
+      "nameEn": "Matikanetannhauser",
+      "titleEn": "Just Keep Going",
+      "nameJp": "マチカネタンホイザ",
+      "titleJp": "Just keep going.",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "guts",
+      "globalRelease": "2025-07-16",
+      "supportId": 30030,
+      "charId": 1062,
+      "effects": {
+        "friendshipBonus": 37.5,
+        "motivationBonus": 30,
+        "gutsBonus": 1,
+        "trainingEffectiveness": 5,
+        "raceBonus": 5,
+        "fanBonus": 10,
+        "specialtyPriority": 65
+      },
+      "hintSkillIds": [
+        "200442",
+        "200472",
+        "200732",
+        "200742",
+        "201402"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30030-matikanetannhauser",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30030-matikanetannhauser"
+      ]
+    },
+    {
+      "id": "rice-shower-happiness-just-around-the-bend",
+      "nameEn": "Rice Shower",
+      "titleEn": "Happiness Just around the Bend",
+      "nameJp": "ライスシャワー",
+      "titleJp": "幸せは曲がり角の向こう",
+      "characterId": "rice-shower",
+      "rarity": "SSR",
+      "type": "power",
+      "globalRelease": "2025-11-06",
+      "supportId": 30034,
+      "charId": 1030,
+      "effects": {
+        "friendshipBonus": 30,
+        "powerBonus": 1,
+        "trainingEffectiveness": 15,
+        "initialBond": 20,
+        "raceBonus": 5,
+        "fanBonus": 10,
+        "hintLevels": 1,
+        "hintFrequency": 20,
+        "specialtyPriority": 50,
+        "staminaBonus": 1
+      },
+      "hintSkillIds": [
+        "200062",
+        "200272",
+        "200742",
+        "200801",
+        "200861",
+        "200871",
+        "201342",
+        "201372",
+        "201581"
+      ],
+      "scenarioLinkIds": [
+        "unity-cup"
+      ],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30034-rice-shower",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30034-rice-shower"
+      ]
+    },
+    {
+      "id": "riko-kashimoto-planned-perfection",
+      "nameEn": "Riko Kashimoto",
+      "titleEn": "Planned Perfection",
+      "nameJp": "樫本理子",
+      "titleJp": "徹底管理主義",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "friend",
+      "globalRelease": "2025-11-06",
+      "supportId": 30036,
+      "charId": 9006,
+      "effects": {
+        "trainingEffectiveness": 10,
+        "initialBond": 30,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "failureProtection": 32,
+        "energyCostReduction": 20.75
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [
+        "unity-cup"
+      ],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30036-riko-kashimoto",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30036-riko-kashimoto"
+      ]
+    },
+    {
+      "id": "nakayama-festa-43-8-1",
+      "nameEn": "Nakayama Festa",
+      "titleEn": "43, 8, 1",
+      "nameJp": "ナカヤマフェスタ",
+      "titleJp": "43、8、1",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "stamina",
+      "globalRelease": "2025-12-08",
+      "supportId": 30043,
+      "charId": 1049,
+      "effects": {
+        "friendshipBonus": 32,
+        "motivationBonus": 30,
+        "staminaBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 25,
+        "hintLevels": 3,
+        "hintFrequency": 50,
+        "specialtyPriority": 50,
+        "gutsBonus": 1
+      },
+      "hintSkillIds": [
+        "200162",
+        "200302",
+        "200602",
+        "200612",
+        "200732",
+        "201382",
+        "201442",
+        "201562",
+        "201702"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30043-nakayama-festa",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30043-nakayama-festa"
+      ]
+    },
+    {
+      "id": "sweep-tosho-it-s-all-mine",
+      "nameEn": "Sweep Tosho",
+      "titleEn": "It's All Mine!",
+      "nameJp": "スイープトウショウ",
+      "titleJp": "ツメたいヒトリジメ？",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "speed",
+      "globalRelease": "2025-10-14",
+      "supportId": 30045,
+      "charId": 1044,
+      "effects": {
+        "friendshipBonus": 48.5,
+        "motivationBonus": 30,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 65,
+        "skillPointBonus": 1,
+        "speedBonus": 1
+      },
+      "hintSkillIds": [
+        "200452",
+        "200771",
+        "200781",
+        "201162",
+        "201472",
+        "201482",
+        "201651"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30045-sweep-tosho",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30045-sweep-tosho"
+      ]
+    },
+    {
+      "id": "light-hello-from-the-ground-up",
+      "nameEn": "Light Hello",
+      "titleEn": "From the Ground Up",
+      "nameJp": "ライトハロー",
+      "titleJp": "from the GROUND UP",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "friend",
+      "globalRelease": "2026-07-22",
+      "supportId": 30052,
+      "charId": 9008,
+      "effects": {
+        "trainingEffectiveness": 10,
+        "initialBond": 30,
+        "raceBonus": 5,
+        "fanBonus": 10,
+        "failureProtection": 30,
+        "energyCostReduction": 10
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [
+        "grand-concert"
+      ],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30052-light-hello",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30052-light-hello"
+      ]
+    },
+    {
+      "id": "nice-nature-daring-to-dream",
+      "nameEn": "Nice Nature",
+      "titleEn": "Daring to Dream",
+      "nameJp": "ナイスネイチャ",
+      "titleJp": "願いまでは拭わない",
+      "characterId": "nice-nature",
+      "rarity": "SSR",
+      "type": "wit",
+      "globalRelease": "2025-10-30",
+      "supportId": 30054,
+      "charId": 1060,
+      "effects": {
+        "friendshipBonus": 25,
+        "witBonus": 2,
+        "trainingEffectiveness": 15,
+        "initialBond": 20,
+        "raceBonus": 15,
+        "fanBonus": 15,
+        "hintLevels": 1,
+        "hintFrequency": 20,
+        "specialtyPriority": 35,
+        "witFriendshipRecovery": 5
+      },
+      "hintSkillIds": [
+        "200122",
+        "200342",
+        "200442",
+        "200502",
+        "200911",
+        "201162",
+        "201422",
+        "201442"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30054-nice-nature",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30054-nice-nature"
+      ]
+    },
+    {
+      "id": "king-halo-tonight-we-waltz",
+      "nameEn": "King Halo",
+      "titleEn": "Tonight, We Waltz",
+      "nameJp": "キングヘイロー",
+      "titleJp": "今宵、円舞曲にのせて",
+      "characterId": "king-halo",
+      "rarity": "SSR",
+      "type": "power",
+      "globalRelease": "2025-09-21",
+      "supportId": 30056,
+      "charId": 1061,
+      "effects": {
+        "friendshipBonus": 43,
+        "trainingEffectiveness": 10,
+        "powerBonus": 1,
+        "initialBond": 20,
+        "hintLevels": 3,
+        "hintFrequency": 50,
+        "specialtyPriority": 70
+      },
+      "hintSkillIds": [
+        "200152",
+        "200222",
+        "200262",
+        "200352",
+        "200662",
+        "200672"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30056-king-halo",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30056-king-halo"
+      ]
+    },
+    {
+      "id": "tamamo-cross-beware-halloween-night",
+      "nameEn": "Tamamo Cross",
+      "titleEn": "Beware! Halloween Night!",
+      "nameJp": "タマモクロス",
+      "titleJp": "やったれハロウィンナイト！",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "power",
+      "globalRelease": "2025-11-24",
+      "supportId": 30064,
+      "charId": 1021,
+      "effects": {
+        "friendshipBonus": 37.5,
+        "motivationBonus": 60,
+        "staminaBonus": 1,
+        "initialBond": 35,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 65
+      },
+      "hintSkillIds": [
+        "200712",
+        "200811",
+        "200901",
+        "201112",
+        "201132",
+        "201142",
+        "201412"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30064-tamamo-cross",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30064-tamamo-cross"
+      ]
+    },
+    {
+      "id": "zenno-rob-roy-magical-heroine",
+      "nameEn": "Zenno Rob Roy",
+      "titleEn": "Magical Heroine",
+      "nameJp": "ゼンノロブロイ",
+      "titleJp": "魔力授かりし英雄",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "speed",
+      "globalRelease": "2025-11-24",
+      "supportId": 30065,
+      "charId": 1047,
+      "effects": {
+        "friendshipBonus": 32,
+        "motivationBonus": 30,
+        "speedBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 25,
+        "hintLevels": 3,
+        "hintFrequency": 40,
+        "specialtyPriority": 50
+      },
+      "hintSkillIds": [
+        "200362",
+        "200452",
+        "200492",
+        "200502",
+        "201332",
+        "201432",
+        "201532",
+        "201542"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30065-zenno-rob-roy",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30065-zenno-rob-roy"
+      ]
+    },
+    {
+      "id": "the-throne-s-assemblage-esteemed-and-adored",
+      "nameEn": "The Throne's Assemblage",
+      "titleEn": "Esteemed and Adored",
+      "nameJp": "玉座に集いし者たち",
+      "titleJp": "尊尚親愛",
+      "characterId": "symboli-rudolf",
+      "rarity": "SSR",
+      "type": "group",
+      "globalRelease": "2026-06-25",
+      "supportId": 30067,
+      "charId": 1017,
+      "effects": {
+        "friendshipBonus": 35,
+        "speedBonus": 1,
+        "trainingEffectiveness": 5,
+        "initialBond": 35,
+        "raceBonus": 10,
+        "fanBonus": 15,
+        "witFriendshipRecovery": 2
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30067-the-thrones-assemblage",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30067-the-thrones-assemblage"
+      ]
+    },
+    {
+      "id": "curren-chan-cutie-pie-with-shining-eyes",
+      "nameEn": "Curren Chan",
+      "titleEn": "Cutie Pie with Shining Eyes",
+      "nameJp": "カレンチャン",
+      "titleJp": "かなし君、うつくし君",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "wit",
+      "globalRelease": "2025-12-14",
+      "supportId": 30068,
+      "charId": 1038,
+      "effects": {
+        "friendshipBonus": 30,
+        "motivationBonus": 45,
+        "witBonus": 1,
+        "trainingEffectiveness": 5,
+        "initialBond": 30,
+        "raceBonus": 10,
+        "fanBonus": 10,
+        "specialtyPriority": 65,
+        "witFriendshipRecovery": 5
+      },
+      "hintSkillIds": [
+        "200652",
+        "200911",
+        "200962",
+        "201002",
+        "201372"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30068-curren-chan",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30068-curren-chan"
+      ]
+    },
+    {
+      "id": "narita-brian-the-whistling-arrow-s-taunt",
+      "nameEn": "Narita Brian",
+      "titleEn": "The Whistling Arrow's Taunt",
+      "nameJp": "ナリタブライアン",
+      "titleJp": "天嗤う鏑矢",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "stamina",
+      "globalRelease": "2025-12-14",
+      "supportId": 30069,
+      "charId": 1016,
+      "effects": {
+        "friendshipBonus": 35,
+        "motivationBonus": 30,
+        "trainingEffectiveness": 10,
+        "initialBond": 25,
+        "raceBonus": 10,
+        "fanBonus": 15,
+        "hintLevels": 1,
+        "hintFrequency": 20,
+        "specialtyPriority": 55,
+        "skillPointBonus": 1
+      },
+      "hintSkillIds": [
+        "200012",
+        "200572",
+        "200612",
+        "200752",
+        "201102",
+        "201112",
+        "201172",
+        "201352"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30069-narita-brian",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30069-narita-brian"
+      ]
+    },
+    {
+      "id": "yukino-bijin-dancing-light-into-the-night",
+      "nameEn": "Yukino Bijin",
+      "titleEn": "Dancing Light into the Night",
+      "nameJp": "ユキノビジン",
+      "titleJp": "宵照らす奉納舞",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "guts",
+      "globalRelease": "2025-12-14",
+      "supportId": 30070,
+      "charId": 1029,
+      "effects": {
+        "friendshipBonus": 32,
+        "gutsBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 40,
+        "raceBonus": 10,
+        "fanBonus": 20,
+        "specialtyPriority": 50
+      },
+      "hintSkillIds": [
+        "200042",
+        "200202",
+        "200732",
+        "201112"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30070-yukino-bijin",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30070-yukino-bijin"
+      ]
+    },
+    {
+      "id": "manhattan-cafe-my-solo-spun-in-spiraling-runs",
+      "nameEn": "Manhattan Cafe",
+      "titleEn": "My Solo Spun in Spiraling Runs",
+      "nameJp": "マンハッタンカフェ",
+      "titleJp": "独奏・螺旋追走曲",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "stamina",
+      "globalRelease": "2026-01-15",
+      "supportId": 30075,
+      "charId": 1025,
+      "effects": {
+        "friendshipBonus": 48.5,
+        "staminaBonus": 2,
+        "initialBond": 25,
+        "raceBonus": 10,
+        "fanBonus": 15,
+        "hintLevels": 2,
+        "hintFrequency": 30,
+        "specialtyPriority": 50
+      },
+      "hintSkillIds": [
+        "200162",
+        "200232",
+        "201172",
+        "201202",
+        "201222",
+        "201581"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30075-manhattan-cafe",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30075-manhattan-cafe"
+      ]
+    },
+    {
+      "id": "admire-vega-lucky-star-in-the-sky",
+      "nameEn": "Admire Vega",
+      "titleEn": "Lucky Star in the Sky",
+      "nameJp": "アドマイヤベガ",
+      "titleJp": "夜に暁、空に瑞星",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "power",
+      "globalRelease": "2026-01-29",
+      "supportId": 30077,
+      "charId": 1033,
+      "effects": {
+        "friendshipBonus": 30,
+        "powerBonus": 1,
+        "trainingEffectiveness": 20,
+        "initialBond": 20,
+        "raceBonus": 10,
+        "fanBonus": 15,
+        "hintLevels": 1,
+        "hintFrequency": 40,
+        "specialtyPriority": 35
+      },
+      "hintSkillIds": [
+        "200632",
+        "201152",
+        "201452",
+        "201492",
+        "201502"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30077-admire-vega",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30077-admire-vega"
+      ]
+    },
+    {
+      "id": "sasami-anshinzawa-this-might-sting",
+      "nameEn": "Sasami Anshinzawa",
+      "titleEn": "This Might Sting!",
+      "nameJp": "安心沢刺々美",
+      "titleJp": "ブスッといっとく？",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "friend",
+      "globalRelease": "2026-02-05",
+      "supportId": 30080,
+      "charId": 9005,
+      "effects": {
+        "motivationBonus": 60,
+        "initialBond": 25,
+        "skillPointBonus": 1
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30080-sasami-anshinzawa",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30080-sasami-anshinzawa"
+      ]
+    },
+    {
+      "id": "team-sirius-passing-the-dream-on",
+      "nameEn": "Team Sirius",
+      "titleEn": "Passing the Dream On",
+      "nameJp": "チーム＜シリウス＞",
+      "titleJp": "紡がれてゆく想い",
+      "characterId": "special-week",
+      "rarity": "SSR",
+      "type": "group",
+      "globalRelease": "2026-03-26",
+      "supportId": 30081,
+      "charId": 1001,
+      "effects": {
+        "friendshipBonus": 15,
+        "motivationBonus": 20,
+        "initialBond": 20,
+        "raceBonus": 5,
+        "fanBonus": 10,
+        "skillPointBonus": 1,
+        "witFriendshipRecovery": 2
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30081-team-sirius",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30081-team-sirius"
+      ]
+    },
+    {
+      "id": "nakayama-festa-trusting-the-dice",
+      "nameEn": "Nakayama Festa",
+      "titleEn": "Trusting the Dice",
+      "nameJp": "ナカヤマフェスタ",
+      "titleJp": "一天地六に身を任せ",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "wit",
+      "globalRelease": "2026-07-02",
+      "supportId": 30108,
+      "charId": 1049,
+      "effects": {
+        "friendshipBonus": 20,
+        "motivationBonus": 60,
+        "witBonus": 1,
+        "trainingEffectiveness": 15,
+        "initialBond": 20,
+        "raceBonus": 10,
+        "fanBonus": 15,
+        "hintLevels": 3,
+        "hintFrequency": 50,
+        "skillPointBonus": 1,
+        "witFriendshipRecovery": 5
+      },
+      "hintSkillIds": [
+        "200162",
+        "200182",
+        "200302",
+        "200492",
+        "200602",
+        "200732",
+        "201382",
+        "201562",
+        "201571",
+        "201591",
+        "201702",
+        "202032"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30108-nakayama-festa",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30108-nakayama-festa"
+      ]
+    },
+    {
+      "id": "air-groove-are-you-merry",
+      "nameEn": "Air Groove",
+      "titleEn": "Are You Merry?",
+      "nameJp": "エアグルーヴ",
+      "titleJp": "Are you merry?",
+      "characterId": "air-groove",
+      "rarity": "SSR",
+      "type": "wit",
+      "globalRelease": "2026-09-28",
+      "supportId": 30124,
+      "charId": 1018,
+      "effects": {
+        "friendshipBonus": 30,
+        "motivationBonus": 30,
+        "speedBonus": 1,
+        "witBonus": 1,
+        "trainingEffectiveness": 5,
+        "initialBond": 25,
+        "raceBonus": 5,
+        "fanBonus": 10,
+        "specialtyPriority": 65,
+        "witFriendshipRecovery": 5
+      },
+      "hintSkillIds": [
+        "200132",
+        "200202",
+        "200592",
+        "200702",
+        "201382",
+        "201542",
+        "201692",
+        "202122"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30124-air-groove",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30124-air-groove"
+      ]
+    },
+    {
+      "id": "ancestors-guides-chasing-eternal-glory",
+      "nameEn": "Ancestors & Guides",
+      "titleEn": "Chasing Eternal Glory",
+      "nameJp": "祖にして導く者",
+      "titleJp": "永劫続く栄光へ",
+      "characterId": null,
+      "rarity": "SSR",
+      "type": "group",
+      "globalRelease": "2026-12-01",
+      "supportId": 30137,
+      "charId": 9040,
+      "effects": {
+        "friendshipBonus": 20,
+        "speedBonus": 1,
+        "staminaBonus": 1,
+        "powerBonus": 1,
+        "trainingEffectiveness": 10,
+        "initialBond": 20,
+        "witFriendshipRecovery": 2
+      },
+      "hintSkillIds": [],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30137-ancestors-guides",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30137-ancestors-guides"
+      ]
+    },
+    {
+      "id": "oguri-cap-run-forth-dash-on-ever-forward",
+      "nameEn": "Oguri Cap",
+      "titleEn": "Run Forth! Dash On! Ever Forward!",
+      "nameJp": "オグリキャップ",
+      "titleJp": "駆けよ、駆けよ、駆けよ！！",
+      "characterId": "oguri-cap",
+      "rarity": "SSR",
+      "type": "wit",
+      "globalRelease": "2026-09-07",
+      "supportId": 30146,
+      "charId": 1006,
+      "effects": {
+        "friendshipBonus": 35,
+        "speedBonus": 1,
+        "witBonus": 2,
+        "trainingEffectiveness": 10,
+        "initialBond": 15,
+        "raceBonus": 5,
+        "fanBonus": 10,
+        "hintLevels": 2,
+        "hintFrequency": 30,
+        "specialtyPriority": 50,
+        "witFriendshipRecovery": 5
+      },
+      "hintSkillIds": [
+        "200222",
+        "200332",
+        "200492",
+        "200572",
+        "200722",
+        "201312",
+        "201322",
+        "201342",
+        "201352",
+        "201702",
+        "201902",
+        "202432"
+      ],
+      "scenarioLinkIds": [],
+      "mlbLevel": 50,
+      "gametoraUrl": "https://gametora.com/umamusume/supports/30146-oguri-cap",
+      "sources": [
+        "GameTora public data file support-cards, effects at the card's max level",
+        "https://gametora.com/umamusume/supports/30146-oguri-cap"
+      ]
+    }
+  ]
+}

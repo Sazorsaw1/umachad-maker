@@ -1,0 +1,223 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-03",
+  "schemaVersion": 1,
+  "events": [
+    {
+      "id": "unity-cup-unity-cup-team-race-1-24",
+      "scenarioId": "unity-cup",
+      "name": "Unity Cup team race 1",
+      "turn": 24,
+      "kind": "scenario-race",
+      "note": "Five team races are run on this turn. They are scenario races, not optional career races.",
+      "verified": true
+    },
+    {
+      "id": "unity-cup-unity-cup-team-race-2-36",
+      "scenarioId": "unity-cup",
+      "name": "Unity Cup team race 2",
+      "turn": 36,
+      "kind": "scenario-race",
+      "note": "Five team races are run on this turn. They are scenario races, not optional career races.",
+      "verified": true
+    },
+    {
+      "id": "unity-cup-unity-cup-team-race-3-48",
+      "scenarioId": "unity-cup",
+      "name": "Unity Cup team race 3",
+      "turn": 48,
+      "kind": "scenario-race",
+      "note": "Five team races are run on this turn. They are scenario races, not optional career races.",
+      "verified": true
+    },
+    {
+      "id": "unity-cup-unity-cup-team-race-4-60",
+      "scenarioId": "unity-cup",
+      "name": "Unity Cup team race 4",
+      "turn": 60,
+      "kind": "scenario-race",
+      "note": "Five team races are run on this turn. They are scenario races, not optional career races.",
+      "verified": true
+    },
+    {
+      "id": "unity-cup-unity-cup-finals-72",
+      "scenarioId": "unity-cup",
+      "name": "Unity Cup Finals",
+      "turn": 72,
+      "kind": "scenario-race",
+      "note": "Five team races are run on this turn. They are scenario races, not optional career races.",
+      "verified": true
+    },
+    {
+      "id": "grand-concert-promo-concert-1-24",
+      "scenarioId": "grand-concert",
+      "name": "Promo concert 1",
+      "turn": 24,
+      "kind": "scenario-event",
+      "note": "A concert turn from the GameTora career calendar. It is not an optional race.",
+      "verified": true
+    },
+    {
+      "id": "grand-concert-promo-concert-2-36",
+      "scenarioId": "grand-concert",
+      "name": "Promo concert 2",
+      "turn": 36,
+      "kind": "scenario-event",
+      "note": "A concert turn from the GameTora career calendar. It is not an optional race.",
+      "verified": true
+    },
+    {
+      "id": "grand-concert-promo-concert-3-48",
+      "scenarioId": "grand-concert",
+      "name": "Promo concert 3",
+      "turn": 48,
+      "kind": "scenario-event",
+      "note": "A concert turn from the GameTora career calendar. It is not an optional race.",
+      "verified": true
+    },
+    {
+      "id": "grand-concert-promo-concert-4-60",
+      "scenarioId": "grand-concert",
+      "name": "Promo concert 4",
+      "turn": 60,
+      "kind": "scenario-event",
+      "note": "A concert turn from the GameTora career calendar. It is not an optional race.",
+      "verified": true
+    },
+    {
+      "id": "grand-concert-grand-concert-72",
+      "scenarioId": "grand-concert",
+      "name": "Grand Concert",
+      "turn": 72,
+      "kind": "scenario-event",
+      "note": "A concert turn from the GameTora career calendar. It is not an optional race.",
+      "verified": true
+    },
+    {
+      "id": "grandmasters-growth-race-24",
+      "scenarioId": "grandmasters",
+      "name": "Growth Race",
+      "turn": 24,
+      "kind": "scenario-race",
+      "note": "Year-end special race. The turn is from the GameTora calendar; the English name is from Game8's Grandmasters guide (1 Dec 2026).",
+      "verified": true
+    },
+    {
+      "id": "grandmasters-wbc-48",
+      "scenarioId": "grandmasters",
+      "name": "WBC",
+      "turn": 48,
+      "kind": "scenario-race",
+      "note": "Year-end special race. The turn is from the GameTora calendar; the English name is from Game8's Grandmasters guide (1 Dec 2026).",
+      "verified": true
+    },
+    {
+      "id": "grandmasters-super-wbc-72",
+      "scenarioId": "grandmasters",
+      "name": "Super WBC",
+      "turn": 72,
+      "kind": "scenario-race",
+      "note": "Year-end special race. The turn is from the GameTora calendar; the English name is from Game8's Grandmasters guide (1 Dec 2026).",
+      "verified": true
+    },
+    {
+      "id": "ura-finale-ura-finale-qualifier-74",
+      "scenarioId": "ura-finale",
+      "name": "URA Finale Qualifier",
+      "turn": 74,
+      "kind": "ending",
+      "note": "Post-career URA Finale race. Unity Cup and Grand Concert keep this ending.",
+      "verified": true
+    },
+    {
+      "id": "ura-finale-ura-finale-semifinal-76",
+      "scenarioId": "ura-finale",
+      "name": "URA Finale Semifinal",
+      "turn": 76,
+      "kind": "ending",
+      "note": "Post-career URA Finale race. Unity Cup and Grand Concert keep this ending.",
+      "verified": true
+    },
+    {
+      "id": "ura-finale-ura-finale-final-78",
+      "scenarioId": "ura-finale",
+      "name": "URA Finale Final",
+      "turn": 78,
+      "kind": "ending",
+      "note": "Post-career URA Finale race. Unity Cup and Grand Concert keep this ending.",
+      "verified": true
+    },
+    {
+      "id": "unity-cup-ura-finale-qualifier-74",
+      "scenarioId": "unity-cup",
+      "name": "URA Finale Qualifier",
+      "turn": 74,
+      "kind": "ending",
+      "note": "Post-career URA Finale race. Unity Cup and Grand Concert keep this ending.",
+      "verified": true
+    },
+    {
+      "id": "unity-cup-ura-finale-semifinal-76",
+      "scenarioId": "unity-cup",
+      "name": "URA Finale Semifinal",
+      "turn": 76,
+      "kind": "ending",
+      "note": "Post-career URA Finale race. Unity Cup and Grand Concert keep this ending.",
+      "verified": true
+    },
+    {
+      "id": "unity-cup-ura-finale-final-78",
+      "scenarioId": "unity-cup",
+      "name": "URA Finale Final",
+      "turn": 78,
+      "kind": "ending",
+      "note": "Post-career URA Finale race. Unity Cup and Grand Concert keep this ending.",
+      "verified": true
+    },
+    {
+      "id": "grand-concert-ura-finale-qualifier-74",
+      "scenarioId": "grand-concert",
+      "name": "URA Finale Qualifier",
+      "turn": 74,
+      "kind": "ending",
+      "note": "Grand Concert adds concerts during the career. The post-career turns match the URA Finale calendar; treat the ending as the URA Finale unless a later Global update replaces it.",
+      "verified": false
+    },
+    {
+      "id": "grand-concert-ura-finale-semifinal-76",
+      "scenarioId": "grand-concert",
+      "name": "URA Finale Semifinal",
+      "turn": 76,
+      "kind": "ending",
+      "note": "Grand Concert adds concerts during the career. The post-career turns match the URA Finale calendar; treat the ending as the URA Finale unless a later Global update replaces it.",
+      "verified": false
+    },
+    {
+      "id": "grand-concert-ura-finale-final-78",
+      "scenarioId": "grand-concert",
+      "name": "URA Finale Final",
+      "turn": 78,
+      "kind": "ending",
+      "note": "Grand Concert adds concerts during the career. The post-career turns match the URA Finale calendar; treat the ending as the URA Finale unless a later Global update replaces it.",
+      "verified": false
+    },
+    {
+      "id": "trackblazer-twinkle-star-climax-78",
+      "scenarioId": "trackblazer",
+      "name": "Twinkle Star Climax",
+      "turn": 78,
+      "kind": "ending",
+      "note": "Replaces the URA Finale. Game8 describes one climax ending; the exact number of climax races is not broken out in the calendar file used here.",
+      "verified": false
+    },
+    {
+      "id": "grandmasters-grandmasters-78",
+      "scenarioId": "grandmasters",
+      "name": "Grandmasters",
+      "turn": 78,
+      "kind": "ending",
+      "note": "Replaces the URA Finale. Game8 (1 Dec 2026) describes one race against the Three Goddesses after senior year. Placed on the final career turn.",
+      "verified": true
+    }
+  ]
+}

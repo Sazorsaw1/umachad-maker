@@ -1,0 +1,86 @@
+{
+  "id": "global-career-rules",
+  "version": "0.1.0",
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "lastReviewed": "2026-12-03",
+  "deckSize": 6,
+  "maxPerType": 3,
+  "maxFriendOrGroup": 1,
+  "scenarioLinkMinRatio": 0.72,
+  "borrowSlots": 1,
+  "defaultAptitudeThreshold": "A",
+  "aptitudeRank": ["S", "A", "B", "C", "D", "E", "F", "G"],
+  "cardWeights": {
+    "type": 40,
+    "specialty": 15,
+    "effects": 25,
+    "hints": 12,
+    "link": 18,
+    "raceBonus": 10
+  },
+  "raceWeights": {
+    "aptitude": 30,
+    "goalHelp": 40,
+    "bonus": 8,
+    "grade": 12,
+    "conflict": 18
+  },
+  "optional": {
+    "extraRaces": 4,
+    "avoidSummerUnlessNeeded": true,
+    "preferStreakBelow": 3
+  },
+  "warnings": {
+    "streakWarn": 3,
+    "streakStrong": 4,
+    "note": "Approximate odds from Uma Reference, Optional Races, Global edition, updated 26 Aug 2026. They are community reports, not official rates. A goal race does not count toward the optional streak.",
+    "withEnergy": {
+      "3": { "moodDown": 0.6, "statLoss": 0, "skinOutbreak": 0.12 },
+      "4": { "moodDown": 1, "statLoss": 0.4, "skinOutbreak": 0.33 }
+    },
+    "zeroEnergy": {
+      "1": { "moodDown": 0.2, "statLoss": 0, "skinOutbreak": 0.05 },
+      "2": { "moodDown": 0.33, "statLoss": 0, "skinOutbreak": 0.1 },
+      "3": { "moodDown": 0.95, "statLoss": 0, "skinOutbreak": 0.2 },
+      "4": { "moodDown": 1, "statLoss": 0.4, "skinOutbreak": 0.33 }
+    }
+  },
+  "statBaselines": {
+    "sprint": { "speed": 900, "stamina": 350, "power": 450, "guts": 300, "wit": 300 },
+    "mile": { "speed": 850, "stamina": 400, "power": 500, "guts": 300, "wit": 320 },
+    "medium": { "speed": 800, "stamina": 550, "power": 550, "guts": 350, "wit": 320 },
+    "long": { "speed": 750, "stamina": 650, "power": 550, "guts": 350, "wit": 320 }
+  },
+  "staminaByMeters": [
+    { "minMeters": 0, "stamina": 350 },
+    { "minMeters": 1401, "stamina": 400 },
+    { "minMeters": 1801, "stamina": 550 },
+    { "minMeters": 2401, "stamina": 650 },
+    { "minMeters": 3000, "stamina": 750 }
+  ],
+  "styleAdjust": {
+    "front": { "speed": 40, "stamina": 20, "power": -40, "guts": 0, "wit": 0 },
+    "pace": { "speed": 20, "stamina": 0, "power": 0, "guts": 0, "wit": 0 },
+    "late": { "speed": -20, "stamina": 0, "power": 50, "guts": 10, "wit": 0 },
+    "end": { "speed": -40, "stamina": 0, "power": 70, "guts": 20, "wit": 0 }
+  },
+  "needWeights": {
+    "sprint": { "speed": 0.4, "stamina": 0.12, "power": 0.22, "guts": 0.1, "wit": 0.16 },
+    "mile": { "speed": 0.34, "stamina": 0.18, "power": 0.22, "guts": 0.1, "wit": 0.16 },
+    "medium": { "speed": 0.28, "stamina": 0.26, "power": 0.22, "guts": 0.1, "wit": 0.14 },
+    "long": { "speed": 0.22, "stamina": 0.34, "power": 0.2, "guts": 0.1, "wit": 0.14 }
+  },
+  "styleNeedAdjust": {
+    "front": { "speed": 0.06, "power": -0.04 },
+    "pace": {},
+    "late": { "power": 0.06, "speed": -0.03 },
+    "end": { "power": 0.08, "guts": 0.02, "speed": -0.04 }
+  },
+  "gradeValue": { "G1": 5, "G2": 4, "G3": 3, "OP": 2, "Pre-OP": 1, "Debut": 1, "Maiden": 1, "Scenario": 4 },
+  "sources": [
+    "Career stamina floors start from Game8's career column (Sprint 350, Mile 400, Medium 500, Long 600; Stats Guide) and step up for 3000m races. Uma Musume Hub's new-player FAQ lists lower career stamina for sprint (about 150). This config uses the higher floor.",
+    "Speed, Power, Guts and Wit baselines follow career, not PvP, distance splits in the spirit of the PC Gamer career builds (28 Jul 2025), then a style adjustment. They are guidelines.",
+    "Optional-race penalty odds: Uma Reference, Optional Races, Global edition, 26 Aug 2026."
+  ]
+}

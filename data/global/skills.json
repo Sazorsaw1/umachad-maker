@@ -1,0 +1,2278 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-03",
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "id": "10071",
+      "nameEn": "Warning Shot!",
+      "nameJp": "波乱注意砲！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity with a long spurt starting halfway through the race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10081",
+      "nameEn": "Xceleration",
+      "nameJp": "アクセルX",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Become stronger at challenging rivals and moderately increase velocity when positioned toward the front with 200m or less remaining.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10091",
+      "nameEn": "Red Ace",
+      "nameJp": "レッドエース",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly swell with the determination to be number one when positioned toward the front in the second half of the race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10111",
+      "nameEn": "Focused Mind",
+      "nameJp": "精神一到",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase velocity with a strong turn of foot when passing another runner toward the back on the final straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10141",
+      "nameEn": "Corazón ☆ Ardiente",
+      "nameJp": "熱血☆アミーゴ",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly hang on to the advantage when positioned toward the front with energy to spare on the final straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10181",
+      "nameEn": "Empress's Pride",
+      "nameJp": "エンプレス・プライド",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase velocity with the stride of an empress when passing another runner from midpack or further back on the final corner.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10241",
+      "nameEn": "1st Place Kiss☆",
+      "nameJp": "勝利のキッス☆",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase ability to break out of the pack on the straight after engaging in a challenge toward the front on the final corner or later.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10321",
+      "nameEn": "Introduction to Physiology",
+      "nameJp": "introduction：My body",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Moderately recover endurance and slightly increase velocity for a moderate duration when sitting off the pace on a corner in the second half of the race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10451",
+      "nameEn": "Clear Heart",
+      "nameJp": "クリアハート",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Recover endurance when well-positioned mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10521",
+      "nameEn": "Super-Duper Stoked",
+      "nameJp": "ワクワクよーいドン",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Moderately recover endurance with a glance at nearby runners when positioned toward the back on the final corner.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10601",
+      "nameEn": "I Can Win Sometimes, Right?",
+      "nameJp": "アタシもたまには、ね？",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase velocity with an arousal of fighting spirit when positioned 3rd and about to lose late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10611",
+      "nameEn": "Call Me King",
+      "nameJp": "Call me KING",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase velocity in a true display of skill with 200m remaining after racing calmly.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "10661",
+      "nameEn": "Engines LIT!",
+      "nameJp": "エンジン点火！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Very slightly increase velocity continuously for an extremely long duration when leading by a fair margin halfway through mid-race, but very slightly lose steam at the end of late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100011",
+      "nameEn": "Shooting Star",
+      "nameJp": "シューティングスター",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Ride the momentum to surge ahead and very slightly increase acceleration after passing another runner toward the front late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100021",
+      "nameEn": "The View from the Lead Is Mine!",
+      "nameJp": "先頭の景色は譲らない…！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase velocity by drawing on all remaining strength when in the lead by a fair margin in the second half of the race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100031",
+      "nameEn": "Sky-High Teio Step",
+      "nameJp": "究極テイオーステップ",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "When closing the gap to runners ahead late-race, greatly increase velocity with flashy footwork on the final straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100041",
+      "nameEn": "Red Shift/LP1211-M",
+      "nameJp": "紅焔ギア/LP1211-M",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase acceleration by shifting gears when positioned toward the front on the final corner or later.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100061",
+      "nameEn": "Triumphant Pulse",
+      "nameJp": "勝利の鼓動",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Greatly increase ability to break out of the pack by opening up a path when positioned toward the front with 200m remaining.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100101",
+      "nameEn": "Shooting for Victory!",
+      "nameJp": "ヴィクトリーショット！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase acceleration with a pow, a wow, and a bang when well-positioned upon approaching the final straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100131",
+      "nameEn": "The Duty of Dignity Calls",
+      "nameJp": "貴顕の使命を果たすべく",
+      "rarity": "unique",
+      "distances": [
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase velocity with determination to keep the lead when positioned toward the front on the final corner. If in a long-distance race and still going strong, increase velocity greatly instead.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100171",
+      "nameEn": "Behold Thine Emperor's Divine Might",
+      "nameJp": "汝、皇帝の神威を見よ",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Greatly increase velocity on the final straight after passing another runner 3 times late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100301",
+      "nameEn": "Blue Rose Closer",
+      "nameJp": "ブルーローズチェイサー",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "When the skill user has passed another runner late-race and has reached the front part of the pack, draw on deep resolve to increase velocity on the final straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100461",
+      "nameEn": "SPARKLY☆STARDOM",
+      "nameJp": "キラキラ☆STARDOM",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Become empowered to keep the spotlight when positioned toward the front and close to the runner behind on a straight mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100571",
+      "nameEn": "Lyrical Journey",
+      "nameJp": "叙情、旅路の果てに",
+      "rarity": "unique",
+      "distances": [
+        "sprint",
+        "mile",
+        "medium",
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase velocity continuously when toward the back sometime upon approaching late-race. Effect increases if far from the lead and the race is medium or long.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "100681",
+      "nameEn": "Victory Cheer!",
+      "nameJp": "勝ち鬨ワッショイ！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase velocity when positioned toward the front on the third corner in the second half of the race. Or, kick forward hard when toward the front on the backstretch late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200012",
+      "nameEn": "Right-Handed ○",
+      "nameJp": "右回り○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance on right-handed tracks.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200032",
+      "nameEn": "Tokyo Racecourse ○",
+      "nameJp": "東京レース場○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance at Tokyo Racecourse.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200042",
+      "nameEn": "Nakayama Racecourse ○",
+      "nameJp": "中山レース場○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance at Nakayama Racecourse.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200052",
+      "nameEn": "Hanshin Racecourse ○",
+      "nameJp": "阪神レース場○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance at Hanshin Racecourse.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200062",
+      "nameEn": "Kyoto Racecourse ○",
+      "nameJp": "京都レース場○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance at Kyoto Racecourse.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200092",
+      "nameEn": "Hakodate Racecourse ○",
+      "nameJp": "函館レース場○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance at Hakodate Racecourse.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200122",
+      "nameEn": "Kokura Racecourse ○",
+      "nameJp": "小倉レース場○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance at Kokura Racecourse.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200132",
+      "nameEn": "Standard Distance ○",
+      "nameJp": "根幹距離○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance over standard distances (multiples of 400m).",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200142",
+      "nameEn": "Non-Standard Distance ○",
+      "nameJp": "非根幹距離○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance over non-standard distances (non-multiples of 400m).",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200152",
+      "nameEn": "Firm Conditions ○",
+      "nameJp": "良バ場○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance on firm ground.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200162",
+      "nameEn": "Wet Conditions ○",
+      "nameJp": "道悪○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance on good, soft, and heavy ground.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200182",
+      "nameEn": "Summer Runner ○",
+      "nameJp": "夏ウマ娘○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance in summer.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200192",
+      "nameEn": "Fall Runner ○",
+      "nameJp": "秋ウマ娘○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance in fall.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200202",
+      "nameEn": "Winter Runner ○",
+      "nameJp": "冬ウマ娘○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance in winter.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200212",
+      "nameEn": "Sunny Days ○",
+      "nameJp": "晴れの日○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance in sunny weather.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200222",
+      "nameEn": "Cloudy Days ○",
+      "nameJp": "曇りの日○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance in cloudy weather.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200232",
+      "nameEn": "Rainy Days ○",
+      "nameJp": "雨の日○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance in rainy weather.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200252",
+      "nameEn": "Inner Post Proficiency ○",
+      "nameJp": "内枠得意○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance in brackets 1–3.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200262",
+      "nameEn": "Outer Post Proficiency ○",
+      "nameJp": "外枠得意○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance in brackets 6–8.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200272",
+      "nameEn": "Maverick ○",
+      "nameJp": "おひとり様○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase performance when no other runners are using the same strategy.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200282",
+      "nameEn": "Competitive Spirit ○",
+      "nameJp": "対抗意識○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance when many other runners are using the same strategy.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200302",
+      "nameEn": "Long Shot ○",
+      "nameJp": "伏兵○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance when 4th favorite or below.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200332",
+      "nameEn": "Corner Adept ○",
+      "nameJp": "コーナー巧者○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a corner with skilled turning.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200342",
+      "nameEn": "Corner Acceleration ○",
+      "nameJp": "コーナー加速○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase acceleration on a corner with masterful turning.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200352",
+      "nameEn": "Corner Recovery ○",
+      "nameJp": "コーナー回復○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Slightly recover endurance on a corner with efficient turning.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200362",
+      "nameEn": "Straightaway Adept",
+      "nameJp": "直線巧者",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200372",
+      "nameEn": "Straightaway Acceleration",
+      "nameJp": "直線加速",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase acceleration on a straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200382",
+      "nameEn": "Straightaway Recovery",
+      "nameJp": "直線回復",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Slightly recover endurance on a mid-race straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200432",
+      "nameEn": "Focus",
+      "nameJp": "集中力",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease time lost to slow starts.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200442",
+      "nameEn": "Lay Low",
+      "nameJp": "隠れ蓑",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "When the way ahead is jammed early or mid-race, lay low to slightly recover endurance and slightly increase navigation.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200452",
+      "nameEn": "Prudent Positioning",
+      "nameJp": "ポジションセンス",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase navigation early-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200462",
+      "nameEn": "Ramp Up",
+      "nameJp": "ペースアップ",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity when passing another runner mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200472",
+      "nameEn": "Pace Strategy",
+      "nameJp": "ペースキープ",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Slightly recover endurance when passed by another runner mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200482",
+      "nameEn": "Calm in a Crowd",
+      "nameJp": "ウマ込み冷静",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Slightly recover endurance when surrounded mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200492",
+      "nameEn": "Nimble Navigator",
+      "nameJp": "垂れウマ回避",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase maneuverability when the way ahead is blocked in the last spurt.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200502",
+      "nameEn": "Go with the Flow",
+      "nameJp": "臨機応変",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase navigation late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200512",
+      "nameEn": "Homestretch Haste",
+      "nameJp": "末脚",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity in the last spurt.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200532",
+      "nameEn": "Early Lead",
+      "nameJp": "先駆け",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase ability to go to the front early-race. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200542",
+      "nameEn": "Fast-Paced",
+      "nameJp": "急ぎ足",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase ability to go to the front mid-race. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200552",
+      "nameEn": "Final Push",
+      "nameJp": "押し切り準備",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase ability to keep the lead on the final corner. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200562",
+      "nameEn": "Stamina to Spare",
+      "nameJp": "スタミナキープ",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly decrease fatigue upon approaching mid-race. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200572",
+      "nameEn": "Preferred Position",
+      "nameJp": "好位追走",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly decrease fatigue mid-race. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200582",
+      "nameEn": "Prepared to Pass",
+      "nameJp": "抜け出し準備",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase ability to break out of the pack on the final corner. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200592",
+      "nameEn": "Position Pilfer",
+      "nameJp": "位置取り押し上げ",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity when positioned midpack or further back mid-race. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200602",
+      "nameEn": "Slick Surge",
+      "nameJp": "差し切り体勢",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase acceleration when positioned midpack or further back in the early part of late-race. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200612",
+      "nameEn": "Outer Swell",
+      "nameJp": "外差し準備",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity when passing another runner on the outside on the final corner. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200632",
+      "nameEn": "Masterful Gambit",
+      "nameJp": "仕掛け抜群",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "end"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity during the last spurt when positioned toward the back late-race. (End Closer)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200642",
+      "nameEn": "Straightaway Spurt",
+      "nameJp": "直線一気",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "end"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase acceleration on a straight in the last spurt. (End Closer)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200652",
+      "nameEn": "Sprinting Gear",
+      "nameJp": "スプリントギア",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase acceleration late-race. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200662",
+      "nameEn": "Wait-and-See",
+      "nameJp": "様子見",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease fatigue and very slightly increase acceleration when positioned toward the back mid-race. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200672",
+      "nameEn": "Gap Closer",
+      "nameJp": "詰め寄り",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase spurting ability when positioned toward the back late-race. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200682",
+      "nameEn": "Productive Plan",
+      "nameJp": "積極策",
+      "rarity": "white",
+      "distances": [
+        "mile"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly widen the margin when positioned toward the front upon approaching mid-race. (Mile)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200692",
+      "nameEn": "Watchful Eye",
+      "nameJp": "展開窺い",
+      "rarity": "white",
+      "distances": [
+        "mile"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease fatigue, then very slightly decrease velocity of runners ahead when positioned toward the back upon approaching mid-race. (Mile)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200702",
+      "nameEn": "Updrafters",
+      "nameJp": "上昇気流",
+      "rarity": "white",
+      "distances": [
+        "mile"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase passing ability when positioned toward the back late-race. (Mile)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200712",
+      "nameEn": "Rosy Outlook",
+      "nameJp": "前途洋々",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease fatigue when positioned toward the front mid-race. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200722",
+      "nameEn": "Up-Tempo",
+      "nameJp": "テンポアップ",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase positioning ability when positioned toward the front mid-race. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200732",
+      "nameEn": "Steadfast",
+      "nameJp": "食い下がり",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity and very minimally increase acceleration when pressured on the final corner or later. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200742",
+      "nameEn": "Deep Breaths",
+      "nameJp": "深呼吸",
+      "rarity": "white",
+      "distances": [
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Take a breather and slightly decrease fatigue mid-race. (Long)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200752",
+      "nameEn": "Inside Scoop",
+      "nameJp": "内弁慶",
+      "rarity": "white",
+      "distances": [
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity when near the inner rail on the final corner. (Long)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200762",
+      "nameEn": "Extra Tank",
+      "nameJp": "別腹タンク",
+      "rarity": "white",
+      "distances": [
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly regain the energy to run when close to exhausting strength. (Long)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200771",
+      "nameEn": "Trick (Front)",
+      "nameJp": "トリック（前）",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase fatigue for rushed runners behind when positioned toward the front mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200781",
+      "nameEn": "Trick (Rear)",
+      "nameJp": "トリック（後）",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase fatigue for rushed runners ahead when positioned toward the back mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200791",
+      "nameEn": "Frenzied Front Runners",
+      "nameJp": "逃げ駆け引き",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase time needed for front runners to calm down when they become rushed.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200801",
+      "nameEn": "Frenzied Pace Chasers",
+      "nameJp": "先行駆け引き",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase time needed for pace chasers to calm down when they become rushed.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200811",
+      "nameEn": "Frenzied Late Surgers",
+      "nameJp": "差し駆け引き",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase time needed for late surgers to calm down when they become rushed.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200841",
+      "nameEn": "Flustered Front Runners",
+      "nameJp": "逃げ焦り",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase fatigue for front runners mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200861",
+      "nameEn": "Subdued Pace Chasers",
+      "nameJp": "先行けん制",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase fatigue for pace chasers early-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200871",
+      "nameEn": "Flustered Pace Chasers",
+      "nameJp": "先行焦り",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase fatigue for pace chasers mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200881",
+      "nameEn": "Hesitant Pace Chasers",
+      "nameJp": "先行ためらい",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease velocity of pace chasers late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200901",
+      "nameEn": "Flustered Late Surgers",
+      "nameJp": "差し焦り",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase fatigue for late surgers mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200911",
+      "nameEn": "Hesitant Late Surgers",
+      "nameJp": "差しためらい",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease velocity of late surgers late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200931",
+      "nameEn": "Flustered End Closers",
+      "nameJp": "追込焦り",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase fatigue for end closers mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200941",
+      "nameEn": "Hesitant End Closers",
+      "nameJp": "追込ためらい",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease velocity of end closers late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200962",
+      "nameEn": "Sprint Straightaways ○",
+      "nameJp": "短距離直線○",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200972",
+      "nameEn": "Sprint Corners ○",
+      "nameJp": "短距離コーナー○",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a corner. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200982",
+      "nameEn": "Huge Lead",
+      "nameJp": "大きなリード",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase ability to maintain the lead when leading by a large margin mid-race. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "200992",
+      "nameEn": "Countermeasure",
+      "nameJp": "善後策",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase passing ability when positioned toward the front upon approaching late-race. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201002",
+      "nameEn": "Meticulous Measures",
+      "nameJp": "仕掛け準備",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately prepare to make for the finish line for a medium duration mid-race. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201012",
+      "nameEn": "Intimidate",
+      "nameJp": "後方釘付",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately intimidate runners behind when positioned toward the front early-race. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201022",
+      "nameEn": "Stop Right There!",
+      "nameJp": "抜け駆け禁止",
+      "rarity": "white",
+      "distances": [
+        "sprint"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly cause panic in and very slightly dull movement for runners ahead when positioned toward the back early-race. (Sprint)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201032",
+      "nameEn": "Mile Straightaways ○",
+      "nameJp": "マイル直線○",
+      "rarity": "white",
+      "distances": [
+        "mile"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight. (Mile)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201052",
+      "nameEn": "Shifting Gears",
+      "nameJp": "ギアシフト",
+      "rarity": "white",
+      "distances": [
+        "mile"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase passing ability when positioned toward the front mid-race. (Mile)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201072",
+      "nameEn": "Unyielding Spirit",
+      "nameJp": "負けん気",
+      "rarity": "white",
+      "distances": [
+        "mile"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase passing ability. (Mile)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201082",
+      "nameEn": "Speed Eater",
+      "nameJp": "スピードイーター",
+      "rarity": "white",
+      "distances": [
+        "mile"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly steal velocity from runners behind when positioned toward the front mid-race. (Mile)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201102",
+      "nameEn": "Medium Straightaways ○",
+      "nameJp": "中距離直線○",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201112",
+      "nameEn": "Medium Corners ○",
+      "nameJp": "中距離コーナー○",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a corner. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201122",
+      "nameEn": "Hawkeye",
+      "nameJp": "ホークアイ",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately widen field of view with heightened observation early-race. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201132",
+      "nameEn": "Thunderbolt Step",
+      "nameJp": "イナズマステップ",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately avoid becoming surrounded for a medium duration mid-race. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201142",
+      "nameEn": "Soft Step",
+      "nameJp": "軽やかステップ",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease fatigue when moving sideways. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201152",
+      "nameEn": "Tether",
+      "nameJp": "束縛",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease velocity of runners ahead when positioned toward the back late-race. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201162",
+      "nameEn": "Murmur",
+      "nameJp": "ささやき",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly disturb runners directly ahead mid-race. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201172",
+      "nameEn": "Long Straightaways ○",
+      "nameJp": "長距離直線○",
+      "rarity": "white",
+      "distances": [
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight. (Long)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201182",
+      "nameEn": "Long Corners ○",
+      "nameJp": "長距離コーナー○",
+      "rarity": "white",
+      "distances": [
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a corner. (Long)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201202",
+      "nameEn": "Passing Pro",
+      "nameJp": "パス上手",
+      "rarity": "white",
+      "distances": [
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease fatigue when determined to pass another runner. (Long)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201222",
+      "nameEn": "Stamina Eater",
+      "nameJp": "スタミナイーター",
+      "rarity": "white",
+      "distances": [
+        "long"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Very slightly steal endurance from runners ahead when positioned toward the back mid-race. (Long)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201242",
+      "nameEn": "Front Runner Straightaways ○",
+      "nameJp": "逃げ直線○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201252",
+      "nameEn": "Front Runner Corners ○",
+      "nameJp": "逃げコーナー○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a corner. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201262",
+      "nameEn": "Dodging Danger",
+      "nameJp": "危険回避",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Moderately avoid becoming surrounded early-race. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201272",
+      "nameEn": "Leader's Pride",
+      "nameJp": "先頭プライド",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase ability to pass or challenge another runner early-race or mid-race. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201282",
+      "nameEn": "Moxie",
+      "nameJp": "勢い任せ",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Slightly reduce fatigue on an uphill. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201312",
+      "nameEn": "Pace Chaser Straightaways ○",
+      "nameJp": "先行直線○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201322",
+      "nameEn": "Pace Chaser Corners ○",
+      "nameJp": "先行コーナー○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a corner. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201332",
+      "nameEn": "Shrewd Step",
+      "nameJp": "巧みなステップ",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase ability to navigate smoothly. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201342",
+      "nameEn": "Straight Descent",
+      "nameJp": "直滑降",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly improve running on a downhill. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201352",
+      "nameEn": "Hydrate",
+      "nameJp": "栄養補給",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": true,
+      "description": "Slightly recover endurance mid-race. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201372",
+      "nameEn": "Disorient",
+      "nameJp": "かく乱",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly narrow the field of view for runners behind when positioned toward the front late-race. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201382",
+      "nameEn": "Late Surger Straightaways ○",
+      "nameJp": "差し直線○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201392",
+      "nameEn": "Late Surger Corners ○",
+      "nameJp": "差しコーナー○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a corner. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201402",
+      "nameEn": "Fighter",
+      "nameJp": "がんばり屋",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase acceleration for a medium duration when trying to pass another runner. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201412",
+      "nameEn": "1,500,000 CC",
+      "nameJp": "十万バリキ",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on an uphill. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201422",
+      "nameEn": "A Small Breather",
+      "nameJp": "小休憩",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": true,
+      "description": "Slightly recover endurance when positioned midpack or further back mid-race. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201432",
+      "nameEn": "Studious",
+      "nameJp": "読解力",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly widen field of view with heightened observation mid-race. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201442",
+      "nameEn": "Sharp Gaze",
+      "nameJp": "鋭い眼光",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Slightly startle other runners late-race. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201452",
+      "nameEn": "End Closer Straightaways ○",
+      "nameJp": "追込直線○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "end"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase velocity on a straight. (End Closer)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201472",
+      "nameEn": "I Can See Right Through You",
+      "nameJp": "お見通し",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "end"
+      ],
+      "isRecovery": false,
+      "description": "Slightly widen field of view with situational awareness when moving sideways. (End Closer)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201482",
+      "nameEn": "After-School Stroll",
+      "nameJp": "下校の楽しみ",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "end"
+      ],
+      "isRecovery": false,
+      "description": "Slightly reduce fatigue on a downhill. (End Closer)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201492",
+      "nameEn": "Levelheaded",
+      "nameJp": "冷静",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "end"
+      ],
+      "isRecovery": true,
+      "description": "Relax and slightly recover endurance when following directly behind a runner. (End Closer)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201502",
+      "nameEn": "Strategist",
+      "nameJp": "策士",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "end"
+      ],
+      "isRecovery": false,
+      "description": "Slightly widen field of view when positioned toward the back late-race. (End Closer)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201522",
+      "nameEn": "Front Runner Savvy ○",
+      "nameJp": "逃げのコツ○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "front"
+      ],
+      "isRecovery": false,
+      "description": "Moderately increase ability to get into a good position. (Front Runner)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201532",
+      "nameEn": "Pace Chaser Savvy ○",
+      "nameJp": "先行のコツ○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Moderately increase ability to get into a good position. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201542",
+      "nameEn": "Late Surger Savvy ○",
+      "nameJp": "差しのコツ○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "Moderately increase ability to get into a good position. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201552",
+      "nameEn": "End Closer Savvy ○",
+      "nameJp": "追込のコツ○",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "end"
+      ],
+      "isRecovery": false,
+      "description": "Moderately increase ability to get into a good position. (End Closer)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201562",
+      "nameEn": "Lucky Seven",
+      "nameJp": "ラッキーセブン",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately good things may happen when in bracket 7.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201571",
+      "nameEn": "Triple 7s",
+      "nameJp": "スリーセブン",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly gain energy with 777m remaining.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201581",
+      "nameEn": "Highlander",
+      "nameJp": "登山家",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly improve running on an uphill.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201591",
+      "nameEn": "Uma Stan",
+      "nameJp": "ウマ好み",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity when close to many runners.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201601",
+      "nameEn": "Groundwork",
+      "nameJp": "地固め",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase acceleration after activating many skills early-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201611",
+      "nameEn": "Tail Held High",
+      "nameJp": "尻尾上がり",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity after activating many skills mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201631",
+      "nameEn": "Sympathy",
+      "nameJp": "シンパシー",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase performance when many runners share a sympathetic heart.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201651",
+      "nameEn": "Slipstream",
+      "nameJp": "スリップストリーム",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly decrease wind resistance when following directly behind another runner.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201661",
+      "nameEn": "Playtime's Over!",
+      "nameJp": "遊びはおしまいっ！",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity when followed by another runner directly behind for a long time.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201692",
+      "nameEn": "Be Still",
+      "nameJp": "静かな呼吸",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": true,
+      "description": "Slightly recover endurance when positioned midpack or further back upon approaching mid-race. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201702",
+      "nameEn": "All I've Got",
+      "nameJp": "ありったけ",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity when well-positioned on a straight in the last spurt. (Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "201902",
+      "nameEn": "Head-On",
+      "nameJp": "真っ向勝負",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Slightly increase acceleration when positioned toward the front in the early part of late-race. (Pace Chaser)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "202032",
+      "nameEn": "Risky Business",
+      "nameJp": "あやしげな作戦",
+      "rarity": "white",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase velocity in the second half of the race, but also greatly increase fatigue sometimes.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "202122",
+      "nameEn": "Fearless",
+      "nameJp": "恐れぬ心",
+      "rarity": "white",
+      "distances": [],
+      "styles": [
+        "late"
+      ],
+      "isRecovery": false,
+      "description": "When positioned in the midpack during the second half of the race, slightly increase velocity and very minimally increase acceleration. (Late Surger)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "202432",
+      "nameEn": "Steady Gait",
+      "nameJp": "確かな足取り",
+      "rarity": "white",
+      "distances": [
+        "medium"
+      ],
+      "styles": [
+        "pace"
+      ],
+      "isRecovery": false,
+      "description": "Very slightly increase velocity and acceleration upon approaching late-race when leading or within 4 lengths of the lead. (Pace, Medium)",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-03",
+  "schemaVersion": 1,
+  "scenarios": [
+    {
+      "id": "ura-finale",
+      "nameEn": "The Beginning: URA Finale",
+      "nameJp": "新設！URAファイナルズ",
+      "globalStart": "2025-06-26",
+      "summary": "The launch career. Train for your trainee's races, then win the URA Finale qualifier, semifinal, and final.",
+      "mechanic": "Happy Meek can join training and be dueled for stat-cap raises and skill points. Director Akikawa visits on the third summer-camp turn.",
+      "statCaps": {
+        "speed": 1400,
+        "stamina": 1400,
+        "power": 1400,
+        "guts": 1400,
+        "wit": 1400
+      },
+      "hardCap": 2000,
+      "linkedCharacters": [
+        "Aoi Kiryuin"
+      ],
+      "keepsCharacterGoals": true,
+      "ending": "ura",
+      "sources": [
+        "GameTora public data file scenarios (name, date, linked characters)",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/536350",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/607279",
+        "https://gametora.com/umamusume/scenarios"
+      ]
+    },
+    {
+      "id": "unity-cup",
+      "nameEn": "Unity Cup: Shine On, Team Spirit!",
+      "nameJp": "アオハル杯～輝け、チームの絆～",
+      "globalStart": "2025-11-06",
+      "summary": "The same career goals as URA Finale, plus five team races on the way to the Unity Cup Finals.",
+      "mechanic": "Build a team, use Unity Training and Spirit Burst, then race Team Zenith. The run still ends in the URA Finale.",
+      "statCaps": {
+        "speed": 1300,
+        "stamina": 1300,
+        "power": 1300,
+        "guts": 1300,
+        "wit": 1800
+      },
+      "hardCap": 2000,
+      "linkedCharacters": [
+        "Taiki Shuttle",
+        "Rice Shower",
+        "Haru Urara",
+        "Matikanefukukitaru",
+        "Riko Kashimoto"
+      ],
+      "keepsCharacterGoals": true,
+      "ending": "ura",
+      "sources": [
+        "GameTora public data file scenarios (name, date, linked characters)",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/536350",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/607279",
+        "https://gametora.com/umamusume/scenarios"
+      ]
+    },
+    {
+      "id": "grand-concert",
+      "nameEn": "Brighter Together Our Grand Concert",
+      "nameJp": "つなげ、照らせ、ひかれ。私たちのグランドライブ",
+      "globalStart": "2026-07-22",
+      "summary": "Career goals return, with promo concerts during the run and a Grand Concert in senior year.",
+      "mechanic": "Training builds performance points. Lessons teach songs that add concert bonuses. The post-career turns are still the URA Finale.",
+      "statCaps": {
+        "speed": 1600,
+        "stamina": 1300,
+        "power": 1300,
+        "guts": 1500,
+        "wit": 1300
+      },
+      "hardCap": 2000,
+      "linkedCharacters": [
+        "Smart Falcon",
+        "Agnes Tachyon",
+        "Silence Suzuka",
+        "Mihono Bourbon",
+        "Light Hello"
+      ],
+      "keepsCharacterGoals": true,
+      "ending": "ura",
+      "sources": [
+        "GameTora public data file scenarios (name, date, linked characters)",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/536350",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/607279",
+        "https://gametora.com/umamusume/scenarios"
+      ]
+    },
+    {
+      "id": "trackblazer",
+      "nameEn": "Trackblazer: Start of the Climax",
+      "nameJp": "Make a new track!!～クライマックス開幕～",
+      "globalStart": "2026-03-12",
+      "summary": "A race-heavy career with no fixed trainee goals. Shop items come from placing, and Twinkle Star Climax replaces the URA Finale.",
+      "mechanic": "You choose the races. There is no required goal list. The ending is Twinkle Star Climax rather than the URA Finale.",
+      "statCaps": {
+        "speed": 1200,
+        "stamina": 1900,
+        "power": 1200,
+        "guts": 1200,
+        "wit": 1500
+      },
+      "hardCap": 2000,
+      "linkedCharacters": [],
+      "keepsCharacterGoals": false,
+      "ending": "climax",
+      "sources": [
+        "GameTora public data file scenarios (name, date, linked characters)",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/536350",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/607279",
+        "https://gametora.com/umamusume/scenarios"
+      ]
+    },
+    {
+      "id": "grandmasters",
+      "nameEn": "Grandmasters Legacies Immortal",
+      "nameJp": "グランドマスターズ-継ぐ者達へ-",
+      "globalStart": "2026-12-01",
+      "summary": "Standard career goals, plus a year-end special race each year. The Grandmasters race replaces the URA Finale.",
+      "mechanic": "Training collects Insight Fragments. Eight fragments call a Divine Wisdom buff for that turn. You race the Three Goddesses at the end.",
+      "statCaps": {
+        "speed": 1500,
+        "stamina": 1400,
+        "power": 1500,
+        "guts": 1300,
+        "wit": 1300
+      },
+      "hardCap": 2000,
+      "linkedCharacters": [
+        "Darley Arabian"
+      ],
+      "keepsCharacterGoals": true,
+      "ending": "grandmasters",
+      "sources": [
+        "GameTora public data file scenarios (name, date, linked characters)",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/536350",
+        "https://game8.co/games/Umamusume-Pretty-Derby/archives/607279",
+        "https://gametora.com/umamusume/scenarios"
+      ]
+    }
+  ]
+}
