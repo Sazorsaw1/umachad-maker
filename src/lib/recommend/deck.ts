@@ -105,7 +105,10 @@ export type DeckCard = {
 };
 
 export type DeckResult = {
+  /** Filled slots only, main cards first and the borrow card last when there is one. */
   cards: DeckCard[];
+  /** Always six positions. Index 5 is the borrow slot and stays empty until borrowing is on. */
+  slots: Array<DeckCard | null>;
   notes: string[];
 };
 
@@ -134,22 +137,11 @@ export function pickDeck(
     .sort((a, b) => b.score - a.score || a.card.id.localeCompare(b.card.id));
 
   let pool = scored.filter((row) => !excluded.has(row.card.id));
-  let borrowId: string | null = null;
+
+  // The sixth slot is reserved for a borrow. The first five come from the usable pool.
+  const mainSlots = Math.max(1, rules.deckSize - 1);
   if (options.useOwnedOnly) {
-    const ownedRows = pool.filter((row) => owned.has(row.card.id));
-    if (options.allowBorrow) {
-      const borrow = pool.find((row) => !owned.has(row.card.id));
-      borrowId = borrow?.card.id ?? null;
-      pool = borrow ? [...ownedRows, borrow] : ownedRows;
-      if (!borrow) notes.push("No unowned card is left to borrow.");
-    } else {
-      pool = ownedRows;
-    }
-    if (pool.length < rules.deckSize) {
-      notes.push(
-        `The owned box has ${ownedRows.length} usable card${ownedRows.length === 1 ? "" : "s"}, so the deck cannot fill all ${rules.deckSize} slots.`,
-      );
-    }
+    pool = pool.filter((row) => owned.has(row.card.id));
   }
 
   const pinned = new Set(options.pinnedIds.filter((id) => pool.some((row) => row.card.id === id)));
@@ -166,6 +158,7 @@ export function pickDeck(
 
   const tryAdd = (row: (typeof pool)[number], relax: boolean) => {
     if (chosen.some((c) => c.card.id === row.card.id)) return;
+    if (chosen.length >= mainSlots) return;
     const isFriend = row.card.type === "friend" || row.card.type === "group";
     const count = typeCount.get(row.card.type) ?? 0;
     if (!relax && !isFriend && count >= rules.maxPerType) return;
@@ -186,27 +179,58 @@ export function pickDeck(
   }
 
   for (const row of pool) {
-    if (chosen.length >= rules.deckSize) break;
+    if (chosen.length >= mainSlots) break;
     tryAdd(row, false);
   }
   for (const row of pool) {
-    if (chosen.length >= rules.deckSize) break;
+    if (chosen.length >= mainSlots) break;
     tryAdd(row, true);
   }
 
-  if (chosen.length < rules.deckSize && !options.useOwnedOnly) {
+  const taken = new Set(chosen.map((row) => row.card.id));
+  let borrowRow: (typeof pool)[number] | null = null;
+  if (options.allowBorrow) {
+    borrowRow =
+      scored.find((row) => {
+        if (excluded.has(row.card.id) || taken.has(row.card.id)) return false;
+        if (options.useOwnedOnly && owned.has(row.card.id)) return false;
+        return true;
+      }) ?? null;
+    if (!borrowRow) notes.push("No card is left to borrow.");
+  }
+
+  if (options.useOwnedOnly && pool.length < mainSlots) {
+    notes.push(
+      `The owned box has ${pool.length} usable card${pool.length === 1 ? "" : "s"}, so the deck cannot fill all ${rules.deckSize} slots.`,
+    );
+  } else if (!options.useOwnedOnly && chosen.length < mainSlots) {
     notes.push(`Only ${chosen.length} cards fit the current filters.`);
   }
 
-  const cards: DeckCard[] = chosen
+  const mainCards: DeckCard[] = chosen
     .map((row) => ({
       cardId: row.card.id,
       score: row.score,
       reason: row.reason,
-      borrowed: row.card.id === borrowId,
+      borrowed: false,
       pinned: pinned.has(row.card.id),
     }))
     .sort((a, b) => b.score - a.score || a.cardId.localeCompare(b.cardId));
 
-  return { cards, notes };
+  const slots: Array<DeckCard | null> = Array.from({ length: rules.deckSize }, () => null);
+  mainCards.forEach((card, index) => {
+    if (index < mainSlots) slots[index] = card;
+  });
+  const borrowCard: DeckCard | null = borrowRow
+    ? {
+        cardId: borrowRow.card.id,
+        score: borrowRow.score,
+        reason: borrowRow.reason,
+        borrowed: true,
+        pinned: pinned.has(borrowRow.card.id),
+      }
+    : null;
+  slots[rules.deckSize - 1] = borrowCard;
+
+  return { cards: slots.filter((slot): slot is DeckCard => slot !== null), slots, notes };
 }

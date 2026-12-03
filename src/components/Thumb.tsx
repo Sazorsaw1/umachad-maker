@@ -11,6 +11,8 @@ type Props = {
   detail?: string;
   eager?: boolean;
   size?: "icon" | "detail";
+  /** Stretch the thumbnail to its parent. Used by the deck tiles. */
+  fill?: boolean;
 };
 
 export function useImagesEnabled() {
@@ -36,7 +38,7 @@ export function setImagesEnabled(on: boolean) {
   window.dispatchEvent(new Event("umachad-images"));
 }
 
-export function Thumb({ name, alt, icon, detail, eager = false, size = "icon" }: Props) {
+export function Thumb({ name, alt, icon, detail, eager = false, size = "icon", fill = false }: Props) {
   const enabled = useImagesEnabled();
   const [failed, setFailed] = useState(false);
   const px = size === "detail" ? 96 : 48;
@@ -44,8 +46,8 @@ export function Thumb({ name, alt, icon, detail, eager = false, size = "icon" }:
     return (
       <span
         aria-hidden
-        className="grid shrink-0 place-items-center rounded-md bg-ink text-xs font-semibold tracking-wide text-paper"
-        style={{ width: px, height: px }}
+        className={`grid place-items-center bg-ink text-xs font-semibold tracking-wide text-paper ${fill ? "absolute inset-0 h-full w-full" : "shrink-0 rounded-md"}`}
+        style={fill ? undefined : { width: px, height: px }}
       >
         {initials(name)}
       </span>
@@ -62,12 +64,12 @@ export function Thumb({ name, alt, icon, detail, eager = false, size = "icon" }:
       srcSet={`${iconSrc} 160w, ${detailSrc} 256w`}
       sizes={size === "detail" ? "96px" : "48px"}
       alt={alt}
-      width={px}
-      height={px}
+      width={fill ? 160 : px}
+      height={fill ? 160 : px}
       loading={eager ? "eager" : "lazy"}
       decoding="async"
-      className="shrink-0 rounded-md bg-line object-cover"
-      style={{ width: px, height: px }}
+      className={fill ? "absolute inset-0 h-full w-full bg-line object-cover" : "shrink-0 rounded-md bg-line object-cover"}
+      style={fill ? undefined : { width: px, height: px }}
       onError={() => setFailed(true)}
     />
   );

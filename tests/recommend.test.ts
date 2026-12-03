@@ -17,9 +17,11 @@ describe("deck recommendation", () => {
     expect(sprintNeeds.speed).toBeGreaterThan(longNeeds.speed);
   });
 
-  it("returns a type-balanced six-card deck with reasons", () => {
+  it("fills five cards and leaves the borrow slot empty until borrowing is on", () => {
     const plan = planCareer({ characterId: "special-week", scenarioId: "ura-finale" });
-    expect(plan.deck.cards).toHaveLength(6);
+    expect(plan.deck.slots).toHaveLength(6);
+    expect(plan.deck.slots[5]).toBeNull();
+    expect(plan.deck.cards).toHaveLength(5);
     const types = plan.deck.cards.map((row) => dataset.supportCards.find((c) => c.id === row.cardId)!.type);
     expect(new Set(types).size).toBeGreaterThan(1);
     for (const type of types) {
@@ -28,6 +30,15 @@ describe("deck recommendation", () => {
     }
     for (const card of plan.deck.cards) expect(card.reason.length).toBeGreaterThan(10);
     expect(plan.ruleVersion).toBe(dataset.rules.version);
+
+    const borrowing = planCareer({
+      characterId: "special-week",
+      scenarioId: "ura-finale",
+      allowBorrow: true,
+    });
+    expect(borrowing.deck.slots[5]?.borrowed).toBe(true);
+    const mainIds = borrowing.deck.slots.slice(0, 5).map((slot) => slot?.cardId);
+    expect(mainIds).not.toContain(borrowing.deck.slots[5]?.cardId);
   });
 
   it("keeps a pinned card and drops an excluded one", () => {
@@ -62,6 +73,7 @@ describe("deck recommendation", () => {
       ownedIds: owned,
     });
     expect(closed.deck.cards.length).toBeLessThanOrEqual(3);
+    expect(closed.deck.slots[5]).toBeNull();
     for (const card of closed.deck.cards) expect(owned).toContain(card.cardId);
     expect(closed.deck.notes.join(" ")).toMatch(/cannot fill/i);
 
@@ -75,7 +87,11 @@ describe("deck recommendation", () => {
     const borrowed = open.deck.cards.filter((c) => !owned.includes(c.cardId));
     expect(borrowed).toHaveLength(1);
     expect(borrowed[0].borrowed).toBe(true);
+    expect(open.deck.slots[5]?.cardId).toBe(borrowed[0].cardId);
     expect(open.deck.cards.length).toBe(4);
+    for (const slot of open.deck.slots.slice(0, 5)) {
+      if (slot) expect(owned).toContain(slot.cardId);
+    }
   });
 
   it("sorts equal scores by id", () => {

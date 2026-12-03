@@ -1,10 +1,8 @@
 # UmaChad Maker
 
-UmaChad Maker plans a career in **Umamusume: Pretty Derby (Global)**. Pick a trainee and a scenario. The app returns a six-card support deck, a race schedule, and guideline stat targets. The rules are deterministic and the data is versioned JSON in the repo. Nothing is scraped while the site is running.
+I got tired of planning Uma Musume careers across a pile of tabs, so I made a small planner for the Global server. You pick a trainee and a scenario. It suggests a support deck, a race schedule, and some stat numbers to aim for. The suggestions come from rules and JSON in this repo. The site does not scrape anything while it runs, and a plan is a starting point, not a promise that the run will go well.
 
-![Career plan for Special Week in URA Finale](docs/screenshots/plan-desktop.png)
-
-![Trainee list](docs/screenshots/trainees-desktop.png)
+![Career plan, with the support deck in one row](docs/screenshots/plan-desktop.png)
 
 ## Disclaimer
 
@@ -12,83 +10,50 @@ UmaChad Maker is an unofficial fan project. It is not affiliated with or endorse
 
 Images are small thumbnails used only to identify game content, and they will be removed on request. Data is compiled from community sources, which are credited below. Recommendations are heuristics, not a promise that a plan will win.
 
-The [MIT license](LICENSE) covers the code in this repository. It does not cover game data, names, or art.
+## What it does
 
-## Features
+You can search the trainees in the dataset and filter them by distance and running style, then pick one of the five Global scenarios. The deck is six slots in a row (two rows of three on a phone). The first five are recommendations for that trainee. The last slot is always marked Borrow. It stays empty until you turn borrowing on, and then it fills with one extra card. If you have marked cards you own, you can limit the first five to that box.
 
-- Searchable trainee list with distance and style filters, and a scenario picker for the five Global careers.
-- A ranked six-card deck, balanced by training type, with a short reason on each card.
-- An owned-card checklist in the browser (`localStorage`). Filter the deck to that box. A borrowed-card slot adds at most one other card, and it is off unless you turn it on.
-- A schedule that locks career goals first, then suggests optional G1–G3 races that fit surface and distance. Fan and race-count goals pull in races before the deadline. Back-to-back optional races are flagged.
-- Guideline Speed, Stamina, Power, Guts, and Wit for the longest race on the plan.
-- Low-resolution WebP thumbnails (about 160px and 256px) with lazy loading and an initials fallback. One config flag turns images off.
-- Pin, exclude, drop an optional race, or switch a goal branch, and the plan updates. Required goals stay.
+The schedule puts required career goals on their dates and then suggests optional G1, G2, and G3 races that fit the trainee's surface and distance. If a goal needs fans or a certain number of races, it tries to add those before the deadline. Three optional races in a row get a warning. You can pin or drop a card, drop an optional race, or switch a goal that has a branch, and the plan updates. Required goals stay put.
 
-## Demo
+Stat targets are guidelines for Speed, Stamina, Power, Guts, and Wit, based on the longest race in the plan.
 
-Not deployed yet. The app is ready for the default Vercel URL; there is no custom domain. The committed dataset is **0.1.0** (3 Dec 2026).
+## How a recommendation is chosen
 
-## Quick start
+The trainee's best distance and usual running style decide which stats matter. A long trainee wants more stamina. A front runner wants more speed. A late surger or end closer wants more power. Those weights live in `data/global/rules.json`, not buried in the code.
+
+Each support card is scored from how well its training type matches, plus friendship and training numbers at max level, useful skill hints, a bonus if it links to the scenario, and race bonus. The first five slots stay mixed, so you do not get five speed cards. Ties break by id, which keeps the tests stable. The borrow slot, when you turn it on, is the best card that is not already in those five. If you are filtering to cards you own, that borrow is a card you did not check.
+
+Races work the same way. Goals are locked. Optional races need a decent aptitude (A by default) on the surface and the distance. Stat targets then follow the longest race you actually kept, and they stop at the scenario's cap.
+
+There is more background in [docs/PRD.md](docs/PRD.md) if you want it.
+
+## Running it locally
 
 ```bash
 npm ci
 npm test
-npm run validate:data
-npm run check:images
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). `npm run build && npm start` serves the production build.
+Open http://localhost:3000. `npm run build && npm start` is the production build.
 
-Thumbnails are already in `public/img`. Rebuild them, after a dataset compile, with `npm run images:build`. That script needs network access and is not part of CI.
+`npm run validate:data` checks the JSON. `npm run check:images` checks that the thumbnails are WebP and under the size budget. Those thumbnails are already in `public/img`. `npm run images:build` rebuilds them after a data compile. That script needs the network, and CI does not run it.
 
-## How recommendations work
+To add a trainee or card later, edit `scripts/compile_dataset.py`, run it by hand, rebuild thumbnails if you have new art, then validate and test. Note the change in `data/changelog.md`. What is still unverified is written up in [data/README.md](data/README.md).
 
-`planCareer` in `src/lib/plan.ts` is deterministic for a dataset version, the rule config, and the options you set.
+## Data and credits
 
-1. The trainee's best distance (the longest one at their top grade) and default style pick stat weights from `data/global/rules.json`. A long race raises stamina. A front runner raises speed. A late surger or end closer raises power.
-2. Each support card is scored from training-type match, specialty priority, friendship and training effects at max level, relevant skill hints, a scenario-link bonus, and race bonus. The deck is six cards, at most three of one training type, and at most one friend or group card unless you pin more. Ties break by id.
-3. Career goals are placed on their turns and cannot be removed. If a goal is a branch (Daiwa Scarlet's Oaks or Derby, for example), one race is chosen from aptitude and you can switch it. Optional races must meet the aptitude threshold (A by default) on surface and distance. Fan and race-count goals add races before the deadline. A few extra fitting races are added when they do not stack three optional races in a row.
-4. Stat targets scale stamina to the longest planned race and take the other stats from the distance and style tables in the rule file, then clamp to the scenario cap. They are guidelines.
+Names, aptitudes, goals, the race calendar, support-card effects, skills, and scenario dates come from [GameTora](https://gametora.com/umamusume)'s public data files. The thumbnails were resized from images on that site. Scenario writeups, stat caps, and the Grandmasters race names were checked against [Game8](https://game8.co/games/Umamusume-Pretty-Derby/archives/536350). The optional-race warning odds are the approximate numbers from [Uma Reference](https://www.umareference.com/guide/optional-races) (Global edition, 26 Aug 2026). The longer credit list is [data/sources.md](data/sources.md).
 
-The full product notes are in [docs/PRD.md](docs/PRD.md). Weights live in [data/global/rules.json](data/global/rules.json), not in the scoring code.
+Character and card art is Cygames'. The pictures here are small identification thumbnails. Turn them off with `enabled` in `src/config/images.ts`, or with the Images checkbox on a plan. If you want one removed, it comes out.
 
-## Updating data
+This repo does not include full-resolution art, ripped client files, audio, training-event scripts, or account data. Japanese-server-only content is not in the dataset.
 
-When Global adds a trainee, card, or scenario:
+## Tech
 
-1. Edit the name list or selection rules in `scripts/compile_dataset.py` if you want them in the subset, then run `python3 scripts/compile_dataset.py --download` and `python3 scripts/compile_dataset.py`. The download is manual. CI does not run it.
-2. `npm run images:build` writes WebP thumbnails. Do not commit full-resolution art.
-3. Adjust `data/global/rules.json` only if a new mechanic needs a weight or cap.
-4. `npm run validate:data`, `npm test`, and `npm run check:images`. CI runs the same checks, plus lint, typecheck, and the production build. A thumbnail over 26KB, or a file that is not WebP, fails the build.
-5. Add a line to `data/changelog.md`.
-
-Details, including what is still unverified, are in [data/README.md](data/README.md).
-
-## Images
-
-Icons are about 160px on the long edge. Detail thumbs are about 256px. The size budget is 26KB per file. `src/config/images.ts` is the switch: set `enabled` to `false`, or point `publicPath` at another directory. The plan page also has an Images checkbox stored in the browser. If a rights holder asks, turn the flag off, delete the files, and note it in the changelog.
-
-## Data sources
-
-- [GameTora](https://gametora.com/umamusume) public data files: names, aptitudes, goals, the race calendar, support-card effects, skills, scenario dates, and the images that were resized into thumbnails.
-- [Game8](https://game8.co/games/Umamusume-Pretty-Derby/archives/536350) for scenario summaries, stat caps, and Grandmasters race names.
-- [Uma Reference](https://www.umareference.com/guide/optional-races) (Global edition, 26 Aug 2026) for optional-race penalty odds. Those odds are approximate and live in the rule config.
-
-The full attribution list is [data/sources.md](data/sources.md).
-
-This repo does not include full-resolution or ripped client assets, audio, training-event scripts, account data, or secrets. Japanese-server-only content is not in the dataset.
-
-## Stack
-
-Next.js (App Router), TypeScript, Tailwind CSS, Zod, and Vitest. Static JSON. No backend and no database. Deployable to Vercel as-is.
-
-## Roadmap
-
-Done in this version: Global deck, schedule, and stat targets, thumbnails, the owned-card checklist, and the borrow toggle.
-
-Not in this version: saved plans, shareable URLs, limit-break levels, a Discord bot, Japanese-server data, and a Champions Meeting builder.
+Next.js (App Router), TypeScript, Tailwind, Zod, and Vitest. The data is static JSON. There is no backend.
 
 ## License
 
-Code: [MIT](LICENSE). Game names and artwork: Cygames, Inc.
+The code is [MIT](LICENSE). That license does not cover the game's names or artwork, which stay with Cygames, Inc.

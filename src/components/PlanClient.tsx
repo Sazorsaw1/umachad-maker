@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useMemo } from "react";
-import { Thumb, setImagesEnabled, useImagesEnabled } from "@/components/Thumb";
+import { DeckBoard } from "@/components/DeckBoard";
+import { setImagesEnabled, useImagesEnabled } from "@/components/Thumb";
 import { dataset } from "@/lib/dataset";
 import { STYLE_LABEL } from "@/lib/grades";
 import { planCareer } from "@/lib/plan";
@@ -44,7 +45,7 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
   }
 
   return (
-    <div className="max-w-reading">
+    <div>
       <p className="text-sm text-ink/60">
         <Link href={`/trainee/${character.id}`} className="text-turf underline-offset-4 hover:underline">{character.nameEn}</Link>
         {" · "}{scenario.nameEn}
@@ -81,48 +82,33 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
           </label>
           <Link href="/box" className="text-turf underline">Edit card box ({prefs.ownedIds.length})</Link>
         </div>
-        <p className="mt-2 text-ink/60">Borrow stays off unless you check it, and it only adds a card when the owned filter is on. Pins and exclusions update the plan immediately.</p>
+        <p className="mt-2 text-ink/60">The last slot is the borrow slot. It stays labeled Borrow either way, and it fills with one recommended borrow when this is checked. Pins and exclusions update the plan immediately.</p>
       </section>
 
-      <section className="mt-8">
-        <h2 className="font-display text-2xl">Support deck</h2>
-        {plan.deck.notes.map((note) => <p key={note} className="mt-2 text-sm text-crimson">{note}</p>)}
-        {plan.deck.cards.length === 0 && <p className="mt-2 text-sm">No cards matched. Add cards to your box or turn the owned filter off.</p>}
-        <ol className="mt-3 space-y-2">
-          {plan.deck.cards.map((row, index) => {
-            const card = cardById.get(row.cardId);
-            if (!card) return null;
-            const image = imageById.get(card.id);
-            return (
-              <li key={card.id} className="flex gap-3 rounded-xl border border-line bg-card p-3">
-                <span className="w-5 pt-1 text-sm text-ink/40">{index + 1}</span>
-                <Thumb name={card.nameEn} alt={image?.alt ?? card.nameEn} icon={image?.icon} detail={image?.detail} eager={index < 2} />
-                <div className="min-w-0 flex-1">
-                  <p className="font-medium">
-                    {card.nameEn} <span className="font-normal text-ink/60">{card.titleEn}</span>
-                  </p>
-                  <p className="text-xs uppercase tracking-wide text-ink/50">
-                    {card.rarity} {card.type} · score {row.score}
-                    {row.borrowed ? " · borrowed" : ""}
-                    {row.pinned ? " · pinned" : ""}
-                  </p>
-                  <p className="mt-1 text-sm leading-relaxed text-ink/80">{row.reason}</p>
-                  <div className="mt-2 flex gap-3 text-xs">
-                    <button type="button" className="text-turf underline" onClick={() => update({ pinnedIds: toggleId(prefs.pinnedIds, card.id), excludedIds: prefs.excludedIds.filter((id) => id !== card.id) })}>
-                      {row.pinned ? "Unpin" : "Pin"}
-                    </button>
-                    <button type="button" className="text-crimson underline" onClick={() => update({ excludedIds: toggleId(prefs.excludedIds, card.id), pinnedIds: prefs.pinnedIds.filter((id) => id !== card.id) })}>
-                      Exclude
-                    </button>
-                  </div>
-                </div>
-              </li>
-            );
-          })}
-        </ol>
-      </section>
+      <div className="mt-8">
+        <DeckBoard
+          character={character}
+          characterImage={imageById.get(character.id)}
+          slots={plan.deck.slots}
+          cardsById={cardById}
+          imagesById={imageById}
+          notes={plan.deck.notes}
+          onPin={(cardId, pinned) =>
+            update({
+              pinnedIds: pinned ? prefs.pinnedIds.filter((id) => id !== cardId) : toggleId(prefs.pinnedIds, cardId),
+              excludedIds: prefs.excludedIds.filter((id) => id !== cardId),
+            })
+          }
+          onExclude={(cardId) =>
+            update({
+              excludedIds: toggleId(prefs.excludedIds, cardId),
+              pinnedIds: prefs.pinnedIds.filter((id) => id !== cardId),
+            })
+          }
+        />
+      </div>
 
-      <section className="mt-8">
+      <section className="mt-8 max-w-reading">
         <h2 className="font-display text-2xl">Race schedule</h2>
         <p className="mt-1 text-sm text-ink/70">Required goals stay on the calendar. Optional races are suggestions you can drop. Empty stretches are training and rest.</p>
         {plan.schedule.notes.map((note) => <p key={note} className="mt-2 text-sm text-ink/80">{note}</p>)}
@@ -186,7 +172,7 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
         )}
       </section>
 
-      <section className="mt-8">
+      <section className="mt-8 max-w-reading">
         <h2 className="font-display text-2xl">Stat targets</h2>
         <p className="mt-1 text-sm leading-relaxed text-ink/75">{plan.targets.summary}</p>
         <dl className="mt-3 grid grid-cols-5 gap-2 text-center">
@@ -203,7 +189,7 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
         </p>
       </section>
 
-      <aside className="mt-8 rounded-xl border border-ink/15 bg-ink px-4 py-4 text-sm leading-relaxed text-paper/85">
+      <aside className="mt-8 max-w-reading rounded-xl border border-ink/15 bg-ink px-4 py-4 text-sm leading-relaxed text-paper/85">
         <p>
           Unofficial fan project, not affiliated with or endorsed by Cygames, Inc. Character and card art is the property of Cygames, Inc., shown here only as small thumbnails for identification, and will be removed on request.
         </p>

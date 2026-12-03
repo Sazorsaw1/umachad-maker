@@ -32,7 +32,7 @@ export type CareerPlan = {
 export function planCareer(request: PlanRequest, data: Dataset = defaultDataset): CareerPlan {
   const character = data.characters.find((c) => c.id === request.characterId);
   const scenario = data.scenarios.find((s) => s.id === request.scenarioId);
-  const emptyDeck: DeckResult = { cards: [], notes: [] };
+  const emptyDeck: DeckResult = { cards: [], slots: Array.from({ length: 6 }, () => null), notes: [] };
   const emptySchedule: ScheduleResult = { races: [], rows: [], warnings: [], notes: [], goals: [] };
   if (!character || !scenario) {
     return {
