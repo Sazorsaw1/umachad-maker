@@ -1,0 +1,707 @@
+[
+  {
+    "id": "agnes-tachyon",
+    "kind": "character",
+    "entityId": "agnes-tachyon",
+    "alt": "Agnes Tachyon",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1032_103201.png",
+    "icon": "characters/agnes-tachyon-160.webp",
+    "detail": "characters/agnes-tachyon-256.webp"
+  },
+  {
+    "id": "air-groove",
+    "kind": "character",
+    "entityId": "air-groove",
+    "alt": "Air Groove",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1018_101801.png",
+    "icon": "characters/air-groove-160.webp",
+    "detail": "characters/air-groove-256.webp"
+  },
+  {
+    "id": "daiwa-scarlet",
+    "kind": "character",
+    "entityId": "daiwa-scarlet",
+    "alt": "Daiwa Scarlet",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1009_100901.png",
+    "icon": "characters/daiwa-scarlet-160.webp",
+    "detail": "characters/daiwa-scarlet-256.webp"
+  },
+  {
+    "id": "el-condor-pasa",
+    "kind": "character",
+    "entityId": "el-condor-pasa",
+    "alt": "El Condor Pasa",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1014_101401.png",
+    "icon": "characters/el-condor-pasa-160.webp",
+    "detail": "characters/el-condor-pasa-256.webp"
+  },
+  {
+    "id": "gold-ship",
+    "kind": "character",
+    "entityId": "gold-ship",
+    "alt": "Gold Ship",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1007_100701.png",
+    "icon": "characters/gold-ship-160.webp",
+    "detail": "characters/gold-ship-256.webp"
+  },
+  {
+    "id": "grass-wonder",
+    "kind": "character",
+    "entityId": "grass-wonder",
+    "alt": "Grass Wonder",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1011_101101.png",
+    "icon": "characters/grass-wonder-160.webp",
+    "detail": "characters/grass-wonder-256.webp"
+  },
+  {
+    "id": "haru-urara",
+    "kind": "character",
+    "entityId": "haru-urara",
+    "alt": "Haru Urara",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1052_105201.png",
+    "icon": "characters/haru-urara-160.webp",
+    "detail": "characters/haru-urara-256.webp"
+  },
+  {
+    "id": "king-halo",
+    "kind": "character",
+    "entityId": "king-halo",
+    "alt": "King Halo",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1061_106101.png",
+    "icon": "characters/king-halo-160.webp",
+    "detail": "characters/king-halo-256.webp"
+  },
+  {
+    "id": "kitasan-black",
+    "kind": "character",
+    "entityId": "kitasan-black",
+    "alt": "Kitasan Black",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1068_106801.png",
+    "icon": "characters/kitasan-black-160.webp",
+    "detail": "characters/kitasan-black-256.webp"
+  },
+  {
+    "id": "maruzensky",
+    "kind": "character",
+    "entityId": "maruzensky",
+    "alt": "Maruzensky",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1004_100401.png",
+    "icon": "characters/maruzensky-160.webp",
+    "detail": "characters/maruzensky-256.webp"
+  },
+  {
+    "id": "mayano-top-gun",
+    "kind": "character",
+    "entityId": "mayano-top-gun",
+    "alt": "Mayano Top Gun",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1024_102401.png",
+    "icon": "characters/mayano-top-gun-160.webp",
+    "detail": "characters/mayano-top-gun-256.webp"
+  },
+  {
+    "id": "mejiro-mcqueen",
+    "kind": "character",
+    "entityId": "mejiro-mcqueen",
+    "alt": "Mejiro McQueen",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1013_101301.png",
+    "icon": "characters/mejiro-mcqueen-160.webp",
+    "detail": "characters/mejiro-mcqueen-256.webp"
+  },
+  {
+    "id": "mr-c-b",
+    "kind": "character",
+    "entityId": "mr-c-b",
+    "alt": "Mr. C.B.",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1057_105701.png",
+    "icon": "characters/mr-c-b-160.webp",
+    "detail": "characters/mr-c-b-256.webp"
+  },
+  {
+    "id": "nice-nature",
+    "kind": "character",
+    "entityId": "nice-nature",
+    "alt": "Nice Nature",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1060_106001.png",
+    "icon": "characters/nice-nature-160.webp",
+    "detail": "characters/nice-nature-256.webp"
+  },
+  {
+    "id": "oguri-cap",
+    "kind": "character",
+    "entityId": "oguri-cap",
+    "alt": "Oguri Cap",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1006_100601.png",
+    "icon": "characters/oguri-cap-160.webp",
+    "detail": "characters/oguri-cap-256.webp"
+  },
+  {
+    "id": "rice-shower",
+    "kind": "character",
+    "entityId": "rice-shower",
+    "alt": "Rice Shower",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1030_103001.png",
+    "icon": "characters/rice-shower-160.webp",
+    "detail": "characters/rice-shower-256.webp"
+  },
+  {
+    "id": "silence-suzuka",
+    "kind": "character",
+    "entityId": "silence-suzuka",
+    "alt": "Silence Suzuka",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1002_100201.png",
+    "icon": "characters/silence-suzuka-160.webp",
+    "detail": "characters/silence-suzuka-256.webp"
+  },
+  {
+    "id": "smart-falcon",
+    "kind": "character",
+    "entityId": "smart-falcon",
+    "alt": "Smart Falcon",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1046_104601.png",
+    "icon": "characters/smart-falcon-160.webp",
+    "detail": "characters/smart-falcon-256.webp"
+  },
+  {
+    "id": "special-week",
+    "kind": "character",
+    "entityId": "special-week",
+    "alt": "Special Week",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1001_100101.png",
+    "icon": "characters/special-week-160.webp",
+    "detail": "characters/special-week-256.webp"
+  },
+  {
+    "id": "super-creek",
+    "kind": "character",
+    "entityId": "super-creek",
+    "alt": "Super Creek",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1045_104501.png",
+    "icon": "characters/super-creek-160.webp",
+    "detail": "characters/super-creek-256.webp"
+  },
+  {
+    "id": "symboli-rudolf",
+    "kind": "character",
+    "entityId": "symboli-rudolf",
+    "alt": "Symboli Rudolf",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1017_101701.png",
+    "icon": "characters/symboli-rudolf-160.webp",
+    "detail": "characters/symboli-rudolf-256.webp"
+  },
+  {
+    "id": "taiki-shuttle",
+    "kind": "character",
+    "entityId": "taiki-shuttle",
+    "alt": "Taiki Shuttle",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1010_101001.png",
+    "icon": "characters/taiki-shuttle-160.webp",
+    "detail": "characters/taiki-shuttle-256.webp"
+  },
+  {
+    "id": "tokai-teio",
+    "kind": "character",
+    "entityId": "tokai-teio",
+    "alt": "Tokai Teio",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1003_100301.png",
+    "icon": "characters/tokai-teio-160.webp",
+    "detail": "characters/tokai-teio-256.webp"
+  },
+  {
+    "id": "twin-turbo",
+    "kind": "character",
+    "entityId": "twin-turbo",
+    "alt": "Twin Turbo",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1066_106601.png",
+    "icon": "characters/twin-turbo-160.webp",
+    "detail": "characters/twin-turbo-256.webp"
+  },
+  {
+    "id": "vodka",
+    "kind": "character",
+    "entityId": "vodka",
+    "alt": "Vodka",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1008_100801.png",
+    "icon": "characters/vodka-160.webp",
+    "detail": "characters/vodka-256.webp"
+  },
+  {
+    "id": "daiwa-scarlet-nothing-hard-work-can-t-solve",
+    "kind": "support-card",
+    "entityId": "daiwa-scarlet-nothing-hard-work-can-t-solve",
+    "alt": "Daiwa Scarlet (Nothing Hard Work Can't Solve!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20002.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20002.png",
+    "icon": "support-cards/daiwa-scarlet-nothing-hard-work-can-t-solve-160.webp",
+    "detail": "support-cards/daiwa-scarlet-nothing-hard-work-can-t-solve-256.webp"
+  },
+  {
+    "id": "hishi-amazon-reach-the-top",
+    "kind": "support-card",
+    "entityId": "hishi-amazon-reach-the-top",
+    "alt": "Hishi Amazon (Reach the Top!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20003.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20003.png",
+    "icon": "support-cards/hishi-amazon-reach-the-top-160.webp",
+    "detail": "support-cards/hishi-amazon-reach-the-top-256.webp"
+  },
+  {
+    "id": "air-groove-nothing-escapes-the-vice-prez",
+    "kind": "support-card",
+    "entityId": "air-groove-nothing-escapes-the-vice-prez",
+    "alt": "Air Groove (Nothing Escapes the Vice Prez)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20004.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20004.png",
+    "icon": "support-cards/air-groove-nothing-escapes-the-vice-prez-160.webp",
+    "detail": "support-cards/air-groove-nothing-escapes-the-vice-prez-256.webp"
+  },
+  {
+    "id": "mayano-top-gun-cute-cute",
+    "kind": "support-card",
+    "entityId": "mayano-top-gun-cute-cute",
+    "alt": "Mayano Top Gun (Cute + Cute = ?)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20007.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20007.png",
+    "icon": "support-cards/mayano-top-gun-cute-cute-160.webp",
+    "detail": "support-cards/mayano-top-gun-cute-cute-256.webp"
+  },
+  {
+    "id": "matikanefukukitaru-fate-s-forecast",
+    "kind": "support-card",
+    "entityId": "matikanefukukitaru-fate-s-forecast",
+    "alt": "Matikanefukukitaru (Fate's Forecast)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20016.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20016.png",
+    "icon": "support-cards/matikanefukukitaru-fate-s-forecast-160.webp",
+    "detail": "support-cards/matikanefukukitaru-fate-s-forecast-256.webp"
+  },
+  {
+    "id": "aoi-kiryuin-trainers-teamwork",
+    "kind": "support-card",
+    "entityId": "aoi-kiryuin-trainers-teamwork",
+    "alt": "Aoi Kiryuin (Trainers' Teamwork)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20021.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20021.png",
+    "icon": "support-cards/aoi-kiryuin-trainers-teamwork-160.webp",
+    "detail": "support-cards/aoi-kiryuin-trainers-teamwork-256.webp"
+  },
+  {
+    "id": "sweep-tosho-lamplit-training-of-a-witch-to-be",
+    "kind": "support-card",
+    "entityId": "sweep-tosho-lamplit-training-of-a-witch-to-be",
+    "alt": "Sweep Tosho (Lamplit Training of a Witch-to-Be)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20023.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20023.png",
+    "icon": "support-cards/sweep-tosho-lamplit-training-of-a-witch-to-be-160.webp",
+    "detail": "support-cards/sweep-tosho-lamplit-training-of-a-witch-to-be-256.webp"
+  },
+  {
+    "id": "zenno-rob-roy-the-perfect-book-for-you",
+    "kind": "support-card",
+    "entityId": "zenno-rob-roy-the-perfect-book-for-you",
+    "alt": "Zenno Rob Roy (The Perfect Book for You)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20028.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20028.png",
+    "icon": "support-cards/zenno-rob-roy-the-perfect-book-for-you-160.webp",
+    "detail": "support-cards/zenno-rob-roy-the-perfect-book-for-you-256.webp"
+  },
+  {
+    "id": "seeking-the-pearl-the-world-s-my-oyster",
+    "kind": "support-card",
+    "entityId": "seeking-the-pearl-the-world-s-my-oyster",
+    "alt": "Seeking the Pearl (The World's My Oyster)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20029.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20029.png",
+    "icon": "support-cards/seeking-the-pearl-the-world-s-my-oyster-160.webp",
+    "detail": "support-cards/seeking-the-pearl-the-world-s-my-oyster-256.webp"
+  },
+  {
+    "id": "sakura-bakushin-o-the-perfect-morning-greeting",
+    "kind": "support-card",
+    "entityId": "sakura-bakushin-o-the-perfect-morning-greeting",
+    "alt": "Sakura Bakushin O (The Perfect Morning Greeting!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20042.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20042.png",
+    "icon": "support-cards/sakura-bakushin-o-the-perfect-morning-greeting-160.webp",
+    "detail": "support-cards/sakura-bakushin-o-the-perfect-morning-greeting-256.webp"
+  },
+  {
+    "id": "curren-chan-cozy-cute-memory",
+    "kind": "support-card",
+    "entityId": "curren-chan-cozy-cute-memory",
+    "alt": "Curren Chan (Cozy Cute Memory \u266a)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20044.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20044.png",
+    "icon": "support-cards/curren-chan-cozy-cute-memory-160.webp",
+    "detail": "support-cards/curren-chan-cozy-cute-memory-256.webp"
+  },
+  {
+    "id": "silence-suzuka-beyond-this-shining-moment",
+    "kind": "support-card",
+    "entityId": "silence-suzuka-beyond-this-shining-moment",
+    "alt": "Silence Suzuka (Beyond This Shining Moment)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30002.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30002.png",
+    "icon": "support-cards/silence-suzuka-beyond-this-shining-moment-160.webp",
+    "detail": "support-cards/silence-suzuka-beyond-this-shining-moment-256.webp"
+  },
+  {
+    "id": "vodka-wild-rider",
+    "kind": "support-card",
+    "entityId": "vodka-wild-rider",
+    "alt": "Vodka (Wild Rider)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30005.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30005.png",
+    "icon": "support-cards/vodka-wild-rider-160.webp",
+    "detail": "support-cards/vodka-wild-rider-256.webp"
+  },
+  {
+    "id": "grass-wonder-fairest-fleur",
+    "kind": "support-card",
+    "entityId": "grass-wonder-fairest-fleur",
+    "alt": "Grass Wonder (Fairest Fleur)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30006.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30006.png",
+    "icon": "support-cards/grass-wonder-fairest-fleur-160.webp",
+    "detail": "support-cards/grass-wonder-fairest-fleur-256.webp"
+  },
+  {
+    "id": "el-condor-pasa-champion-s-passion",
+    "kind": "support-card",
+    "entityId": "el-condor-pasa-champion-s-passion",
+    "alt": "El Condor Pasa (Champion's Passion)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30007.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30007.png",
+    "icon": "support-cards/el-condor-pasa-champion-s-passion-160.webp",
+    "detail": "support-cards/el-condor-pasa-champion-s-passion-256.webp"
+  },
+  {
+    "id": "seiun-sky-foolproof-plan",
+    "kind": "support-card",
+    "entityId": "seiun-sky-foolproof-plan",
+    "alt": "Seiun Sky (Foolproof Plan)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30008.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30008.png",
+    "icon": "support-cards/seiun-sky-foolproof-plan-160.webp",
+    "detail": "support-cards/seiun-sky-foolproof-plan-256.webp"
+  },
+  {
+    "id": "fine-motion-wave-of-gratitude",
+    "kind": "support-card",
+    "entityId": "fine-motion-wave-of-gratitude",
+    "alt": "Fine Motion (Wave of Gratitude)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30010.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30010.png",
+    "icon": "support-cards/fine-motion-wave-of-gratitude-160.webp",
+    "detail": "support-cards/fine-motion-wave-of-gratitude-256.webp"
+  },
+  {
+    "id": "ines-fujin-watch-my-star-fly",
+    "kind": "support-card",
+    "entityId": "ines-fujin-watch-my-star-fly",
+    "alt": "Ines Fujin (Watch My Star Fly!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30011.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30011.png",
+    "icon": "support-cards/ines-fujin-watch-my-star-fly-160.webp",
+    "detail": "support-cards/ines-fujin-watch-my-star-fly-256.webp"
+  },
+  {
+    "id": "sakura-bakushin-o-eat-fast-yum-fast",
+    "kind": "support-card",
+    "entityId": "sakura-bakushin-o-eat-fast-yum-fast",
+    "alt": "Sakura Bakushin O (Eat Fast! Yum Fast!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30015.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30015.png",
+    "icon": "support-cards/sakura-bakushin-o-eat-fast-yum-fast-160.webp",
+    "detail": "support-cards/sakura-bakushin-o-eat-fast-yum-fast-256.webp"
+  },
+  {
+    "id": "super-creek-piece-of-mind",
+    "kind": "support-card",
+    "entityId": "super-creek-piece-of-mind",
+    "alt": "Super Creek (Piece of Mind)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30016.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30016.png",
+    "icon": "support-cards/super-creek-piece-of-mind-160.webp",
+    "detail": "support-cards/super-creek-piece-of-mind-256.webp"
+  },
+  {
+    "id": "haru-urara-urara-s-day-off",
+    "kind": "support-card",
+    "entityId": "haru-urara-urara-s-day-off",
+    "alt": "Haru Urara (Urara's Day Off!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30019.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30019.png",
+    "icon": "support-cards/haru-urara-urara-s-day-off-160.webp",
+    "detail": "support-cards/haru-urara-urara-s-day-off-256.webp"
+  },
+  {
+    "id": "biko-pegasus-double-carrot-punch",
+    "kind": "support-card",
+    "entityId": "biko-pegasus-double-carrot-punch",
+    "alt": "Biko Pegasus (Double Carrot Punch!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30020.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30020.png",
+    "icon": "support-cards/biko-pegasus-double-carrot-punch-160.webp",
+    "detail": "support-cards/biko-pegasus-double-carrot-punch-256.webp"
+  },
+  {
+    "id": "tazuna-hayakawa-tracen-reception",
+    "kind": "support-card",
+    "entityId": "tazuna-hayakawa-tracen-reception",
+    "alt": "Tazuna Hayakawa (Tracen Reception)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30021.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30021.png",
+    "icon": "support-cards/tazuna-hayakawa-tracen-reception-160.webp",
+    "detail": "support-cards/tazuna-hayakawa-tracen-reception-256.webp"
+  },
+  {
+    "id": "mejiro-palmer-go-ahead-and-laugh",
+    "kind": "support-card",
+    "entityId": "mejiro-palmer-go-ahead-and-laugh",
+    "alt": "Mejiro Palmer (Go Ahead and Laugh)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30027.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30027.png",
+    "icon": "support-cards/mejiro-palmer-go-ahead-and-laugh-160.webp",
+    "detail": "support-cards/mejiro-palmer-go-ahead-and-laugh-256.webp"
+  },
+  {
+    "id": "kitasan-black-fire-at-my-heels",
+    "kind": "support-card",
+    "entityId": "kitasan-black-fire-at-my-heels",
+    "alt": "Kitasan Black (Fire at My Heels)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30028.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30028.png",
+    "icon": "support-cards/kitasan-black-fire-at-my-heels-160.webp",
+    "detail": "support-cards/kitasan-black-fire-at-my-heels-256.webp"
+  },
+  {
+    "id": "satono-diamond-the-will-to-overtake",
+    "kind": "support-card",
+    "entityId": "satono-diamond-the-will-to-overtake",
+    "alt": "Satono Diamond (The Will to Overtake)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30029.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30029.png",
+    "icon": "support-cards/satono-diamond-the-will-to-overtake-160.webp",
+    "detail": "support-cards/satono-diamond-the-will-to-overtake-256.webp"
+  },
+  {
+    "id": "matikanetannhauser-just-keep-going",
+    "kind": "support-card",
+    "entityId": "matikanetannhauser-just-keep-going",
+    "alt": "Matikanetannhauser (Just Keep Going)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30030.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30030.png",
+    "icon": "support-cards/matikanetannhauser-just-keep-going-160.webp",
+    "detail": "support-cards/matikanetannhauser-just-keep-going-256.webp"
+  },
+  {
+    "id": "rice-shower-happiness-just-around-the-bend",
+    "kind": "support-card",
+    "entityId": "rice-shower-happiness-just-around-the-bend",
+    "alt": "Rice Shower (Happiness Just around the Bend)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30034.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30034.png",
+    "icon": "support-cards/rice-shower-happiness-just-around-the-bend-160.webp",
+    "detail": "support-cards/rice-shower-happiness-just-around-the-bend-256.webp"
+  },
+  {
+    "id": "riko-kashimoto-planned-perfection",
+    "kind": "support-card",
+    "entityId": "riko-kashimoto-planned-perfection",
+    "alt": "Riko Kashimoto (Planned Perfection)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30036.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30036.png",
+    "icon": "support-cards/riko-kashimoto-planned-perfection-160.webp",
+    "detail": "support-cards/riko-kashimoto-planned-perfection-256.webp"
+  },
+  {
+    "id": "nakayama-festa-43-8-1",
+    "kind": "support-card",
+    "entityId": "nakayama-festa-43-8-1",
+    "alt": "Nakayama Festa (43, 8, 1)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30043.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30043.png",
+    "icon": "support-cards/nakayama-festa-43-8-1-160.webp",
+    "detail": "support-cards/nakayama-festa-43-8-1-256.webp"
+  },
+  {
+    "id": "sweep-tosho-it-s-all-mine",
+    "kind": "support-card",
+    "entityId": "sweep-tosho-it-s-all-mine",
+    "alt": "Sweep Tosho (It's All Mine!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30045.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30045.png",
+    "icon": "support-cards/sweep-tosho-it-s-all-mine-160.webp",
+    "detail": "support-cards/sweep-tosho-it-s-all-mine-256.webp"
+  },
+  {
+    "id": "light-hello-from-the-ground-up",
+    "kind": "support-card",
+    "entityId": "light-hello-from-the-ground-up",
+    "alt": "Light Hello (From the Ground Up)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30052.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30052.png",
+    "icon": "support-cards/light-hello-from-the-ground-up-160.webp",
+    "detail": "support-cards/light-hello-from-the-ground-up-256.webp"
+  },
+  {
+    "id": "nice-nature-daring-to-dream",
+    "kind": "support-card",
+    "entityId": "nice-nature-daring-to-dream",
+    "alt": "Nice Nature (Daring to Dream)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30054.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30054.png",
+    "icon": "support-cards/nice-nature-daring-to-dream-160.webp",
+    "detail": "support-cards/nice-nature-daring-to-dream-256.webp"
+  },
+  {
+    "id": "king-halo-tonight-we-waltz",
+    "kind": "support-card",
+    "entityId": "king-halo-tonight-we-waltz",
+    "alt": "King Halo (Tonight, We Waltz)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30056.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30056.png",
+    "icon": "support-cards/king-halo-tonight-we-waltz-160.webp",
+    "detail": "support-cards/king-halo-tonight-we-waltz-256.webp"
+  },
+  {
+    "id": "tamamo-cross-beware-halloween-night",
+    "kind": "support-card",
+    "entityId": "tamamo-cross-beware-halloween-night",
+    "alt": "Tamamo Cross (Beware! Halloween Night!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30064.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30064.png",
+    "icon": "support-cards/tamamo-cross-beware-halloween-night-160.webp",
+    "detail": "support-cards/tamamo-cross-beware-halloween-night-256.webp"
+  },
+  {
+    "id": "zenno-rob-roy-magical-heroine",
+    "kind": "support-card",
+    "entityId": "zenno-rob-roy-magical-heroine",
+    "alt": "Zenno Rob Roy (Magical Heroine)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30065.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30065.png",
+    "icon": "support-cards/zenno-rob-roy-magical-heroine-160.webp",
+    "detail": "support-cards/zenno-rob-roy-magical-heroine-256.webp"
+  },
+  {
+    "id": "the-throne-s-assemblage-esteemed-and-adored",
+    "kind": "support-card",
+    "entityId": "the-throne-s-assemblage-esteemed-and-adored",
+    "alt": "The Throne's Assemblage (Esteemed and Adored)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30067.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30067.png",
+    "icon": "support-cards/the-throne-s-assemblage-esteemed-and-adored-160.webp",
+    "detail": "support-cards/the-throne-s-assemblage-esteemed-and-adored-256.webp"
+  },
+  {
+    "id": "curren-chan-cutie-pie-with-shining-eyes",
+    "kind": "support-card",
+    "entityId": "curren-chan-cutie-pie-with-shining-eyes",
+    "alt": "Curren Chan (Cutie Pie with Shining Eyes)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30068.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30068.png",
+    "icon": "support-cards/curren-chan-cutie-pie-with-shining-eyes-160.webp",
+    "detail": "support-cards/curren-chan-cutie-pie-with-shining-eyes-256.webp"
+  },
+  {
+    "id": "narita-brian-the-whistling-arrow-s-taunt",
+    "kind": "support-card",
+    "entityId": "narita-brian-the-whistling-arrow-s-taunt",
+    "alt": "Narita Brian (The Whistling Arrow's Taunt)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30069.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30069.png",
+    "icon": "support-cards/narita-brian-the-whistling-arrow-s-taunt-160.webp",
+    "detail": "support-cards/narita-brian-the-whistling-arrow-s-taunt-256.webp"
+  },
+  {
+    "id": "yukino-bijin-dancing-light-into-the-night",
+    "kind": "support-card",
+    "entityId": "yukino-bijin-dancing-light-into-the-night",
+    "alt": "Yukino Bijin (Dancing Light into the Night)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30070.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30070.png",
+    "icon": "support-cards/yukino-bijin-dancing-light-into-the-night-160.webp",
+    "detail": "support-cards/yukino-bijin-dancing-light-into-the-night-256.webp"
+  },
+  {
+    "id": "manhattan-cafe-my-solo-spun-in-spiraling-runs",
+    "kind": "support-card",
+    "entityId": "manhattan-cafe-my-solo-spun-in-spiraling-runs",
+    "alt": "Manhattan Cafe (My Solo Spun in Spiraling Runs)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30075.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30075.png",
+    "icon": "support-cards/manhattan-cafe-my-solo-spun-in-spiraling-runs-160.webp",
+    "detail": "support-cards/manhattan-cafe-my-solo-spun-in-spiraling-runs-256.webp"
+  },
+  {
+    "id": "admire-vega-lucky-star-in-the-sky",
+    "kind": "support-card",
+    "entityId": "admire-vega-lucky-star-in-the-sky",
+    "alt": "Admire Vega (Lucky Star in the Sky)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30077.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30077.png",
+    "icon": "support-cards/admire-vega-lucky-star-in-the-sky-160.webp",
+    "detail": "support-cards/admire-vega-lucky-star-in-the-sky-256.webp"
+  },
+  {
+    "id": "sasami-anshinzawa-this-might-sting",
+    "kind": "support-card",
+    "entityId": "sasami-anshinzawa-this-might-sting",
+    "alt": "Sasami Anshinzawa (This Might Sting!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30080.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30080.png",
+    "icon": "support-cards/sasami-anshinzawa-this-might-sting-160.webp",
+    "detail": "support-cards/sasami-anshinzawa-this-might-sting-256.webp"
+  },
+  {
+    "id": "team-sirius-passing-the-dream-on",
+    "kind": "support-card",
+    "entityId": "team-sirius-passing-the-dream-on",
+    "alt": "Team Sirius (Passing the Dream On)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30081.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30081.png",
+    "icon": "support-cards/team-sirius-passing-the-dream-on-160.webp",
+    "detail": "support-cards/team-sirius-passing-the-dream-on-256.webp"
+  },
+  {
+    "id": "nakayama-festa-trusting-the-dice",
+    "kind": "support-card",
+    "entityId": "nakayama-festa-trusting-the-dice",
+    "alt": "Nakayama Festa (Trusting the Dice)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30108.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30108.png",
+    "icon": "support-cards/nakayama-festa-trusting-the-dice-160.webp",
+    "detail": "support-cards/nakayama-festa-trusting-the-dice-256.webp"
+  },
+  {
+    "id": "air-groove-are-you-merry",
+    "kind": "support-card",
+    "entityId": "air-groove-are-you-merry",
+    "alt": "Air Groove (Are You Merry?)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30124.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30124.png",
+    "icon": "support-cards/air-groove-are-you-merry-160.webp",
+    "detail": "support-cards/air-groove-are-you-merry-256.webp"
+  },
+  {
+    "id": "ancestors-guides-chasing-eternal-glory",
+    "kind": "support-card",
+    "entityId": "ancestors-guides-chasing-eternal-glory",
+    "alt": "Ancestors & Guides (Chasing Eternal Glory)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30137.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30137.png",
+    "icon": "support-cards/ancestors-guides-chasing-eternal-glory-160.webp",
+    "detail": "support-cards/ancestors-guides-chasing-eternal-glory-256.webp"
+  },
+  {
+    "id": "oguri-cap-run-forth-dash-on-ever-forward",
+    "kind": "support-card",
+    "entityId": "oguri-cap-run-forth-dash-on-ever-forward",
+    "alt": "Oguri Cap (Run Forth! Dash On! Ever Forward!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_30146.png",
+    "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30146.png",
+    "icon": "support-cards/oguri-cap-run-forth-dash-on-ever-forward-160.webp",
+    "detail": "support-cards/oguri-cap-run-forth-dash-on-ever-forward-256.webp"
+  }
+]

@@ -1,0 +1,553 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-03",
+  "schemaVersion": 1,
+  "turns": [
+    {
+      "turn": 1,
+      "year": "junior",
+      "month": 1,
+      "half": "early",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 2,
+      "year": "junior",
+      "month": 1,
+      "half": "late",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 3,
+      "year": "junior",
+      "month": 2,
+      "half": "early",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 4,
+      "year": "junior",
+      "month": 2,
+      "half": "late",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 5,
+      "year": "junior",
+      "month": 3,
+      "half": "early",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 6,
+      "year": "junior",
+      "month": 3,
+      "half": "late",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 7,
+      "year": "junior",
+      "month": 4,
+      "half": "early",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 8,
+      "year": "junior",
+      "month": 4,
+      "half": "late",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 9,
+      "year": "junior",
+      "month": 5,
+      "half": "early",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 10,
+      "year": "junior",
+      "month": 5,
+      "half": "late",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 11,
+      "year": "junior",
+      "month": 6,
+      "half": "early",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 12,
+      "year": "junior",
+      "month": 6,
+      "half": "late",
+      "phase": "pre-debut"
+    },
+    {
+      "turn": 13,
+      "year": "junior",
+      "month": 7,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 14,
+      "year": "junior",
+      "month": 7,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 15,
+      "year": "junior",
+      "month": 8,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 16,
+      "year": "junior",
+      "month": 8,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 17,
+      "year": "junior",
+      "month": 9,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 18,
+      "year": "junior",
+      "month": 9,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 19,
+      "year": "junior",
+      "month": 10,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 20,
+      "year": "junior",
+      "month": 10,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 21,
+      "year": "junior",
+      "month": 11,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 22,
+      "year": "junior",
+      "month": 11,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 23,
+      "year": "junior",
+      "month": 12,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 24,
+      "year": "junior",
+      "month": 12,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 25,
+      "year": "classic",
+      "month": 1,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 26,
+      "year": "classic",
+      "month": 1,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 27,
+      "year": "classic",
+      "month": 2,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 28,
+      "year": "classic",
+      "month": 2,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 29,
+      "year": "classic",
+      "month": 3,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 30,
+      "year": "classic",
+      "month": 3,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 31,
+      "year": "classic",
+      "month": 4,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 32,
+      "year": "classic",
+      "month": 4,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 33,
+      "year": "classic",
+      "month": 5,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 34,
+      "year": "classic",
+      "month": 5,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 35,
+      "year": "classic",
+      "month": 6,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 36,
+      "year": "classic",
+      "month": 6,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 37,
+      "year": "classic",
+      "month": 7,
+      "half": "early",
+      "phase": "summer"
+    },
+    {
+      "turn": 38,
+      "year": "classic",
+      "month": 7,
+      "half": "late",
+      "phase": "summer"
+    },
+    {
+      "turn": 39,
+      "year": "classic",
+      "month": 8,
+      "half": "early",
+      "phase": "summer"
+    },
+    {
+      "turn": 40,
+      "year": "classic",
+      "month": 8,
+      "half": "late",
+      "phase": "summer"
+    },
+    {
+      "turn": 41,
+      "year": "classic",
+      "month": 9,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 42,
+      "year": "classic",
+      "month": 9,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 43,
+      "year": "classic",
+      "month": 10,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 44,
+      "year": "classic",
+      "month": 10,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 45,
+      "year": "classic",
+      "month": 11,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 46,
+      "year": "classic",
+      "month": 11,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 47,
+      "year": "classic",
+      "month": 12,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 48,
+      "year": "classic",
+      "month": 12,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 49,
+      "year": "senior",
+      "month": 1,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 50,
+      "year": "senior",
+      "month": 1,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 51,
+      "year": "senior",
+      "month": 2,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 52,
+      "year": "senior",
+      "month": 2,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 53,
+      "year": "senior",
+      "month": 3,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 54,
+      "year": "senior",
+      "month": 3,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 55,
+      "year": "senior",
+      "month": 4,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 56,
+      "year": "senior",
+      "month": 4,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 57,
+      "year": "senior",
+      "month": 5,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 58,
+      "year": "senior",
+      "month": 5,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 59,
+      "year": "senior",
+      "month": 6,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 60,
+      "year": "senior",
+      "month": 6,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 61,
+      "year": "senior",
+      "month": 7,
+      "half": "early",
+      "phase": "summer"
+    },
+    {
+      "turn": 62,
+      "year": "senior",
+      "month": 7,
+      "half": "late",
+      "phase": "summer"
+    },
+    {
+      "turn": 63,
+      "year": "senior",
+      "month": 8,
+      "half": "early",
+      "phase": "summer"
+    },
+    {
+      "turn": 64,
+      "year": "senior",
+      "month": 8,
+      "half": "late",
+      "phase": "summer"
+    },
+    {
+      "turn": 65,
+      "year": "senior",
+      "month": 9,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 66,
+      "year": "senior",
+      "month": 9,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 67,
+      "year": "senior",
+      "month": 10,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 68,
+      "year": "senior",
+      "month": 10,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 69,
+      "year": "senior",
+      "month": 11,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 70,
+      "year": "senior",
+      "month": 11,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 71,
+      "year": "senior",
+      "month": 12,
+      "half": "early",
+      "phase": "normal"
+    },
+    {
+      "turn": 72,
+      "year": "senior",
+      "month": 12,
+      "half": "late",
+      "phase": "normal"
+    },
+    {
+      "turn": 73,
+      "year": "finale",
+      "month": null,
+      "half": null,
+      "phase": "finale"
+    },
+    {
+      "turn": 74,
+      "year": "finale",
+      "month": null,
+      "half": null,
+      "phase": "finale"
+    },
+    {
+      "turn": 75,
+      "year": "finale",
+      "month": null,
+      "half": null,
+      "phase": "finale"
+    },
+    {
+      "turn": 76,
+      "year": "finale",
+      "month": null,
+      "half": null,
+      "phase": "finale"
+    },
+    {
+      "turn": 77,
+      "year": "finale",
+      "month": null,
+      "half": null,
+      "phase": "finale"
+    },
+    {
+      "turn": 78,
+      "year": "finale",
+      "month": null,
+      "half": null,
+      "phase": "finale"
+    }
+  ]
+}

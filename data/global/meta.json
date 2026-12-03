@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-03",
+  "schemaVersion": 1,
+  "server": "global",
+  "note": "Global server only. Compiled offline from GameTora public data files on 2026-12-03. JP-only rows are not included.",
+  "counts": {
+    "characters": 25,
+    "supportCards": 48,
+    "races": 242,
+    "goals": 217,
+    "skills": 162,
+    "scenarios": 5
+  }
+}
