@@ -220,7 +220,7 @@ export const scenarioEventsFileSchema = z.object({
 
 export const imageSchema = z.object({
   id: z.string(),
-  kind: z.enum(["character", "support-card"]),
+  kind: z.enum(["character", "support-card", "race"]),
   entityId: z.string(),
   alt: z.string(),
   icon: z.string(),

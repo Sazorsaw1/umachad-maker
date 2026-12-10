@@ -12,13 +12,15 @@ Images are small thumbnails used only to identify game content, and they will be
 
 ## What it does
 
-You can search the trainees in the dataset and filter them by distance and running style, then pick one of the five Global scenarios. The deck is six slots in a row (two rows of three on a phone). The first five are recommendations for that trainee. The last slot is always marked Borrow. It stays empty until you turn borrowing on, and then it fills with one extra card. If you have marked cards you own, you can limit the first five to that box.
+You pick one of the five Global scenarios, then a trainee. You can search the trainees and filter them by distance and running style. The deck is six slots in a row (two rows of three on a phone) and it stays empty until you turn on Deck recommendation or add cards yourself. Turning the recommendation off clears the cards it added and leaves the ones you added. The last slot is always marked Borrow. If you have marked cards you own, Owned cards only limits the first five slots, the card picker, and the recommendation. The borrow slot can still use any card.
 
 The schedule puts required career goals on their dates and then suggests optional G1, G2, and G3 races that fit the trainee's surface and distance. If a goal needs fans or a certain number of races, it tries to add those before the deadline. Three optional races in a row get a warning. You can pin or drop a card, drop an optional race, or switch a goal that has a branch, and the plan updates. Required goals stay put.
 
 Stat targets are guidelines for Speed, Stamina, Power, Guts, and Wit, based on the longest race in the plan.
 
 ## How a recommendation is chosen
+
+The deck does not fill itself. Deck recommendation, on the plan page, runs the rules below for the trainee and scenario you already picked.
 
 The trainee's best distance and usual running style decide which stats matter. A long trainee wants more stamina. A front runner wants more speed. A late surger or end closer wants more power. Those weights live in `data/global/rules.json`, not buried in the code.
 
@@ -46,7 +48,7 @@ To add a trainee or card later, edit `scripts/compile_dataset.py`, run it by han
 
 Names, aptitudes, goals, the race calendar, support-card effects, skills, and scenario dates come from [GameTora](https://gametora.com/umamusume)'s public data files. The thumbnails were resized from images on that site. Scenario writeups, stat caps, and the Grandmasters race names were checked against [Game8](https://game8.co/games/Umamusume-Pretty-Derby/archives/536350). The optional-race warning odds are the approximate numbers from [Uma Reference](https://www.umareference.com/guide/optional-races) (Global edition, 26 Aug 2026). The longer credit list is [data/sources.md](data/sources.md).
 
-Character and card art is Cygames'. The pictures here are small identification thumbnails. Turn them off with `enabled` in `src/config/images.ts`, or with the Images checkbox on a plan. If you want one removed, it comes out.
+Character, card, and race art is Cygames'. The pictures here are small identification thumbnails. Turn them off with `enabled` in `src/config/images.ts`, or point `publicPath` at a replacement directory, or use the Images checkbox on a plan. If you want one removed, it comes out. Race rows without a banner use a generated grade and surface tile. The retrieval notes are in [data/README.md](data/README.md).
 
 This repo does not include full-resolution art, ripped client files, audio, training-event scripts, or account data. Japanese-server-only content is not in the dataset.
 

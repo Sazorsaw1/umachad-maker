@@ -46,7 +46,7 @@ export function Thumb({ name, alt, icon, detail, eager = false, size = "icon", f
     return (
       <span
         aria-hidden
-        className={`grid place-items-center bg-ink text-xs font-semibold tracking-wide text-paper ${fill ? "absolute inset-0 h-full w-full" : "shrink-0 rounded-md"}`}
+        className={`grid place-items-center bg-chrome text-xs font-semibold tracking-wide text-on-chrome ${fill ? "absolute inset-0 h-full w-full" : "shrink-0 rounded-md"}`}
         style={fill ? undefined : { width: px, height: px }}
       >
         {initials(name)}

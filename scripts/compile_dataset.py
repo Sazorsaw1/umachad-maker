@@ -867,6 +867,21 @@ def main() -> None:
                 "detail": f"support-cards/{s['id']}-256.webp",
             }
         )
+    for race in calendar_races:
+        banner_id = race.get("raceId")
+        if not banner_id:
+            continue
+        image_plan.append(
+            {
+                "id": f"race-{race['id']}",
+                "kind": "race",
+                "entityId": race["id"],
+                "alt": race["name"],
+                "sourceUrl": f"https://media.gametora.com/umamusume/races/banners/{banner_id}.png",
+                "icon": f"races/{banner_id}.webp",
+                "detail": f"races/{banner_id}.webp",
+            }
+        )
 
     OUT.mkdir(parents=True, exist_ok=True)
 
@@ -912,7 +927,7 @@ def main() -> None:
             "credit": "Cygames, Inc.",
             "sourceSite": "https://gametora.com",
             "retrieved": UPDATED,
-            "note": "Low-resolution WebP thumbnails for identification. Removed on request. Full-resolution art is not stored.",
+            "note": "Low-resolution WebP thumbnails for identification, including race banners. Removed on request. Full-resolution art is not stored. Races without a banner use a generated placeholder.",
             "images": [
                 {
                     "id": item["id"],
