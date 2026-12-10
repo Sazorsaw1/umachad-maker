@@ -1,10 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo } from "react";
+import { useRouter } from "next/navigation";
+import { useMemo, useState } from "react";
 import { DeckBoard } from "@/components/DeckBoard";
+import { CardPicker, TraineePicker } from "@/components/Pickers";
+import { RaceSchedule } from "@/components/RaceSchedule";
 import { setImagesEnabled, useImagesEnabled } from "@/components/Thumb";
 import { dataset } from "@/lib/dataset";
+import { useDeckState } from "@/lib/deck-state";
+import { emptyManual, normalizeManual, visibleDeck } from "@/lib/deck-view";
 import { STYLE_LABEL } from "@/lib/grades";
 import { planCareer } from "@/lib/plan";
 import { toggleId, usePrefs } from "@/lib/prefs";
@@ -13,18 +18,28 @@ import type { Grade } from "@/lib/schema";
 const THRESHOLDS: Grade[] = ["S", "A", "B", "C", "D", "E", "F", "G"];
 
 export function PlanClient({ characterId, scenarioId }: { characterId: string; scenarioId: string }) {
+  const router = useRouter();
   const [prefs, update, ready] = usePrefs();
   const imagesOn = useImagesEnabled();
-  const character = dataset.characters.find((item) => item.id === characterId);
-  const scenario = dataset.scenarios.find((item) => item.id === scenarioId);
+  const character = dataset.characters.find((item) => item.id === characterId) ?? null;
+  const scenario = dataset.scenarios.find((item) => item.id === scenarioId) ?? null;
+  const deckKey = character && scenario ? `${scenario.id}:${character.id}` : null;
+  const [savedDeck, updateDeck] = useDeckState(deckKey);
+  const [traineeOpen, setTraineeOpen] = useState(false);
+  const [pickerSlot, setPickerSlot] = useState<number | null>(null);
+
   const imageById = useMemo(() => new Map(dataset.images.map((image) => [image.entityId, image])), []);
   const cardById = useMemo(() => new Map(dataset.supportCards.map((card) => [card.id, card])), []);
+  const raceImageById = useMemo(
+    () => new Map(dataset.images.filter((image) => image.kind === "race").map((image) => [image.entityId, image])),
+    [],
+  );
 
   const plan = useMemo(() => {
     if (!character || !scenario) return null;
     return planCareer({
-      characterId,
-      scenarioId,
+      characterId: character.id,
+      scenarioId: scenario.id,
       ownedIds: prefs.ownedIds,
       useOwnedOnly: prefs.useOwnedOnly,
       allowBorrow: prefs.allowBorrow,
@@ -34,25 +49,44 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
       aptitudeThreshold: prefs.aptitudeThreshold,
       branchChoices: prefs.branchChoices,
     });
-  }, [character, scenario, characterId, scenarioId, prefs]);
+  }, [character, scenario, prefs]);
 
-  if (!character || !scenario || !plan) {
+  const deck = useMemo(
+    () =>
+      visibleDeck({
+        recommend: Boolean(character) && savedDeck.recommend,
+        manual: character ? savedDeck.manual : emptyManual(),
+        recommended: plan?.deck ?? null,
+        useOwnedOnly: prefs.useOwnedOnly,
+        ownedIds: prefs.ownedIds,
+        excludedIds: prefs.excludedIds,
+        pinnedIds: prefs.pinnedIds,
+      }),
+    [character, plan, prefs.excludedIds, prefs.ownedIds, prefs.pinnedIds, prefs.useOwnedOnly, savedDeck],
+  );
+
+  if (!scenario) {
     return (
       <p>
-        Choose a trainee and a scenario from the <Link className="text-turf underline" href="/">list</Link>.
+        Choose a scenario from the <Link className="text-turf underline" href="/">list</Link>, then a trainee.
       </p>
     );
   }
 
+  const takenIds = deck.slots.flatMap((slot) => (slot ? [slot.cardId] : []));
+  const currentId = pickerSlot === null ? null : deck.slots[pickerSlot]?.cardId ?? null;
+
   return (
     <div>
       <p className="text-sm text-ink/60">
-        <Link href={`/trainee/${character.id}`} className="text-turf underline-offset-4 hover:underline">{character.nameEn}</Link>
-        {" · "}{scenario.nameEn}
+        <Link href={`/scenario/${scenario.id}`} className="text-turf underline-offset-4 hover:underline">{scenario.nameEn}</Link>
+        {" · "}
+        {character ? character.nameEn : "Choose a trainee"}
       </p>
       <h1 className="mt-1 font-display text-3xl leading-tight">Career plan</h1>
       <p className="mt-2 text-sm text-ink/70">
-        {STYLE_LABEL[character.defaultStyle]} · dataset {plan.datasetVersion} ({plan.datasetUpdated}) · rules {plan.ruleVersion}
+        {character ? `${STYLE_LABEL[character.defaultStyle]} · ` : ""}
+        dataset {dataset.version} ({dataset.updated}) · rules {dataset.rules.version}
         {!ready && " · loading saved options…"}
       </p>
 
@@ -82,119 +116,129 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
           </label>
           <Link href="/box" className="text-turf underline">Edit card box ({prefs.ownedIds.length})</Link>
         </div>
-        <p className="mt-2 text-ink/60">The last slot is the borrow slot. It stays labeled Borrow either way, and it fills with one recommended borrow when this is checked. Pins and exclusions update the plan immediately.</p>
+        <p className="mt-2 text-ink/70">
+          Deck recommendation fills a meta deck for the selected trainee. Turn it off to clear those cards. Cards you add stay.
+          Slot 6 is always Borrow. Owned cards only limits the picker and the recommendation, and it does not apply to Borrow.
+          Borrow one card fills that slot only while the recommendation is on.
+        </p>
       </section>
 
       <div className="mt-8">
         <DeckBoard
           character={character}
-          characterImage={imageById.get(character.id)}
-          slots={plan.deck.slots}
+          characterImage={character ? imageById.get(character.id) : undefined}
+          slots={deck.slots}
           cardsById={cardById}
           imagesById={imageById}
-          notes={plan.deck.notes}
+          notes={deck.notes}
+          recommendOn={savedDeck.recommend}
+          onToggleRecommend={() => updateDeck((current) => ({ ...current, recommend: !current.recommend }))}
+          onPickCharacter={() => setTraineeOpen(true)}
+          onAddCard={(index) => setPickerSlot(index)}
           onPin={(cardId, pinned) =>
             update({
               pinnedIds: pinned ? prefs.pinnedIds.filter((id) => id !== cardId) : toggleId(prefs.pinnedIds, cardId),
               excludedIds: prefs.excludedIds.filter((id) => id !== cardId),
             })
           }
-          onExclude={(cardId) =>
+          onExclude={(cardId) => {
             update({
               excludedIds: toggleId(prefs.excludedIds, cardId),
               pinnedIds: prefs.pinnedIds.filter((id) => id !== cardId),
+            });
+            updateDeck((current) => ({
+              ...current,
+              manual: normalizeManual(current.manual).map((id) => (id === cardId ? null : id)),
+            }));
+          }}
+          onRemove={(index) =>
+            updateDeck((current) => {
+              const manual = normalizeManual(current.manual);
+              manual[index] = null;
+              return { ...current, manual };
             })
           }
         />
       </div>
 
-      <section className="mt-8 max-w-reading">
-        <h2 className="font-display text-2xl">Race schedule</h2>
-        <p className="mt-1 text-sm text-ink/70">Required goals stay on the calendar. Optional races are suggestions you can drop. Empty stretches are training and rest.</p>
-        {plan.schedule.notes.map((note) => <p key={note} className="mt-2 text-sm text-ink/80">{note}</p>)}
-        {plan.schedule.goals.filter((goal) => (goal.alternatives?.length ?? 0) > 1).map((goal) => (
-          <label key={goal.id} className="mt-3 block text-sm">
-            Branch · {goal.requirement}
-            <select
-              className="mt-1 block w-full rounded border border-line bg-card px-2 py-2"
-              value={goal.chosenRaceId ?? ""}
-              onChange={(event) => update({ branchChoices: { ...prefs.branchChoices, [goal.id]: event.target.value } })}
-            >
-              {(goal.alternatives ?? []).map((alt) => {
-                const race = dataset.races.find((item) => item.id === alt.raceId);
-                return <option key={alt.raceId} value={alt.raceId}>{race?.name ?? alt.raceId}</option>;
-              })}
-            </select>
-          </label>
-        ))}
-        {plan.schedule.warnings.map((warning) => (
-          <p key={warning.id} className={`mt-3 rounded-md px-3 py-2 text-sm ${warning.severity === "strong" ? "bg-crimson/10 text-crimson" : "bg-gold/15 text-ink"}`}>
-            {warning.text}
-          </p>
-        ))}
-        <ol className="mt-4 space-y-2">
-          {plan.schedule.rows.map((row) => {
-            if (row.kind === "span") {
-              return <li key={`${row.from}-${row.to}`} className="px-1 text-sm text-ink/45">{row.label}</li>;
-            }
-            return (
-              <li key={row.turn} className="rounded-xl border border-line bg-card p-3">
-                <p className="text-xs uppercase tracking-wide text-ink/50">{row.label}{row.phase === "summer" ? " · summer camp" : ""}</p>
-                {row.races.map((race) => (
-                  <div key={race.id} className="mt-2">
-                    <p className="font-medium">
-                      {race.name}{" "}
-                      <span className="text-sm font-normal text-ink/55">
-                        {race.kind === "goal" ? "Required" : race.kind === "optional" ? "Optional" : race.kind === "ending" ? "Ending" : "Scenario"}
-                        {race.grade ? ` · ${race.grade}` : ""}
-                        {race.distanceM ? ` · ${race.surface} ${race.distanceM}m` : ""}
-                        {race.track ? ` · ${race.track}` : ""}
-                      </span>
-                    </p>
-                    {race.requirement && <p className="text-sm text-ink/75">{race.requirement}</p>}
-                    {race.note && <p className="text-sm text-ink/60">{race.note}</p>}
-                    {race.zeroEnergyRisk && <p className="text-sm text-crimson">Back-to-back race. Watch your energy.</p>}
-                    {race.kind === "optional" && (
-                      <button type="button" className="mt-1 text-xs text-crimson underline" onClick={() => update({ disabledRaceIds: toggleId(prefs.disabledRaceIds, race.id) })}>
-                        Drop this race
-                      </button>
-                    )}
-                  </div>
-                ))}
-              </li>
-            );
-          })}
-        </ol>
-        {prefs.disabledRaceIds.length > 0 && (
-          <button type="button" className="mt-3 text-sm text-turf underline" onClick={() => update({ disabledRaceIds: [] })}>
-            Restore dropped races
-          </button>
-        )}
-      </section>
+      {plan ? (
+        <>
+          <RaceSchedule
+            schedule={plan.schedule}
+            imagesById={raceImageById}
+            disabledCount={prefs.disabledRaceIds.length}
+            onBranch={(goalId, raceId) => update({ branchChoices: { ...prefs.branchChoices, [goalId]: raceId } })}
+            onDrop={(raceId) => update({ disabledRaceIds: toggleId(prefs.disabledRaceIds, raceId) })}
+            onRestore={() => update({ disabledRaceIds: [] })}
+          />
+          <section className="mt-8 max-w-reading">
+            <h2 className="font-display text-2xl">Stat targets</h2>
+            <p className="mt-1 text-sm leading-relaxed text-ink/75">{plan.targets.summary}</p>
+            <dl className="mt-3 grid grid-cols-5 gap-2 text-center">
+              {(["speed", "stamina", "power", "guts", "wit"] as const).map((stat) => (
+                <div key={stat} className="rounded-lg border border-line bg-card px-1 py-3">
+                  <dt className="text-xs uppercase text-ink/60">{stat}</dt>
+                  <dd className="font-display text-2xl">{plan.targets.stats[stat]}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-2 text-xs text-ink/60">
+              Longest planned race {plan.targets.meters}m ({plan.targets.distance}). Scenario caps are ceilings, not the target.
+              {plan.targets.capped.length > 0 ? ` Capped by the scenario: ${plan.targets.capped.join(", ")}.` : ""}
+            </p>
+          </section>
+        </>
+      ) : (
+        <section className="mt-8 max-w-reading">
+          <h2 className="font-display text-2xl">Race schedule</h2>
+          <p className="mt-1 text-sm text-ink/70">Choose a trainee to place career goals and optional races.</p>
+        </section>
+      )}
 
-      <section className="mt-8 max-w-reading">
-        <h2 className="font-display text-2xl">Stat targets</h2>
-        <p className="mt-1 text-sm leading-relaxed text-ink/75">{plan.targets.summary}</p>
-        <dl className="mt-3 grid grid-cols-5 gap-2 text-center">
-          {(["speed", "stamina", "power", "guts", "wit"] as const).map((stat) => (
-            <div key={stat} className="rounded-lg border border-line bg-card px-1 py-3">
-              <dt className="text-xs uppercase text-ink/50">{stat}</dt>
-              <dd className="font-display text-2xl">{plan.targets.stats[stat]}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-2 text-xs text-ink/50">
-          Longest planned race {plan.targets.meters}m ({plan.targets.distance}). Scenario caps are ceilings, not the target.
-          {plan.targets.capped.length > 0 ? ` Capped by the scenario: ${plan.targets.capped.join(", ")}.` : ""}
-        </p>
-      </section>
-
-      <aside className="mt-8 max-w-reading rounded-xl border border-ink/15 bg-ink px-4 py-4 text-sm leading-relaxed text-paper/85">
+      <aside className="mt-8 max-w-reading rounded-xl bg-chrome px-4 py-4 text-sm leading-relaxed text-on-chrome/90">
         <p>
-          Unofficial fan project, not affiliated with or endorsed by Cygames, Inc. Character and card art is the property of Cygames, Inc., shown here only as small thumbnails for identification, and will be removed on request.
+          Unofficial fan project, not affiliated with or endorsed by Cygames, Inc. Character, card, and race art is the property of Cygames, Inc., shown here only as small thumbnails for identification, and will be removed on request.
         </p>
-        <p className="mt-2">These recommendations are heuristics from rule config {plan.ruleVersion}. They are guidelines, not a guarantee.</p>
+        <p className="mt-2">These recommendations are heuristics from rule config {dataset.rules.version}. They are guidelines, not a guarantee.</p>
       </aside>
+
+      <TraineePicker
+        open={traineeOpen}
+        characters={dataset.characters}
+        imagesById={imageById}
+        onClose={() => setTraineeOpen(false)}
+        onSelect={(id) => {
+          setTraineeOpen(false);
+          router.push(`/plan?scenario=${scenario.id}&character=${id}`);
+        }}
+      />
+      <CardPicker
+        open={pickerSlot !== null}
+        slot={pickerSlot}
+        cards={dataset.supportCards}
+        imagesById={imageById}
+        useOwnedOnly={prefs.useOwnedOnly}
+        ownedIds={prefs.ownedIds}
+        takenIds={takenIds}
+        currentId={currentId}
+        onClose={() => setPickerSlot(null)}
+        onSelect={(cardId) => {
+          if (pickerSlot === null) return;
+          const index = pickerSlot;
+          updateDeck((current) => {
+            const manual = normalizeManual(current.manual);
+            for (let slot = 0; slot < manual.length; slot += 1) {
+              if (manual[slot] === cardId) manual[slot] = null;
+            }
+            manual[index] = cardId;
+            return { ...current, manual };
+          });
+          if (prefs.excludedIds.includes(cardId)) {
+            update({ excludedIds: prefs.excludedIds.filter((id) => id !== cardId) });
+          }
+          setPickerSlot(null);
+        }}
+      />
     </div>
   );
 }

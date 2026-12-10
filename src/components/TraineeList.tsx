@@ -15,11 +15,13 @@ export function TraineeList({
   images,
   version,
   updated,
+  scenarioId,
 }: {
   characters: Character[];
   images: ImageRecord[];
   version: string;
   updated: string;
+  scenarioId: string;
 }) {
   const [query, setQuery] = useState("");
   const [distance, setDistance] = useState<DistanceClass | "any">("any");
@@ -38,9 +40,9 @@ export function TraineeList({
 
   return (
     <div>
-      <p className="font-display text-3xl leading-tight text-ink sm:text-4xl">Pick a trainee.</p>
+      <h2 className="font-display text-3xl leading-tight text-ink sm:text-4xl">Choose a trainee.</h2>
       <p className="mt-3 max-w-reading text-base leading-relaxed text-ink/80">
-        Global server only. Choose someone, then a career scenario, and UmaChad Maker will suggest a six-card deck, a race schedule, and stat targets.
+        Global server only. The deck stays empty until you turn on a recommendation or add cards yourself.
       </p>
       <p className="mt-2 text-sm text-ink/60">Dataset {version} · {updated}</p>
 
@@ -87,7 +89,7 @@ export function TraineeList({
           const image = imageById.get(character.id);
           return (
             <li key={character.id}>
-              <Link href={`/trainee/${character.id}`} className="flex items-center gap-3 px-3 py-3 hover:bg-paper">
+              <Link href={`/plan?scenario=${scenarioId}&character=${character.id}`} className="flex items-center gap-3 px-3 py-3 hover:bg-paper">
                 <Thumb
                   name={character.nameEn}
                   alt={image?.alt ?? character.nameEn}

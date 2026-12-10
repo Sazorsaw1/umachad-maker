@@ -8,7 +8,7 @@ Public data files at `https://gametora.com/data/umamusume/`, reached through `ht
 
 Used for trainee names, aptitudes, release dates, unique skills, career goals (`ura-objectives`), the turn calendar (`career-calendar`), race dates and distances (`races`, `ura-races`), support-card effects (`support-cards`, `support_effects`), skill names and tags (`skills`), and scenario titles, dates, and linked characters (`scenarios`).
 
-Thumbnail files were retrieved from `https://gametora.com/images/umamusume/` and resized locally. GameTora does not publish a reuse license for those files. They are stored only as small identification thumbnails, credited to Cygames, Inc., and removed on request. The site does not hotlink GameTora.
+Thumbnail files were retrieved from `https://gametora.com/images/umamusume/` and resized locally. Race banners were retrieved from `https://media.gametora.com/umamusume/races/banners/{raceId}.png` (10 Dec 2026). Debut races whose banner URL 404'd use a generated grade-and-surface placeholder instead of another source. GameTora does not publish a reuse license for those files. They are stored only as small identification thumbnails, credited to Cygames, Inc., and removed on request. The site does not hotlink GameTora.
 
 Pages used as a spot check:
 

@@ -12,3 +12,8 @@ First Global subset.
 - Rule config 0.1.0 for deck weights, optional-race warnings, and stat guidelines.
 
 Not in this version: the rest of the Global roster, OP and Pre-OP races, limit-break levels other than max, JP-only content, and training-event text.
+
+## 0.1.0 — 2026-12-10
+
+- Race banners for 217 calendar races, from GameTora's public banner files, as 160×80 WebP thumbnails.
+- Generated placeholders for the 25 Junior Make Debut rows whose banner URL 404'd, plus scenario and finale tiles. No further image search.
