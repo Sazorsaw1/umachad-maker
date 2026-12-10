@@ -103,7 +103,11 @@ export function validateDataDir(dir: string): ValidationIssue[] {
     }
   }
   for (const image of images.data.images) {
-    const pool = image.kind === "character" ? characterIds : image.kind === "support-card" ? cardIds : raceIds;
+    const pool =
+      image.kind === "character" ? characterIds :
+      image.kind === "scenario" ? scenarioIds :
+      image.kind === "race" ? raceIds :
+      cardIds;
     if (!pool.has(image.entityId)) issues.push({ file: "images.json", message: `${image.id} missing entity` });
     if (!image.icon.endsWith(".webp") || !image.detail.endsWith(".webp")) {
       issues.push({ file: "images.json", message: `${image.id} is not webp` });

@@ -1,10 +1,16 @@
 "use client";
 
+import { CardHover, EffectsButton } from "@/components/CardEffects";
 import { Thumb } from "@/components/Thumb";
 import type { VisibleCard } from "@/lib/deck-view";
+import { deckEffectRows, deckTypeCounts } from "@/lib/effects";
 import type { Character, ImageRecord, SupportCard } from "@/lib/schema";
 
 const SLOT_COUNT = 6;
+
+function horseName(name: string): string {
+  return name.replace(/ \([^)]*\)$/, "");
+}
 
 function BorrowTag() {
   return (
@@ -64,6 +70,7 @@ export function DeckBoard({
   const padded = Array.from({ length: SLOT_COUNT }, (_, index) => slots[index] ?? null);
   const filled = padded.filter(Boolean).length;
   const ready = Boolean(character);
+  const horse = character ? horseName(character.nameEn) : "";
 
   return (
     <div className="space-y-4">
@@ -77,18 +84,17 @@ export function DeckBoard({
               type="button"
               onClick={onPickCharacter}
               className="relative flex aspect-square flex-col overflow-hidden rounded-xl bg-[#161616] text-left ring-white/10 hover:ring-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-              aria-label={`${character.nameEn}, selected trainee. Choose a different trainee.`}
+              aria-label={`${horse}, ${character.titleEn || "selected trainee"}. Choose a different trainee.`}
             >
               <span className="relative min-h-0 flex-1">
-                <Thumb
-                  name={character.nameEn}
-                  alt=""
-                  icon={characterImage?.icon}
-                  detail={characterImage?.detail}
-                  fill
-                />
+                <Thumb name={horse} alt="" icon={characterImage?.icon} detail={characterImage?.detail} fill />
               </span>
-              <span className="truncate px-1.5 py-1.5 text-center text-[11px] font-medium">{character.nameEn}</span>
+              <span className="truncate px-1.5 pt-1.5 text-center text-[11px] font-medium">{horse}</span>
+              {character.titleEn ? (
+                <span className="truncate px-1.5 pb-1.5 text-center text-[10px] text-white/70">{character.titleEn}</span>
+              ) : (
+                <span className="pb-1.5" />
+              )}
             </button>
           ) : (
             <button
@@ -161,66 +167,69 @@ export function DeckBoard({
               );
             }
             return (
-              <li key={`${slot.source}-${slot.cardId}-${index}`}>
-                <article
-                  className="relative flex aspect-square flex-col overflow-hidden rounded-xl bg-[#161616]"
-                  aria-label={
-                    borrow
-                      ? `Borrow slot, ${card.nameEn}. ${slot.reason}`
-                      : `${card.nameEn}, slot ${index + 1}. ${slot.reason}`
-                  }
-                >
-                  {borrow && <BorrowTag />}
-                  <span className="relative min-h-0 flex-1">
-                    <Thumb name={card.nameEn} alt="" icon={image?.icon} detail={image?.detail} fill />
-                  </span>
-                  <div className="px-1.5 py-1">
-                    <p className="truncate text-[11px] font-medium leading-tight">{card.nameEn}</p>
-                    <p className="truncate text-[10px] text-white/70">
-                      {card.rarity} {card.type}
-                      {slot.pinned ? " · pinned" : ""}
-                      {slot.source === "manual" ? " · added" : ""}
-                    </p>
-                    <div className="mt-0.5 flex flex-wrap gap-x-2 text-[10px]">
-                      <button
-                        type="button"
-                        className="underline decoration-white/40 underline-offset-2"
-                        onClick={() => onAddCard(index)}
-                      >
-                        Replace
-                      </button>
-                      {slot.source === "recommended" ? (
-                        <>
-                          <button
-                            type="button"
-                            className="underline decoration-white/40 underline-offset-2"
-                            aria-label={slot.pinned ? `Unpin ${card.nameEn}` : `Pin ${card.nameEn}`}
-                            onClick={() => onPin(slot.cardId, slot.pinned)}
-                          >
-                            {slot.pinned ? "Unpin" : "Pin"}
-                          </button>
-                          <button
-                            type="button"
-                            className="underline decoration-white/40 underline-offset-2"
-                            aria-label={`Exclude ${card.nameEn}`}
-                            onClick={() => onExclude(slot.cardId)}
-                          >
-                            Exclude
-                          </button>
-                        </>
-                      ) : (
+              <li key={`${slot.source}-${slot.cardId}-${index}`} className="min-w-0">
+                <CardHover card={card} className="h-full">
+                  <article
+                    className="relative flex flex-col overflow-hidden rounded-xl bg-[#161616]"
+                    aria-label={
+                      borrow
+                        ? `Borrow slot, ${card.nameEn}. ${slot.reason}`
+                        : `${card.nameEn}, slot ${index + 1}. ${slot.reason}`
+                    }
+                  >
+                    <span className="relative aspect-square">
+                      {borrow && <BorrowTag />}
+                      <Thumb name={card.nameEn} alt="" icon={image?.icon} detail={image?.detail} fill />
+                    </span>
+                    <div className="px-1.5 py-1">
+                      <p className="truncate text-[11px] font-medium leading-tight">{card.nameEn}</p>
+                      <p className="truncate text-[10px] text-white/70">
+                        {card.rarity} {card.type}
+                        {slot.pinned ? " · pinned" : ""}
+                        {slot.source === "manual" ? " · added" : ""}
+                      </p>
+                      <div className="mt-0.5 flex flex-wrap gap-x-2 gap-y-0.5 text-[10px]">
+                        <EffectsButton name={card.nameEn} />
                         <button
                           type="button"
                           className="underline decoration-white/40 underline-offset-2"
-                          aria-label={`Remove ${card.nameEn}`}
-                          onClick={() => onRemove(index)}
+                          onClick={() => onAddCard(index)}
                         >
-                          Remove
+                          Replace
                         </button>
-                      )}
+                        {slot.source === "recommended" ? (
+                          <>
+                            <button
+                              type="button"
+                              className="underline decoration-white/40 underline-offset-2"
+                              aria-label={slot.pinned ? `Unpin ${card.nameEn}` : `Pin ${card.nameEn}`}
+                              onClick={() => onPin(slot.cardId, slot.pinned)}
+                            >
+                              {slot.pinned ? "Unpin" : "Pin"}
+                            </button>
+                            <button
+                              type="button"
+                              className="underline decoration-white/40 underline-offset-2"
+                              aria-label={`Exclude ${card.nameEn}`}
+                              onClick={() => onExclude(slot.cardId)}
+                            >
+                              Exclude
+                            </button>
+                          </>
+                        ) : (
+                          <button
+                            type="button"
+                            className="underline decoration-white/40 underline-offset-2"
+                            aria-label={`Remove ${card.nameEn}`}
+                            onClick={() => onRemove(index)}
+                          >
+                            Remove
+                          </button>
+                        )}
+                      </div>
                     </div>
-                  </div>
-                </article>
+                  </article>
+                </CardHover>
               </li>
             );
           })}
@@ -233,6 +242,47 @@ export function DeckBoard({
           </div>
         )}
       </section>
+      <DeckBuffs slots={padded} cardsById={cardsById} />
     </div>
+  );
+}
+
+function DeckBuffs({
+  slots,
+  cardsById,
+}: {
+  slots: Array<VisibleCard | null>;
+  cardsById: Map<string, SupportCard>;
+}) {
+  const cards = slots
+    .map((slot) => (slot ? cardsById.get(slot.cardId) : undefined))
+    .filter((card): card is SupportCard => Boolean(card));
+  const rows = deckEffectRows(cards);
+  const types = deckTypeCounts(cards);
+  return (
+    <section className="rounded-2xl border border-line bg-card p-4 text-ink" aria-labelledby="deck-buffs">
+      <h2 id="deck-buffs" className="font-display text-xl">
+        Deck buffs
+      </h2>
+      <p className="mt-1 text-sm leading-relaxed text-ink/70">
+        Totals from every filled slot, including the borrow slot, at each card&apos;s max limit break. A value the card does not have is n/a and is left out of the sum.
+      </p>
+      <ul className="mt-3 flex flex-wrap gap-2 text-sm">
+        <li className="rounded-full border border-line bg-paper px-2.5 py-1">{cards.length} cards</li>
+        {types.map((row) => (
+          <li key={row.type} className="rounded-full border border-line bg-paper px-2.5 py-1">
+            {row.label} {row.count}
+          </li>
+        ))}
+      </ul>
+      <dl className="mt-3 grid grid-cols-1 gap-x-4 gap-y-1 text-sm min-[420px]:grid-cols-2">
+        {rows.map((row) => (
+          <div key={row.key} className="flex items-baseline justify-between gap-3 border-b border-line/70 py-1">
+            <dt className="text-ink/70">{row.label}</dt>
+            <dd className="tabular-nums">{row.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
   );
 }

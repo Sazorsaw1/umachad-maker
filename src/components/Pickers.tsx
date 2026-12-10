@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useMemo, useState } from "react";
+import { CardHover, EffectsButton } from "@/components/CardEffects";
 import { Thumb } from "@/components/Thumb";
 import { cardsForPicker } from "@/lib/deck-view";
 import type { Character, ImageRecord, SupportCard } from "@/lib/schema";
@@ -72,8 +73,8 @@ export function TraineePicker({
   const rows = useMemo(() => {
     const needle = query.trim().toLowerCase();
     return characters
-      .filter((character) => !needle || `${character.nameEn} ${character.nameJp}`.toLowerCase().includes(needle))
-      .sort((a, b) => a.nameEn.localeCompare(b.nameEn));
+      .filter((character) => !needle || `${character.nameEn} ${character.titleEn} ${character.nameJp}`.toLowerCase().includes(needle))
+      .sort((a, b) => a.nameEn.localeCompare(b.nameEn) || a.globalRelease.localeCompare(b.globalRelease) || a.cardId - b.cardId);
   }, [characters, query]);
   return (
     <Dialog open={open} title="Choose a trainee" onClose={onClose}>
@@ -89,6 +90,7 @@ export function TraineePicker({
       <ul className="min-h-0 flex-1 overflow-y-auto">
         {rows.map((character) => {
           const image = imagesById.get(character.id);
+          const horse = character.nameEn.replace(/ \([^)]*\)$/, "");
           return (
             <li key={character.id}>
               <button
@@ -96,10 +98,13 @@ export function TraineePicker({
                 className="flex w-full items-center gap-3 px-4 py-2 text-left hover:bg-paper"
                 onClick={() => onSelect(character.id)}
               >
-                <Thumb name={character.nameEn} alt="" icon={image?.icon} detail={image?.detail} />
+                <Thumb name={horse} alt="" icon={image?.icon} detail={image?.detail} />
                 <span className="min-w-0">
-                  <span className="block truncate font-medium">{character.nameEn}</span>
-                  <span className="block truncate text-sm text-ink/60">{character.nameJp}</span>
+                  <span className="block truncate font-medium">{horse}</span>
+                  <span className="block truncate text-sm text-ink/60">
+                    {character.titleEn ? `${character.titleEn} · ` : ""}
+                    {character.nameJp}
+                  </span>
                 </span>
               </button>
             </li>
@@ -171,21 +176,24 @@ export function CardPicker({
           const owned = ownedIds.includes(card.id);
           return (
             <li key={card.id}>
-              <button
-                type="button"
-                className="flex w-full items-center gap-3 px-4 py-2 text-left hover:bg-paper"
-                onClick={() => onSelect(card.id)}
-              >
-                <Thumb name={card.nameEn} alt="" icon={image?.icon} detail={image?.detail} />
-                <span className="min-w-0">
-                  <span className="block truncate font-medium">{card.nameEn}</span>
-                  <span className="block truncate text-sm text-ink/60">
-                    {card.rarity} {card.type}
-                    {borrow && owned ? " · owned" : ""}
-                    {borrow && !owned ? " · not in your box" : ""}
+              <CardHover card={card} className="flex items-center">
+                <button
+                  type="button"
+                  className="flex min-w-0 flex-1 items-center gap-3 px-4 py-2 text-left hover:bg-paper"
+                  onClick={() => onSelect(card.id)}
+                >
+                  <Thumb name={card.nameEn} alt="" icon={image?.icon} detail={image?.detail} />
+                  <span className="min-w-0">
+                    <span className="block truncate font-medium">{card.nameEn}</span>
+                    <span className="block truncate text-sm text-ink/60">
+                      {card.rarity} {card.type}
+                      {borrow && owned ? " · owned" : ""}
+                      {borrow && !owned ? " · not in your box" : ""}
+                    </span>
                   </span>
-                </span>
-              </button>
+                </button>
+                <EffectsButton name={card.nameEn} className="shrink-0 px-3 text-xs" />
+              </CardHover>
             </li>
           );
         })}

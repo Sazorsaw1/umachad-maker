@@ -6,9 +6,14 @@ export default function AboutPage() {
         UmaChad Maker is an unofficial fan project for planning careers in Umamusume: Pretty Derby on the Global (English) server.
         It is not affiliated with or endorsed by Cygames, Inc. Umamusume: Pretty Derby and all related characters, names, and artwork are trademarks and copyright of Cygames, Inc.
       </p>
+      <p>
+        Images are small WebP thumbnails used only to identify trainees, outfits, support cards, scenario banners, and race banners. They will be removed on request.
+        Full-resolution art, audio, and ripped client files are not in this repository.
+      </p>
       <h2 className="pt-2 font-display text-2xl">Sources</h2>
       <ul className="list-disc space-y-1 pl-5">
-        <li>GameTora public data files, for names, aptitudes, goals, the race calendar, support-card effects, and thumbnail retrieval.</li>
+        <li>GameTora public data files, for names, aptitudes, goals, the race calendar, support-card effects, outfit variants, and thumbnail retrieval.</li>
+        <li>GameTora scenario hero images and race banners, credited in <code className="rounded bg-line px-1">data/README.md</code>.</li>
         <li>Game8, for scenario dates, stat caps, and Grandmasters race names.</li>
         <li>Uma Reference (Global edition, 26 Aug 2026), for optional-race penalty odds.</li>
       </ul>

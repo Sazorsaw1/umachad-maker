@@ -22,24 +22,39 @@ async function download(url) {
   return Buffer.from(await res.arrayBuffer());
 }
 
-async function webpUnderBudget(input, width, height = width) {
-  let quality = 72;
+async function webpUnderBudget(input, width, height = width, fit = "cover") {
+  let w = width;
+  let h = height;
   let last = null;
-  while (quality >= 36) {
-    last = await sharp(input)
-      .resize({ width, height, fit: "cover", position: "attention" })
-      .webp({ quality })
-      .toBuffer();
-    if (last.length <= 26_000) return last;
-    quality -= 8;
+  for (let attempt = 0; attempt < 6; attempt++) {
+    let quality = 72;
+    while (quality >= 24) {
+      last = await sharp(input)
+        .resize({
+          width: Math.max(1, w),
+          height: Math.max(1, h),
+          fit,
+          position: "attention",
+          background: { r: 28, g: 23, b: 20, alpha: 1 },
+        })
+        .webp({ quality })
+        .toBuffer();
+      if (last.length <= 26_000) return last;
+      quality -= 8;
+    }
+    w = Math.round(w * 0.85);
+    h = Math.round(h * 0.85);
   }
   return last;
 }
 
+const only = new Set((process.env.ONLY_IDS || "").split(",").map((id) => id.trim()).filter(Boolean));
+const selected = only.size ? sources.filter((item) => only.has(item.id)) : sources;
+
 await mkdir(scratch, { recursive: true });
 let ok = 0;
 const missedRaces = [];
-for (const item of sources) {
+for (const item of selected) {
   if (item.kind === "race") {
     try {
       const banner = await webpUnderBudget(await download(item.sourceUrl), 160, 80);
@@ -58,8 +73,10 @@ for (const item of sources) {
   const detailUrl = item.detailSourceUrl || item.sourceUrl;
   const iconBuf = await download(iconUrl);
   const detailBuf = detailUrl === iconUrl ? iconBuf : await download(detailUrl);
-  const icon = await webpUnderBudget(iconBuf, 160);
-  const detail = await webpUnderBudget(detailBuf, 256);
+  const wide = item.kind === "scenario";
+  // Scenario heroes are square illustrations. Fit the whole picture into a wide frame.
+  const icon = await webpUnderBudget(iconBuf, wide ? 320 : 160, wide ? 180 : 160, wide ? "contain" : "cover");
+  const detail = await webpUnderBudget(detailBuf, wide ? 520 : 256, wide ? 292 : 256, wide ? "contain" : "cover");
   const iconPath = resolve(outRoot, item.icon);
   const detailPath = resolve(outRoot, item.detail);
   await mkdir(dirname(iconPath), { recursive: true });
@@ -67,7 +84,7 @@ for (const item of sources) {
   await writeFile(iconPath, icon);
   await writeFile(detailPath, detail);
   ok += 1;
-  if (ok % 10 === 0) console.log(`wrote ${ok}/${sources.length}`);
+  if (ok % 10 === 0) console.log(`wrote ${ok}/${selected.length}`);
 }
 if (missedRaces.length) {
   const manifestPath = resolve(root, "data/global/images.json");

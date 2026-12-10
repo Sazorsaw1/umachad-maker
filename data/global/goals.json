@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "updated": "2026-12-03",
+  "version": "0.1.1",
+  "updated": "2026-12-10",
   "schemaVersion": 1,
   "goals": [
     {
@@ -174,6 +174,398 @@
     {
       "id": "special-week-race-7",
       "characterId": "special-week",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-hoppn-happy-heart-race-1",
+      "characterId": "special-week-hoppn-happy-heart",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "special-week-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-hoppn-happy-heart-race-2",
+      "characterId": "special-week-hoppn-happy-heart",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 27,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Kisaragi Sho",
+      "alternatives": [
+        {
+          "raceId": "kisaragi-sho-classic",
+          "turn": 27,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-hoppn-happy-heart-race-3",
+      "characterId": "special-week-hoppn-happy-heart",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-hoppn-happy-heart-race-4",
+      "characterId": "special-week-hoppn-happy-heart",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-hoppn-happy-heart-race-5",
+      "characterId": "special-week-hoppn-happy-heart",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 56,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-hoppn-happy-heart-race-6",
+      "characterId": "special-week-hoppn-happy-heart",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 70,
+      "type": "race",
+      "placement": 2,
+      "requirement": "Place 2nd or better in the Japan Cup",
+      "alternatives": [
+        {
+          "raceId": "japan-cup-senior",
+          "turn": 70,
+          "placement": 2,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-hoppn-happy-heart-race-7",
+      "characterId": "special-week-hoppn-happy-heart",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-ruler-of-japan-race-1",
+      "characterId": "special-week-ruler-of-japan",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "special-week-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-ruler-of-japan-race-2",
+      "characterId": "special-week-ruler-of-japan",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 27,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Kisaragi Sho",
+      "alternatives": [
+        {
+          "raceId": "kisaragi-sho-classic",
+          "turn": 27,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-ruler-of-japan-race-3",
+      "characterId": "special-week-ruler-of-japan",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-ruler-of-japan-race-4",
+      "characterId": "special-week-ruler-of-japan",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-ruler-of-japan-race-5",
+      "characterId": "special-week-ruler-of-japan",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 56,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-ruler-of-japan-race-6",
+      "characterId": "special-week-ruler-of-japan",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 70,
+      "type": "race",
+      "placement": 2,
+      "requirement": "Place 2nd or better in the Japan Cup",
+      "alternatives": [
+        {
+          "raceId": "japan-cup-senior",
+          "turn": 70,
+          "placement": 2,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "special-week-ruler-of-japan-race-7",
+      "characterId": "special-week-ruler-of-japan",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -639,6 +1031,230 @@
       ]
     },
     {
+      "id": "tokai-teio-beyond-the-horizon-race-1",
+      "characterId": "tokai-teio-beyond-the-horizon",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "tokai-teio-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon-race-2",
+      "characterId": "tokai-teio-beyond-the-horizon",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 26,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Wakagoma Stakes",
+      "alternatives": [
+        {
+          "raceId": "tokai-teio-goal-wakagoma-stakes-26",
+          "turn": 26,
+          "placement": 3,
+          "fansNeeded": 350
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon-race-3",
+      "characterId": "tokai-teio-beyond-the-horizon",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 31,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Satsuki Sho",
+      "alternatives": [
+        {
+          "raceId": "satsuki-sho-classic",
+          "turn": 31,
+          "placement": 5,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon-race-4",
+      "characterId": "tokai-teio-beyond-the-horizon",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon-race-5",
+      "characterId": "tokai-teio-beyond-the-horizon",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon-race-6",
+      "characterId": "tokai-teio-beyond-the-horizon",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 56,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon-race-7",
+      "characterId": "tokai-teio-beyond-the-horizon",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 70,
+      "type": "race",
+      "placement": 2,
+      "requirement": "Place 2nd or better in the Japan Cup",
+      "alternatives": [
+        {
+          "raceId": "japan-cup-senior",
+          "turn": 70,
+          "placement": 2,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon-race-8",
+      "characterId": "tokai-teio-beyond-the-horizon",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "maruzensky-race-1",
       "characterId": "maruzensky",
       "scenarioIds": [
@@ -891,6 +1507,258 @@
       ]
     },
     {
+      "id": "maruzensky-hot-summer-night-race-1",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "maruzensky-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "maruzensky-hot-summer-night-race-2",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 23,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Asahi Hai Futurity Stakes",
+      "alternatives": [
+        {
+          "raceId": "asahi-hai-futurity-stakes-junior",
+          "turn": 23,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "maruzensky-hot-summer-night-race-3",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 30,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Spring Stakes",
+      "alternatives": [
+        {
+          "raceId": "spring-stakes-classic",
+          "turn": 30,
+          "placement": 3,
+          "fansNeeded": 1750
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "maruzensky-hot-summer-night-race-4",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 31,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Satsuki Sho",
+      "alternatives": [
+        {
+          "raceId": "satsuki-sho-classic",
+          "turn": 31,
+          "placement": 5,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "maruzensky-hot-summer-night-race-5",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "maruzensky-hot-summer-night-race-6",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 48,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 0,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "maruzensky-hot-summer-night-race-7",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 54,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Osaka Hai",
+      "alternatives": [
+        {
+          "raceId": "osaka-hai-senior",
+          "turn": 54,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "maruzensky-hot-summer-night-race-8",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 59,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Yasuda Kinen",
+      "alternatives": [
+        {
+          "raceId": "yasuda-kinen-senior",
+          "turn": 59,
+          "placement": 1,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "maruzensky-hot-summer-night-race-9",
+      "characterId": "maruzensky-hot-summer-night",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "oguri-cap-race-1",
       "characterId": "oguri-cap",
       "scenarioIds": [
@@ -1074,6 +1942,215 @@
     {
       "id": "oguri-cap-race-8",
       "characterId": "oguri-cap",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "oguri-cap-ashen-miracle-race-1",
+      "characterId": "oguri-cap-ashen-miracle",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "oguri-cap-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "oguri-cap-ashen-miracle-fans-2",
+      "characterId": "oguri-cap-ashen-miracle",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 24,
+      "type": "fans",
+      "fans": 3000,
+      "requirement": "Reach 3,000 fans",
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives (fan condition)"
+      ]
+    },
+    {
+      "id": "oguri-cap-ashen-miracle-race-3",
+      "characterId": "oguri-cap-ashen-miracle",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 33,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the NHK Mile Cup",
+      "alternatives": [
+        {
+          "raceId": "nhk-mile-cup-classic",
+          "turn": 33,
+          "placement": 5,
+          "fansNeeded": 5000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "oguri-cap-ashen-miracle-race-4",
+      "characterId": "oguri-cap-ashen-miracle",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 46,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Mile Championship",
+      "alternatives": [
+        {
+          "raceId": "mile-championship-classic",
+          "turn": 46,
+          "placement": 3,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "oguri-cap-ashen-miracle-race-5",
+      "characterId": "oguri-cap-ashen-miracle",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "oguri-cap-ashen-miracle-count-6",
+      "characterId": "oguri-cap-ashen-miracle",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 60,
+      "type": "race-count",
+      "count": 3,
+      "grade": "G1",
+      "placement": 2,
+      "requirement": "Place 2nd or better in 3 G1 races",
+      "interpreted": true,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement codes match named race goals (1 = win, 5 = 5th or better). Grade codes match the race grade field. The sentence is assembled from those codes."
+      ]
+    },
+    {
+      "id": "oguri-cap-ashen-miracle-race-7",
+      "characterId": "oguri-cap-ashen-miracle",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "oguri-cap-ashen-miracle-race-8",
+      "characterId": "oguri-cap-ashen-miracle",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -1326,6 +2403,258 @@
     {
       "id": "gold-ship-race-9",
       "characterId": "gold-ship",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-1",
+      "characterId": "gold-ship-run-ruin-launcher",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "gold-ship-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-2",
+      "characterId": "gold-ship-run-ruin-launcher",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 24,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Hopeful Stakes",
+      "alternatives": [
+        {
+          "raceId": "hopeful-stakes-junior",
+          "turn": 24,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-3",
+      "characterId": "gold-ship-run-ruin-launcher",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 31,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Satsuki Sho",
+      "alternatives": [
+        {
+          "raceId": "satsuki-sho-classic",
+          "turn": 31,
+          "placement": 5,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-4",
+      "characterId": "gold-ship-run-ruin-launcher",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-5",
+      "characterId": "gold-ship-run-ruin-launcher",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-6",
+      "characterId": "gold-ship-run-ruin-launcher",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 56,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-7",
+      "characterId": "gold-ship-run-ruin-launcher",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 60,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-8",
+      "characterId": "gold-ship-run-ruin-launcher",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher-race-9",
+      "characterId": "gold-ship-run-ruin-launcher",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -1632,6 +2961,286 @@
       ]
     },
     {
+      "id": "vodka-fiery-aqua-vitae-race-1",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "vodka-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-2",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 23,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Hanshin Juvenile Fillies",
+      "alternatives": [
+        {
+          "raceId": "hanshin-juvenile-fillies-junior",
+          "turn": 23,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-3",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 29,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tulip Sho",
+      "alternatives": [
+        {
+          "raceId": "tulip-sho-classic",
+          "turn": 29,
+          "placement": 5,
+          "fansNeeded": 1750
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-4",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 31,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Oka Sho",
+      "alternatives": [
+        {
+          "raceId": "oka-sho-classic",
+          "turn": 31,
+          "placement": 5,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-5",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-6",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Shuka Sho",
+      "alternatives": [
+        {
+          "raceId": "shuuka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-7",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 48,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 0,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-8",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 57,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Victoria Mile",
+      "alternatives": [
+        {
+          "raceId": "victoria-mile-senior",
+          "turn": 57,
+          "placement": 3,
+          "fansNeeded": 10000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-9",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 59,
+      "type": "race",
+      "placement": 2,
+      "requirement": "Place 2nd or better in the Yasuda Kinen",
+      "alternatives": [
+        {
+          "raceId": "yasuda-kinen-senior",
+          "turn": 59,
+          "placement": 2,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae-race-10",
+      "characterId": "vodka-fiery-aqua-vitae",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 10,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "daiwa-scarlet-race-1",
       "characterId": "daiwa-scarlet",
       "scenarioIds": [
@@ -1890,6 +3499,264 @@
       ]
     },
     {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-1",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "daiwa-scarlet-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-2",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 29,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tulip Sho",
+      "alternatives": [
+        {
+          "raceId": "tulip-sho-classic",
+          "turn": 29,
+          "placement": 5,
+          "fansNeeded": 1750
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-3",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 31,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Oka Sho",
+      "alternatives": [
+        {
+          "raceId": "oka-sho-classic",
+          "turn": 31,
+          "placement": 5,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-4",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in one of: Japanese Oaks, Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "oaks-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        },
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-5",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Shuka Sho",
+      "alternatives": [
+        {
+          "raceId": "shuuka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-6",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 45,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Queen Elizabeth II Cup",
+      "alternatives": [
+        {
+          "raceId": "queen-elizabeth-cup-classic",
+          "turn": 45,
+          "placement": 3,
+          "fansNeeded": 10000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-7",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 54,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Osaka Hai",
+      "alternatives": [
+        {
+          "raceId": "osaka-hai-senior",
+          "turn": 54,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-8",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-race-9",
+      "characterId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "grass-wonder-race-1",
       "characterId": "grass-wonder",
       "scenarioIds": [
@@ -2088,6 +3955,230 @@
     {
       "id": "grass-wonder-race-8",
       "characterId": "grass-wonder",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric-race-1",
+      "characterId": "grass-wonder-saintly-jade-cleric",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "grass-wonder-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric-race-2",
+      "characterId": "grass-wonder-saintly-jade-cleric",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 23,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Asahi Hai Futurity Stakes",
+      "alternatives": [
+        {
+          "raceId": "asahi-hai-futurity-stakes-junior",
+          "turn": 23,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric-race-3",
+      "characterId": "grass-wonder-saintly-jade-cleric",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric-race-4",
+      "characterId": "grass-wonder-saintly-jade-cleric",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 46,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Japan Cup",
+      "alternatives": [
+        {
+          "raceId": "japan-cup-classic",
+          "turn": 46,
+          "placement": 5,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric-race-5",
+      "characterId": "grass-wonder-saintly-jade-cleric",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric-race-6",
+      "characterId": "grass-wonder-saintly-jade-cleric",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 60,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric-race-7",
+      "characterId": "grass-wonder-saintly-jade-cleric",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 67,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Mainichi Okan",
+      "alternatives": [
+        {
+          "raceId": "mainichi-okan-senior",
+          "turn": 67,
+          "placement": 1,
+          "fansNeeded": 2000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric-race-8",
+      "characterId": "grass-wonder-saintly-jade-cleric",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -2338,6 +4429,230 @@
       ]
     },
     {
+      "id": "el-condor-pasa-kukulkan-warrior-race-1",
+      "characterId": "el-condor-pasa-kukulkan-warrior",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "el-condor-pasa-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "el-condor-pasa-kukulkan-warrior-race-2",
+      "characterId": "el-condor-pasa-kukulkan-warrior",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 27,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Kyodo News Hai",
+      "alternatives": [
+        {
+          "raceId": "tokinominoru-kinen-classic",
+          "turn": 27,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "el-condor-pasa-kukulkan-warrior-race-3",
+      "characterId": "el-condor-pasa-kukulkan-warrior",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 33,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the NHK Mile Cup",
+      "alternatives": [
+        {
+          "raceId": "nhk-mile-cup-classic",
+          "turn": 33,
+          "placement": 5,
+          "fansNeeded": 5000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "el-condor-pasa-kukulkan-warrior-race-4",
+      "characterId": "el-condor-pasa-kukulkan-warrior",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "el-condor-pasa-kukulkan-warrior-race-5",
+      "characterId": "el-condor-pasa-kukulkan-warrior",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 43,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Mainichi Okan",
+      "alternatives": [
+        {
+          "raceId": "mainichi-okan-classic",
+          "turn": 43,
+          "placement": 3,
+          "fansNeeded": 2000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "el-condor-pasa-kukulkan-warrior-race-6",
+      "characterId": "el-condor-pasa-kukulkan-warrior",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 60,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "el-condor-pasa-kukulkan-warrior-race-7",
+      "characterId": "el-condor-pasa-kukulkan-warrior",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 70,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Japan Cup",
+      "alternatives": [
+        {
+          "raceId": "japan-cup-senior",
+          "turn": 70,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "el-condor-pasa-kukulkan-warrior-race-8",
+      "characterId": "el-condor-pasa-kukulkan-warrior",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "super-creek-race-1",
       "characterId": "super-creek",
       "scenarioIds": [
@@ -2562,6 +4877,230 @@
       ]
     },
     {
+      "id": "super-creek-chiffon-wrapped-mummy-race-1",
+      "characterId": "super-creek-chiffon-wrapped-mummy",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "super-creek-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy-race-2",
+      "characterId": "super-creek-chiffon-wrapped-mummy",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 28,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Sumire Stakes",
+      "alternatives": [
+        {
+          "raceId": "super-creek-goal-sumire-stakes-28",
+          "turn": 28,
+          "placement": 3,
+          "fansNeeded": 350
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy-race-3",
+      "characterId": "super-creek-chiffon-wrapped-mummy",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy-race-4",
+      "characterId": "super-creek-chiffon-wrapped-mummy",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy-race-5",
+      "characterId": "super-creek-chiffon-wrapped-mummy",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 54,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Osaka Hai",
+      "alternatives": [
+        {
+          "raceId": "osaka-hai-senior",
+          "turn": 54,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy-race-6",
+      "characterId": "super-creek-chiffon-wrapped-mummy",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 56,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy-race-7",
+      "characterId": "super-creek-chiffon-wrapped-mummy",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy-race-8",
+      "characterId": "super-creek-chiffon-wrapped-mummy",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "mejiro-mcqueen-race-1",
       "characterId": "mejiro-mcqueen",
       "scenarioIds": [
@@ -2723,6 +5262,380 @@
     {
       "id": "mejiro-mcqueen-race-7",
       "characterId": "mejiro-mcqueen",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies-race-1",
+      "characterId": "mejiro-mcqueen-end-of-the-skies",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "mejiro-mcqueen-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies-fans-2",
+      "characterId": "mejiro-mcqueen-end-of-the-skies",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 24,
+      "type": "fans",
+      "fans": 3000,
+      "requirement": "Reach 3,000 fans",
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives (fan condition)"
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies-race-3",
+      "characterId": "mejiro-mcqueen-end-of-the-skies",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 42,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kobe Shimbun Hai",
+      "alternatives": [
+        {
+          "raceId": "kobe-shimbun-hai-classic",
+          "turn": 42,
+          "placement": 3,
+          "fansNeeded": 1750
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies-race-4",
+      "characterId": "mejiro-mcqueen-end-of-the-skies",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies-race-5",
+      "characterId": "mejiro-mcqueen-end-of-the-skies",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 56,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies-race-6",
+      "characterId": "mejiro-mcqueen-end-of-the-skies",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 60,
+      "type": "race",
+      "placement": 2,
+      "requirement": "Place 2nd or better in the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 2,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies-race-7",
+      "characterId": "mejiro-mcqueen-end-of-the-skies",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves-race-1",
+      "characterId": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "mejiro-mcqueen-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves-fans-2",
+      "characterId": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 24,
+      "type": "fans",
+      "fans": 3000,
+      "requirement": "Reach 3,000 fans",
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives (fan condition)"
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves-race-3",
+      "characterId": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 42,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kobe Shimbun Hai",
+      "alternatives": [
+        {
+          "raceId": "kobe-shimbun-hai-classic",
+          "turn": 42,
+          "placement": 3,
+          "fansNeeded": 1750
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves-race-4",
+      "characterId": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves-race-5",
+      "characterId": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 56,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves-race-6",
+      "characterId": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 60,
+      "type": "race",
+      "placement": 2,
+      "requirement": "Place 2nd or better in the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 2,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves-race-7",
+      "characterId": "mejiro-mcqueen-fair-lady-of-the-waves",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -3001,6 +5914,258 @@
       ]
     },
     {
+      "id": "symboli-rudolf-archer-by-moonlight-race-1",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "symboli-rudolf-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight-race-2",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 19,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Saudi Arabia Royal Cup",
+      "alternatives": [
+        {
+          "raceId": "saudi-arabia-royal-cup-junior",
+          "turn": 19,
+          "placement": 5,
+          "fansNeeded": 350
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight-race-3",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 31,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Satsuki Sho",
+      "alternatives": [
+        {
+          "raceId": "satsuki-sho-classic",
+          "turn": 31,
+          "placement": 5,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight-race-4",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight-race-5",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight-race-6",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight-race-7",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 56,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight-race-8",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 70,
+      "type": "race",
+      "placement": 2,
+      "requirement": "Place 2nd or better in the Japan Cup",
+      "alternatives": [
+        {
+          "raceId": "japan-cup-senior",
+          "turn": 70,
+          "placement": 2,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight-race-9",
+      "characterId": "symboli-rudolf-archer-by-moonlight",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "air-groove-race-1",
       "characterId": "air-groove",
       "scenarioIds": [
@@ -3227,6 +6392,258 @@
     {
       "id": "air-groove-race-9",
       "characterId": "air-groove",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-1",
+      "characterId": "air-groove-quercus-civilis",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "air-groove-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-2",
+      "characterId": "air-groove-quercus-civilis",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 23,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Hanshin Juvenile Fillies",
+      "alternatives": [
+        {
+          "raceId": "hanshin-juvenile-fillies-junior",
+          "turn": 23,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-3",
+      "characterId": "air-groove-quercus-civilis",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 31,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Oka Sho",
+      "alternatives": [
+        {
+          "raceId": "oka-sho-classic",
+          "turn": 31,
+          "placement": 5,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-4",
+      "characterId": "air-groove-quercus-civilis",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Japanese Oaks",
+      "alternatives": [
+        {
+          "raceId": "oaks-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-5",
+      "characterId": "air-groove-quercus-civilis",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Shuka Sho",
+      "alternatives": [
+        {
+          "raceId": "shuuka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-6",
+      "characterId": "air-groove-quercus-civilis",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 54,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Osaka Hai",
+      "alternatives": [
+        {
+          "raceId": "osaka-hai-senior",
+          "turn": 54,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-7",
+      "characterId": "air-groove-quercus-civilis",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 60,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-8",
+      "characterId": "air-groove-quercus-civilis",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 64,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Sapporo Kinen",
+      "alternatives": [
+        {
+          "raceId": "sapporo-kinen-senior",
+          "turn": 64,
+          "placement": 1,
+          "fansNeeded": 2000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "air-groove-quercus-civilis-race-9",
+      "characterId": "air-groove-quercus-civilis",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -3496,6 +6913,249 @@
       ]
     },
     {
+      "id": "mayano-top-gun-sunlight-bouquet-race-1",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "mayano-top-gun-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet-fans-2",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 37,
+      "type": "fans",
+      "fans": 10000,
+      "requirement": "Reach 10,000 fans",
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives (fan condition)"
+      ]
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet-race-3",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet-race-4",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet-race-5",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 54,
+      "type": "race",
+      "placement": 2,
+      "requirement": "Place 2nd or better in the Hanshin Daishoten",
+      "alternatives": [
+        {
+          "raceId": "hanshin-daishoten-senior",
+          "turn": 54,
+          "placement": 2,
+          "fansNeeded": 2000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet-race-6",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 56,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet-race-7",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 60,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet-race-8",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet-race-9",
+      "characterId": "mayano-top-gun-sunlight-bouquet",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "haru-urara-race-1",
       "characterId": "haru-urara",
       "scenarioIds": [
@@ -3695,6 +7355,231 @@
     {
       "id": "haru-urara-race-9",
       "characterId": "haru-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 72,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 0,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-race-1",
+      "characterId": "haru-urara-new-year-new-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "haru-urara-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-fans-2",
+      "characterId": "haru-urara-new-year-new-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 37,
+      "type": "fans",
+      "fans": 5000,
+      "requirement": "Reach 5,000 fans",
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives (fan condition)"
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-fans-3",
+      "characterId": "haru-urara-new-year-new-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 45,
+      "type": "fans",
+      "fans": 9000,
+      "requirement": "Reach 9,000 fans",
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives (fan condition)"
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-fans-4",
+      "characterId": "haru-urara-new-year-new-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 48,
+      "type": "fans",
+      "fans": 12000,
+      "requirement": "Reach 12,000 fans",
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives (fan condition)"
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-race-5",
+      "characterId": "haru-urara-new-year-new-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 50,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Negishi Stakes",
+      "alternatives": [
+        {
+          "raceId": "negishi-stakes-senior",
+          "turn": 50,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-race-6",
+      "characterId": "haru-urara-new-year-new-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 52,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the February Stakes",
+      "alternatives": [
+        {
+          "raceId": "february-stakes-senior",
+          "turn": 52,
+          "placement": 5,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-race-7",
+      "characterId": "haru-urara-new-year-new-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 63,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Elm Stakes",
+      "alternatives": [
+        {
+          "raceId": "elm-stakes-senior",
+          "turn": 63,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-race-8",
+      "characterId": "haru-urara-new-year-new-urara",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 69,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the JBC Sprint",
+      "alternatives": [
+        {
+          "raceId": "jbc-sprint-senior",
+          "turn": 69,
+          "placement": 1,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "haru-urara-new-year-new-urara-race-9",
+      "characterId": "haru-urara-new-year-new-urara",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -3945,6 +7830,230 @@
       ]
     },
     {
+      "id": "taiki-shuttle-bubblegum-memories-race-1",
+      "characterId": "taiki-shuttle-bubblegum-memories",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "taiki-shuttle-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "taiki-shuttle-bubblegum-memories-race-2",
+      "characterId": "taiki-shuttle-bubblegum-memories",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 25,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Shinzan Kinen",
+      "alternatives": [
+        {
+          "raceId": "shinzan-kinen-classic",
+          "turn": 25,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "taiki-shuttle-bubblegum-memories-race-3",
+      "characterId": "taiki-shuttle-bubblegum-memories",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 33,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the NHK Mile Cup",
+      "alternatives": [
+        {
+          "raceId": "nhk-mile-cup-classic",
+          "turn": 33,
+          "placement": 5,
+          "fansNeeded": 5000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "taiki-shuttle-bubblegum-memories-race-4",
+      "characterId": "taiki-shuttle-bubblegum-memories",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 36,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Unicorn Stakes",
+      "alternatives": [
+        {
+          "raceId": "unicorn-stakes-classic",
+          "turn": 36,
+          "placement": 5,
+          "fansNeeded": 750
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "taiki-shuttle-bubblegum-memories-race-5",
+      "characterId": "taiki-shuttle-bubblegum-memories",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 46,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Mile Championship",
+      "alternatives": [
+        {
+          "raceId": "mile-championship-classic",
+          "turn": 46,
+          "placement": 3,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "taiki-shuttle-bubblegum-memories-race-6",
+      "characterId": "taiki-shuttle-bubblegum-memories",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 59,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Yasuda Kinen",
+      "alternatives": [
+        {
+          "raceId": "yasuda-kinen-senior",
+          "turn": 59,
+          "placement": 1,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "taiki-shuttle-bubblegum-memories-race-7",
+      "characterId": "taiki-shuttle-bubblegum-memories",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 66,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Sprinters Stakes",
+      "alternatives": [
+        {
+          "raceId": "sprinters-stakes-senior",
+          "turn": 66,
+          "placement": 1,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "taiki-shuttle-bubblegum-memories-race-8",
+      "characterId": "taiki-shuttle-bubblegum-memories",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 70,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Mile Championship",
+      "alternatives": [
+        {
+          "raceId": "mile-championship-senior",
+          "turn": 70,
+          "placement": 1,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "rice-shower-race-1",
       "characterId": "rice-shower",
       "scenarioIds": [
@@ -4143,6 +8252,230 @@
     {
       "id": "rice-shower-race-8",
       "characterId": "rice-shower",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "rice-shower-vampire-makeover-race-1",
+      "characterId": "rice-shower-vampire-makeover",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "rice-shower-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "rice-shower-vampire-makeover-race-2",
+      "characterId": "rice-shower-vampire-makeover",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 30,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Spring Stakes",
+      "alternatives": [
+        {
+          "raceId": "spring-stakes-classic",
+          "turn": 30,
+          "placement": 5,
+          "fansNeeded": 1750
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "rice-shower-vampire-makeover-race-3",
+      "characterId": "rice-shower-vampire-makeover",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "rice-shower-vampire-makeover-race-4",
+      "characterId": "rice-shower-vampire-makeover",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "rice-shower-vampire-makeover-race-5",
+      "characterId": "rice-shower-vampire-makeover",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 54,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Nikkei Sho",
+      "alternatives": [
+        {
+          "raceId": "nikkei-sho-senior",
+          "turn": 54,
+          "placement": 3,
+          "fansNeeded": 2000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "rice-shower-vampire-makeover-race-6",
+      "characterId": "rice-shower-vampire-makeover",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 56,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "rice-shower-vampire-makeover-race-7",
+      "characterId": "rice-shower-vampire-makeover",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 60,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "rice-shower-vampire-makeover-race-8",
+      "characterId": "rice-shower-vampire-makeover",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -4729,6 +9062,308 @@
       ]
     },
     {
+      "id": "smart-falcon-twilight-triumph-race-1",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "smart-falcon-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-count-2",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 25,
+      "type": "race-count",
+      "count": 1,
+      "grade": "Pre-OP",
+      "placement": 2,
+      "requirement": "Place 2nd or better in 1 Pre-OP race",
+      "interpreted": true,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement codes match named race goals (1 = win, 5 = 5th or better). Grade codes match the race grade field. The sentence is assembled from those codes."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-3",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 31,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Satsuki Sho",
+      "alternatives": [
+        {
+          "raceId": "satsuki-sho-classic",
+          "turn": 31,
+          "placement": 0,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-4",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 37,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Japan Dirt Derby",
+      "alternatives": [
+        {
+          "raceId": "japan-dirt-derby-classic",
+          "turn": 37,
+          "placement": 5,
+          "fansNeeded": 4000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-5",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 45,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the JBC Classic",
+      "alternatives": [
+        {
+          "raceId": "jbc-classic-classic",
+          "turn": 45,
+          "placement": 3,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-6",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tokyo Daishoten",
+      "alternatives": [
+        {
+          "raceId": "tokyo-daishoten-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-7",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 52,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the February Stakes",
+      "alternatives": [
+        {
+          "raceId": "february-stakes-senior",
+          "turn": 52,
+          "placement": 1,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-8",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 60,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Teio Sho",
+      "alternatives": [
+        {
+          "raceId": "teio-sho-senior",
+          "turn": 60,
+          "placement": 1,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-9",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 69,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the JBC Classic",
+      "alternatives": [
+        {
+          "raceId": "jbc-classic-senior",
+          "turn": 69,
+          "placement": 1,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-10",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 10,
+      "turn": 71,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Champions Cup",
+      "alternatives": [
+        {
+          "raceId": "champions-cup-senior",
+          "turn": 71,
+          "placement": 1,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "smart-falcon-twilight-triumph-race-11",
+      "characterId": "smart-falcon-twilight-triumph",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 11,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tokyo Daishoten",
+      "alternatives": [
+        {
+          "raceId": "tokyo-daishoten-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 12000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "nice-nature-race-1",
       "characterId": "nice-nature",
       "scenarioIds": [
@@ -4981,6 +9616,258 @@
       ]
     },
     {
+      "id": "nice-nature-run-win-race-1",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "nice-nature-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "nice-nature-run-win-race-2",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 26,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Wakagoma Stakes",
+      "alternatives": [
+        {
+          "raceId": "nice-nature-goal-wakagoma-stakes-26",
+          "turn": 26,
+          "placement": 3,
+          "fansNeeded": 350
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "nice-nature-run-win-race-3",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 39,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kokura Kinen",
+      "alternatives": [
+        {
+          "raceId": "kokura-kinen-classic",
+          "turn": 39,
+          "placement": 3,
+          "fansNeeded": 1500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "nice-nature-run-win-race-4",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "nice-nature-run-win-race-5",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "nice-nature-run-win-race-6",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 60,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "nice-nature-run-win-race-7",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 68,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "nice-nature-run-win-race-8",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 71,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Chunichi Shimbun Hai",
+      "alternatives": [
+        {
+          "raceId": "chunichi-shimbun-hai-senior",
+          "turn": 71,
+          "placement": 1,
+          "fansNeeded": 1500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "nice-nature-run-win-race-9",
+      "characterId": "nice-nature-run-win",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
       "id": "king-halo-race-1",
       "characterId": "king-halo",
       "scenarioIds": [
@@ -5207,6 +10094,258 @@
     {
       "id": "king-halo-race-9",
       "characterId": "king-halo",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 68,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 1,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-1",
+      "characterId": "king-halo-cheerleader-in-noble-white",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "king-halo-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-2",
+      "characterId": "king-halo-cheerleader-in-noble-white",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 24,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Hopeful Stakes",
+      "alternatives": [
+        {
+          "raceId": "hopeful-stakes-junior",
+          "turn": 24,
+          "placement": 5,
+          "fansNeeded": 1000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-3",
+      "characterId": "king-halo-cheerleader-in-noble-white",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 31,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Satsuki Sho",
+      "alternatives": [
+        {
+          "raceId": "satsuki-sho-classic",
+          "turn": 31,
+          "placement": 5,
+          "fansNeeded": 4500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-4",
+      "characterId": "king-halo-cheerleader-in-noble-white",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 34,
+      "type": "race",
+      "placement": 5,
+      "requirement": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+      "alternatives": [
+        {
+          "raceId": "tokyo-yushun-japan-derby-classic",
+          "turn": 34,
+          "placement": 5,
+          "fansNeeded": 6000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-5",
+      "characterId": "king-halo-cheerleader-in-noble-white",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 44,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 0,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-6",
+      "characterId": "king-halo-cheerleader-in-noble-white",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 54,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Takamatsunomiya Kinen",
+      "alternatives": [
+        {
+          "raceId": "takamatsunomiya-kinen-senior",
+          "turn": 54,
+          "placement": 1,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-7",
+      "characterId": "king-halo-cheerleader-in-noble-white",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 59,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Yasuda Kinen",
+      "alternatives": [
+        {
+          "raceId": "yasuda-kinen-senior",
+          "turn": 59,
+          "placement": 3,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-8",
+      "characterId": "king-halo-cheerleader-in-noble-white",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 66,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Sprinters Stakes",
+      "alternatives": [
+        {
+          "raceId": "sprinters-stakes-senior",
+          "turn": 66,
+          "placement": 1,
+          "fansNeeded": 15000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white-race-9",
+      "characterId": "king-halo-cheerleader-in-noble-white",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",
@@ -5506,6 +10645,305 @@
     {
       "id": "kitasan-black-race-11",
       "characterId": "kitasan-black",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 11,
+      "turn": 72,
+      "type": "race",
+      "placement": 1,
+      "requirement": "Win the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-senior",
+          "turn": 72,
+          "placement": 1,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-1",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 1,
+      "turn": 12,
+      "type": "race",
+      "placement": 0,
+      "requirement": "Participate in the Junior Make Debut",
+      "alternatives": [
+        {
+          "raceId": "kitasan-black-goal-junior-make-debut-12",
+          "turn": 12,
+          "placement": 0,
+          "fansNeeded": 0
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-fans-2",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 2,
+      "turn": 30,
+      "type": "fans",
+      "fans": 5000,
+      "requirement": "Reach 5,000 fans",
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives (fan condition)"
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-3",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 3,
+      "turn": 42,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the St. Lite Kinen",
+      "alternatives": [
+        {
+          "raceId": "st-lite-kinen-classic",
+          "turn": 42,
+          "placement": 3,
+          "fansNeeded": 1750
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-4",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 4,
+      "turn": 44,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Kikuka Sho",
+      "alternatives": [
+        {
+          "raceId": "kikka-sho-classic",
+          "turn": 44,
+          "placement": 3,
+          "fansNeeded": 7500
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-5",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 5,
+      "turn": 48,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Arima Kinen",
+      "alternatives": [
+        {
+          "raceId": "arima-kinen-classic",
+          "turn": 48,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-6",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 6,
+      "turn": 54,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Osaka Hai",
+      "alternatives": [
+        {
+          "raceId": "osaka-hai-senior",
+          "turn": 54,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-7",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 7,
+      "turn": 56,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Spring)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-spring-senior",
+          "turn": 56,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-8",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 8,
+      "turn": 60,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Takarazuka Kinen",
+      "alternatives": [
+        {
+          "raceId": "takarazuka-kinen-senior",
+          "turn": 60,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-9",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 9,
+      "turn": 68,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Tenno Sho (Autumn)",
+      "alternatives": [
+        {
+          "raceId": "tenno-sho-autumn-senior",
+          "turn": 68,
+          "placement": 3,
+          "fansNeeded": 20000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-10",
+      "characterId": "kitasan-black-cranes-ambition",
+      "scenarioIds": [
+        "ura-finale",
+        "unity-cup",
+        "grand-concert",
+        "grandmasters"
+      ],
+      "order": 10,
+      "turn": 70,
+      "type": "race",
+      "placement": 3,
+      "requirement": "Place 3rd or better in the Japan Cup",
+      "alternatives": [
+        {
+          "raceId": "japan-cup-senior",
+          "turn": 70,
+          "placement": 3,
+          "fansNeeded": 25000
+        }
+      ],
+      "interpreted": false,
+      "sources": [
+        "GameTora public data file ura-objectives",
+        "Placement wording checked against the Special Week objectives on GameTora (participate / 5th / 3rd / 2nd / win)."
+      ]
+    },
+    {
+      "id": "kitasan-black-cranes-ambition-race-11",
+      "characterId": "kitasan-black-cranes-ambition",
       "scenarioIds": [
         "ura-finale",
         "unity-cup",

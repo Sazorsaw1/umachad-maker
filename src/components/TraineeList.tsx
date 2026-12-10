@@ -30,13 +30,13 @@ export function TraineeList({
 
   const rows = characters
     .filter((character) => {
-      const hay = `${character.nameEn} ${character.nameJp}`.toLowerCase();
+      const hay = `${character.nameEn} ${character.titleEn} ${character.nameJp}`.toLowerCase();
       if (query && !hay.includes(query.trim().toLowerCase())) return false;
       if (distance !== "any" && !["S", "A"].includes(character.aptitudes[distance])) return false;
       if (style !== "any" && character.defaultStyle !== style) return false;
       return true;
     })
-    .sort((a, b) => a.nameEn.localeCompare(b.nameEn));
+    .sort((a, b) => a.nameEn.localeCompare(b.nameEn) || a.globalRelease.localeCompare(b.globalRelease) || a.cardId - b.cardId);
 
   return (
     <div>
@@ -89,17 +89,24 @@ export function TraineeList({
           const image = imageById.get(character.id);
           return (
             <li key={character.id}>
-              <Link href={`/plan?scenario=${scenarioId}&character=${character.id}`} className="flex items-center gap-3 px-3 py-3 hover:bg-paper">
+              <Link
+                href={`/plan?scenario=${scenarioId}&character=${character.id}`}
+                className="flex items-center gap-3 px-3 py-3 hover:bg-paper"
+                aria-label={`${character.nameEn.replace(/ \([^)]*\)$/, "")}, ${character.titleEn || character.nameEn}`}
+              >
                 <Thumb
-                  name={character.nameEn}
+                  name={character.nameEn.replace(/ \([^)]*\)$/, "")}
                   alt={image?.alt ?? character.nameEn}
                   icon={image?.icon}
                   detail={image?.detail}
                   eager={index < 6}
                 />
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate font-medium">{character.nameEn}</span>
-                  <span className="block truncate text-sm text-ink/60">{STYLE_LABEL[character.defaultStyle]}</span>
+                  <span className="block truncate font-medium">{character.nameEn.replace(/ \([^)]*\)$/, "")}</span>
+                  <span className="block truncate text-sm text-ink/60">
+                    {character.titleEn ? `${character.titleEn} · ` : ""}
+                    {STYLE_LABEL[character.defaultStyle]}
+                  </span>
                 </span>
                 <span className="hidden text-right text-sm sm:block">
                   <span className="block text-ink/50">Turf / Dirt</span>

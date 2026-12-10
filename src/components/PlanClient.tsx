@@ -42,7 +42,7 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
       scenarioId: scenario.id,
       ownedIds: prefs.ownedIds,
       useOwnedOnly: prefs.useOwnedOnly,
-      allowBorrow: prefs.allowBorrow,
+      allowBorrow: true,
       pinnedIds: prefs.pinnedIds,
       excludedIds: prefs.excludedIds,
       disabledRaceIds: prefs.disabledRaceIds,
@@ -81,7 +81,14 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
       <p className="text-sm text-ink/60">
         <Link href={`/scenario/${scenario.id}`} className="text-turf underline-offset-4 hover:underline">{scenario.nameEn}</Link>
         {" · "}
-        {character ? character.nameEn : "Choose a trainee"}
+        {character ? (
+          <>
+            {character.nameEn.replace(/ \([^)]*\)$/, "")}
+            {character.titleEn ? <span className="text-ink/80"> · {character.titleEn}</span> : null}
+          </>
+        ) : (
+          "Choose a trainee"
+        )}
       </p>
       <h1 className="mt-1 font-display text-3xl leading-tight">Career plan</h1>
       <p className="mt-2 text-sm text-ink/70">
@@ -95,10 +102,6 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
           <label className="flex items-center gap-2">
             <input type="checkbox" checked={prefs.useOwnedOnly} onChange={(event) => update({ useOwnedOnly: event.target.checked })} />
             Owned cards only
-          </label>
-          <label className="flex items-center gap-2">
-            <input type="checkbox" checked={prefs.allowBorrow} onChange={(event) => update({ allowBorrow: event.target.checked })} />
-            Borrow one card
           </label>
           <label>
             Aptitude at least{" "}
@@ -118,8 +121,8 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
         </div>
         <p className="mt-2 text-ink/70">
           Deck recommendation fills a meta deck for the selected trainee. Turn it off to clear those cards. Cards you add stay.
-          Slot 6 is always Borrow. Owned cards only limits the picker and the recommendation, and it does not apply to Borrow.
-          Borrow one card fills that slot only while the recommendation is on.
+          Slot 6 is always the borrow slot. Owned cards only limits the picker and the recommendation, and it does not apply to Borrow.
+          While the recommendation is on, that slot is filled with one card.
         </p>
       </section>
 
