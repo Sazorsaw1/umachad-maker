@@ -11,7 +11,7 @@ export function ScenarioArt({ name, image }: { name: string; image?: ImageRecord
   const [failed, setFailed] = useState(false);
   if (!enabled || failed || !image) {
     return (
-      <span className="grid h-28 w-full place-items-center bg-ink text-sm font-semibold tracking-wide text-paper" aria-hidden>
+      <span className="grid h-28 w-full place-items-center bg-chrome text-sm font-semibold tracking-wide text-on-chrome" aria-hidden>
         {initials(name)}
       </span>
     );
@@ -24,7 +24,7 @@ export function ScenarioArt({ name, image }: { name: string; image?: ImageRecord
       alt=""
       width={640}
       height={192}
-      className="h-auto max-h-44 w-full bg-ink object-contain"
+      className="h-auto max-h-44 w-full bg-chrome object-contain"
       decoding="async"
       onError={() => setFailed(true)}
     />

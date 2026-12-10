@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export function Footer() {
   return (
-    <footer className="mt-16 border-t border-line bg-ink text-paper">
-      <div className="mx-auto max-w-reading px-4 py-8 text-sm leading-relaxed text-paper/85">
+    <footer className="mt-16 border-t border-white/10 bg-chrome text-on-chrome">
+      <div className="mx-auto max-w-reading px-4 py-8 text-sm leading-relaxed text-on-chrome/85">
         <p>
           UmaChad Maker is an unofficial fan project. It is not affiliated with or endorsed by Cygames, Inc.
           Umamusume: Pretty Derby and all related characters, names, and artwork are trademarks and copyright of Cygames, Inc.
@@ -14,7 +14,7 @@ export function Footer() {
         </p>
         <p className="mt-4">
           <Link className="underline decoration-gold/70 underline-offset-4" href="/about">
-            About, sources, and the image takedown path
+            About and sources
           </Link>
         </p>
       </div>

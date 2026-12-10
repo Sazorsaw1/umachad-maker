@@ -657,7 +657,19 @@ def main() -> None:
                 linked = link_race(race, goal["turn"])
                 if linked is None:
                     # Debut or a race outside the G1–G3 calendar. Keep the facts from the goal.
-                    linked = f"{cid}-goal-{slug(race['name_en'])}-{goal['turn']}"
+                    # Outfits share the original's goal-only race row. The goal record stays per outfit.
+                    race_owner = char_id_to_slug.get(card["char_id"], cid)
+                    linked = f"{race_owner}-goal-{slug(race['name_en'])}-{goal['turn']}"
+                    if any(existing["id"] == linked for existing in calendar_races):
+                        alternatives.append(
+                            {
+                                "raceId": linked,
+                                "turn": goal["turn"],
+                                "placement": goal["cond_value"],
+                                "fansNeeded": race.get("fans_needed") or 0,
+                            }
+                        )
+                        continue
                     calendar_races.append(
                         {
                             "id": linked,
@@ -926,6 +938,21 @@ def main() -> None:
                 "detail": f"support-cards/{s['id']}-256.webp",
             }
         )
+    for race in calendar_races:
+        banner_id = race.get("raceId")
+        if not banner_id:
+            continue
+        image_plan.append(
+            {
+                "id": f"race-{race['id']}",
+                "kind": "race",
+                "entityId": race["id"],
+                "alt": race["name"],
+                "sourceUrl": f"https://media.gametora.com/umamusume/races/banners/{banner_id}.png",
+                "icon": f"races/{banner_id}.webp",
+                "detail": f"races/{banner_id}.webp",
+            }
+        )
 
     OUT.mkdir(parents=True, exist_ok=True)
 
@@ -971,7 +998,7 @@ def main() -> None:
             "credit": "Cygames, Inc.",
             "sourceSite": "https://gametora.com",
             "retrieved": UPDATED,
-            "note": "Low-resolution WebP thumbnails for identification. Removed on request. Full-resolution art is not stored.",
+            "note": "Low-resolution WebP thumbnails for identification, including scenario hero banners and race banners. Removed on request. Full-resolution art is not stored. Races without a banner use a generated placeholder.",
             "images": [
                 {
                     "id": item["id"],

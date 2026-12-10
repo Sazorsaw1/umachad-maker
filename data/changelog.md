@@ -18,4 +18,7 @@ First Global subset.
 - Five scenarios. Grandmasters is included as live on Global from 1 Dec 2026.
 - Rule config 0.1.0 for deck weights, optional-race warnings, and stat guidelines.
 
-Not in 0.1.0: the rest of the Global roster, alternate outfits, OP and Pre-OP races, limit-break levels other than max, initial stat effects, JP-only content, and training-event text. v0.1.1 adds the Global outfits of this subset and the initial-stat effects. It still does not add the rest of the roster, other limit-break levels, or JP-only outfits.
+- Race banners for 217 calendar races, from GameTora's public banner files, as 160×80 WebP thumbnails.
+- Generated placeholders for the 25 Junior Make Debut rows whose banner URL 404'd, plus scenario-event and finale tiles. No further image search.
+
+Not in 0.1.0: the rest of the Global roster, alternate outfits, OP and Pre-OP races, limit-break levels other than max, initial stat effects, JP-only content, and training-event text. v0.1.1 adds the Global outfits of this subset, the initial-stat effects, scenario hero banners, and the race banners. It still does not add the rest of the roster, other limit-break levels, or JP-only outfits.

@@ -3,21 +3,62 @@
 @tailwind utilities;
 
 :root {
+  --paper: 244 239 230;
+  --ink: 28 23 20;
+  --crimson: 142 30 45;
+  --turf: 29 106 69;
+  --gold: 111 82 34;
+  --card: 255 250 243;
+  --line: 227 214 196;
+  --chrome: 28 23 20;
+  --on-chrome: 244 239 230;
   color-scheme: light;
-  background: #f4efe6;
+  background: rgb(var(--paper));
+}
+
+.dark {
+  --paper: 22 18 16;
+  --ink: 247 241 232;
+  --crimson: 244 186 192;
+  --turf: 150 214 178;
+  --gold: 232 201 140;
+  --card: 40 33 29;
+  --line: 86 72 62;
+  --chrome: 10 8 7;
+  --on-chrome: 247 241 232;
+  color-scheme: dark;
+  background: rgb(var(--paper));
 }
 
 body {
   min-height: 100vh;
   background:
     radial-gradient(1200px 400px at 10% -10%, rgba(142, 30, 45, 0.08), transparent 50%),
-    linear-gradient(180deg, #f7f2ea 0%, #f4efe6 40%, #efe6d8 100%);
-  color: #1c1714;
+    linear-gradient(180deg, rgb(var(--paper)) 0%, rgb(var(--paper)) 40%, rgb(var(--paper)) 100%);
+  color: rgb(var(--ink));
+}
+
+.dark body {
+  background:
+    radial-gradient(1200px 400px at 10% -10%, rgba(244, 186, 192, 0.08), transparent 50%),
+    linear-gradient(180deg, #1c1714 0%, #120f0d 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  color: inherit;
 }
 
 ::selection {
   background: #1d6a45;
   color: #fffaf3;
+}
+
+.dark ::selection {
+  background: #8fd6b0;
+  color: #14110f;
 }
 
 .grade {
@@ -26,5 +67,14 @@ body {
 }
 
 .grade-good { color: #1d6a45; }
-.grade-mid { color: #8d6b2f; }
-.grade-low { color: #8a8178; }
+.grade-mid { color: #6f5222; }
+.grade-low { color: #5c564f; }
+
+.dark .grade-good { color: #9be0c0; }
+.dark .grade-mid { color: #f0d092; }
+.dark .grade-low { color: #d5cdc3; }
+
+.dark .text-ink\/45 { color: rgb(var(--ink) / 0.72); }
+.dark .text-ink\/50 { color: rgb(var(--ink) / 0.76); }
+.dark .text-ink\/55 { color: rgb(var(--ink) / 0.8); }
+.dark .text-ink\/60 { color: rgb(var(--ink) / 0.84); }

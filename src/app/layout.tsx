@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, Source_Sans_3 } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
 
 const display = Fraunces({
@@ -22,7 +23,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
+      </head>
       <body className={`${display.variable} ${sans.variable} font-sans antialiased`}>
         <Header />
         <main className="mx-auto min-h-[70vh] max-w-5xl px-4 py-8">{children}</main>

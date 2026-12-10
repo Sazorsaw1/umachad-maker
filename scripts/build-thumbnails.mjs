@@ -53,7 +53,22 @@ const selected = only.size ? sources.filter((item) => only.has(item.id)) : sourc
 
 await mkdir(scratch, { recursive: true });
 let ok = 0;
+const missedRaces = [];
 for (const item of selected) {
+  if (item.kind === "race") {
+    try {
+      const banner = await webpUnderBudget(await download(item.sourceUrl), 160, 80);
+      const iconPath = resolve(outRoot, item.icon);
+      await mkdir(dirname(iconPath), { recursive: true });
+      await writeFile(iconPath, banner);
+      if (item.detail !== item.icon) await writeFile(resolve(outRoot, item.detail), banner);
+      ok += 1;
+    } catch (error) {
+      missedRaces.push(item.id);
+      console.warn(`race banner missing ${item.id}: ${error.message}`);
+    }
+    continue;
+  }
   const iconUrl = item.sourceUrl;
   const detailUrl = item.detailSourceUrl || item.sourceUrl;
   const iconBuf = await download(iconUrl);
@@ -70,5 +85,13 @@ for (const item of selected) {
   await writeFile(detailPath, detail);
   ok += 1;
   if (ok % 10 === 0) console.log(`wrote ${ok}/${selected.length}`);
+}
+if (missedRaces.length) {
+  const manifestPath = resolve(root, "data/global/images.json");
+  const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+  const drop = new Set(missedRaces);
+  manifest.images = manifest.images.filter((image) => !drop.has(image.id));
+  await writeFile(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
+  console.warn(`dropped ${missedRaces.length} race rows with no banner; the site uses a generated placeholder`);
 }
 console.log(`thumbnails ${ok}`);

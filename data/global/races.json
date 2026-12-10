@@ -4949,52 +4949,6 @@
       ]
     },
     {
-      "id": "special-week-hoppn-happy-heart-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Hanshin",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9187,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "special-week-ruler-of-japan-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Hanshin",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9187,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "silence-suzuka-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
@@ -5064,76 +5018,7 @@
       ]
     },
     {
-      "id": "tokai-teio-beyond-the-horizon-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Chukyo",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9389,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "tokai-teio-beyond-the-horizon-goal-wakagoma-stakes-26",
-      "name": "Wakagoma Stakes",
-      "nameJp": "若駒ステークス",
-      "grade": "OP",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "classic",
-      "month": 1,
-      "half": "late",
-      "turn": 26,
-      "track": "Kyoto",
-      "trackVerified": true,
-      "fansWin": 2000,
-      "fansSource": "goal-record",
-      "fansNeeded": 350,
-      "raceId": 4009,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "maruzensky-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 1200,
-      "distanceClass": "sprint",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Nakayama",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9080,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "maruzensky-hot-summer-night-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",
@@ -5179,53 +5064,7 @@
       ]
     },
     {
-      "id": "oguri-cap-ashen-miracle-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 1600,
-      "distanceClass": "mile",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Hanshin",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9183,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "gold-ship-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Sapporo",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9392,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "gold-ship-run-ruin-launcher-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",
@@ -5271,53 +5110,7 @@
       ]
     },
     {
-      "id": "vodka-fiery-aqua-vitae-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 1600,
-      "distanceClass": "mile",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Kyoto",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9390,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "daiwa-scarlet-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Kyoto",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9391,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",
@@ -5363,53 +5156,7 @@
       ]
     },
     {
-      "id": "grass-wonder-saintly-jade-cleric-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 1800,
-      "distanceClass": "mile",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Nakayama",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9090,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "el-condor-pasa-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "dirt",
-      "distanceM": 1600,
-      "distanceClass": "mile",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Tokyo",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9248,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "el-condor-pasa-kukulkan-warrior-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",
@@ -5478,99 +5225,7 @@
       ]
     },
     {
-      "id": "super-creek-chiffon-wrapped-mummy-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Hanshin",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9187,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "super-creek-chiffon-wrapped-mummy-goal-sumire-stakes-28",
-      "name": "Sumire Stakes",
-      "nameJp": "すみれステークス",
-      "grade": "OP",
-      "surface": "turf",
-      "distanceM": 2200,
-      "distanceClass": "medium",
-      "year": "classic",
-      "month": 2,
-      "half": "late",
-      "turn": 28,
-      "track": "Hanshin",
-      "trackVerified": true,
-      "fansWin": 2000,
-      "fansSource": "goal-record",
-      "fansNeeded": 350,
-      "raceId": 4020,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "mejiro-mcqueen-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Hanshin",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9187,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "mejiro-mcqueen-end-of-the-skies-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Hanshin",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9187,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "mejiro-mcqueen-fair-lady-of-the-waves-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",
@@ -5616,53 +5271,7 @@
       ]
     },
     {
-      "id": "symboli-rudolf-archer-by-moonlight-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Niigata",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9342,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "air-groove-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Sapporo",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9392,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "air-groove-quercus-civilis-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",
@@ -5708,53 +5317,7 @@
       ]
     },
     {
-      "id": "mayano-top-gun-sunlight-bouquet-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Kyoto",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9391,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "haru-urara-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "dirt",
-      "distanceM": 1300,
-      "distanceClass": "sprint",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Tokyo",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9242,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "haru-urara-new-year-new-urara-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",
@@ -5800,53 +5363,7 @@
       ]
     },
     {
-      "id": "taiki-shuttle-bubblegum-memories-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "dirt",
-      "distanceM": 1600,
-      "distanceClass": "mile",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Tokyo",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9248,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "rice-shower-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Niigata",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9342,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "rice-shower-vampire-makeover-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",
@@ -5915,29 +5432,6 @@
       ]
     },
     {
-      "id": "smart-falcon-twilight-triumph-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "dirt",
-      "distanceM": 1600,
-      "distanceClass": "mile",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Tokyo",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9248,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "nice-nature-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
@@ -5984,52 +5478,6 @@
       ]
     },
     {
-      "id": "nice-nature-run-win-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Kyoto",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9391,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "nice-nature-run-win-goal-wakagoma-stakes-26",
-      "name": "Wakagoma Stakes",
-      "nameJp": "若駒ステークス",
-      "grade": "OP",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "classic",
-      "month": 1,
-      "half": "late",
-      "turn": 26,
-      "track": "Kyoto",
-      "trackVerified": true,
-      "fansWin": 2000,
-      "fansSource": "goal-record",
-      "fansNeeded": 350,
-      "raceId": 4009,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "king-halo-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
@@ -6053,53 +5501,7 @@
       ]
     },
     {
-      "id": "king-halo-cheerleader-in-noble-white-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 1600,
-      "distanceClass": "mile",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Kyoto",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9390,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
       "id": "kitasan-black-goal-junior-make-debut-12",
-      "name": "Junior Make Debut",
-      "nameJp": "ジュニア級メイクデビュー",
-      "grade": "Debut",
-      "surface": "turf",
-      "distanceM": 2000,
-      "distanceClass": "medium",
-      "year": "junior",
-      "month": 6,
-      "half": "late",
-      "turn": 12,
-      "track": "Tokyo",
-      "trackVerified": true,
-      "fansWin": 700,
-      "fansSource": "goal-record",
-      "fansNeeded": 0,
-      "raceId": 9250,
-      "goalOnly": true,
-      "sources": [
-        "GameTora ura-objectives race record"
-      ]
-    },
-    {
-      "id": "kitasan-black-cranes-ambition-goal-junior-make-debut-12",
       "name": "Junior Make Debut",
       "nameJp": "ジュニア級メイクデビュー",
       "grade": "Debut",

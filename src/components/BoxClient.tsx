@@ -21,7 +21,7 @@ export function BoxClient({ cards, images }: { cards: SupportCard[]; images: Ima
     <div>
       <h1 className="font-display text-3xl">Cards you own</h1>
       <p className="mt-2 max-w-reading text-sm leading-relaxed text-ink/75">
-        A checklist stored in this browser only. On a plan, turn on “Owned cards only” to build the first five slots from this list. The sixth slot stays the borrow slot and can recommend one card you do not own.
+        A checklist stored in this browser only. On a plan, Owned cards only limits the card picker and the deck recommendation to this list. The borrow slot is always exempt.
       </p>
       <p className="mt-2 text-sm text-ink/60">{prefs.ownedIds.length} selected</p>
       <div className="mt-4 flex flex-wrap gap-3">

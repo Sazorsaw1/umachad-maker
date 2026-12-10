@@ -45,4 +45,8 @@ Do not point CI or the website at this script. If GameTora blocks the download, 
 
 ## Images
 
-Thumbnails live in `public/img/`. The manifest is `global/images.json`. Credit: Cygames, Inc. Retrieval source: GameTora. Turn images off in `src/config/images.ts`.
+Thumbnails live in `public/img/`. The manifest is `global/images.json`. Credit: Cygames, Inc. Turn images off with `enabled` in `src/config/images.ts`, or point `publicPath` at another directory. The same switch covers trainees, support cards, and races. The plan page also has an Images checkbox, stored in the browser.
+
+Character and support-card files were resized from `https://gametora.com/images/umamusume/` (standing portraits and support-card art). Scenario banners were retrieved from `https://media.gametora.com/umamusume/scenarios/hero/` on 10 Dec 2026 (1 URA Finale, 2 Unity Cup, 4 Trackblazer, 3 Grand Concert, 5 Grandmasters) and saved as wide WebP.
+
+Race banners were retrieved from `https://media.gametora.com/umamusume/races/banners/{raceId}.png` on 10 Dec 2026 and saved as 160×80 WebP. That host is the same public GameTora image set used for the grade icons on the races page. 217 calendar races resolved to a banner. The other 25 are each trainee's Junior Make Debut: those banner URLs returned 404, and no other source was searched. They use a generated placeholder in `public/img/races/placeholders/` labeled with the grade (`DEBUT`) and the surface (`TURF` or `DIRT`). Scenario events and endings are not rows in `races.json`, so they use the generated `scenario.webp` and `finale.webp` tiles. `npm run images:build` downloads banners listed in `global/image-sources.json` and drops a race from the manifest if the banner is missing, which is what leaves the placeholder in place.

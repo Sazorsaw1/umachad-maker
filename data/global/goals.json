@@ -215,7 +215,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "special-week-hoppn-happy-heart-goal-junior-make-debut-12",
+          "raceId": "special-week-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -411,7 +411,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "special-week-ruler-of-japan-goal-junior-make-debut-12",
+          "raceId": "special-week-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -1046,7 +1046,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "tokai-teio-beyond-the-horizon-goal-junior-make-debut-12",
+          "raceId": "tokai-teio-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -1074,7 +1074,7 @@
       "requirement": "Place 3rd or better in the Wakagoma Stakes",
       "alternatives": [
         {
-          "raceId": "tokai-teio-beyond-the-horizon-goal-wakagoma-stakes-26",
+          "raceId": "tokai-teio-goal-wakagoma-stakes-26",
           "turn": 26,
           "placement": 3,
           "fansNeeded": 350
@@ -1522,7 +1522,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "maruzensky-hot-summer-night-goal-junior-make-debut-12",
+          "raceId": "maruzensky-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -1983,7 +1983,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "oguri-cap-ashen-miracle-goal-junior-make-debut-12",
+          "raceId": "oguri-cap-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -2444,7 +2444,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "gold-ship-run-ruin-launcher-goal-junior-make-debut-12",
+          "raceId": "gold-ship-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -2976,7 +2976,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "vodka-fiery-aqua-vitae-goal-junior-make-debut-12",
+          "raceId": "vodka-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -3514,7 +3514,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "daiwa-scarlet-nuit-etoilee-de-scarlet-goal-junior-make-debut-12",
+          "raceId": "daiwa-scarlet-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -3996,7 +3996,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "grass-wonder-saintly-jade-cleric-goal-junior-make-debut-12",
+          "raceId": "grass-wonder-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -4444,7 +4444,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "el-condor-pasa-kukulkan-warrior-goal-junior-make-debut-12",
+          "raceId": "el-condor-pasa-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -4892,7 +4892,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "super-creek-chiffon-wrapped-mummy-goal-junior-make-debut-12",
+          "raceId": "super-creek-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -4920,7 +4920,7 @@
       "requirement": "Place 3rd or better in the Sumire Stakes",
       "alternatives": [
         {
-          "raceId": "super-creek-chiffon-wrapped-mummy-goal-sumire-stakes-28",
+          "raceId": "super-creek-goal-sumire-stakes-28",
           "turn": 28,
           "placement": 3,
           "fansNeeded": 350
@@ -5303,7 +5303,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "mejiro-mcqueen-end-of-the-skies-goal-junior-make-debut-12",
+          "raceId": "mejiro-mcqueen-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -5490,7 +5490,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "mejiro-mcqueen-fair-lady-of-the-waves-goal-junior-make-debut-12",
+          "raceId": "mejiro-mcqueen-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -5929,7 +5929,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "symboli-rudolf-archer-by-moonlight-goal-junior-make-debut-12",
+          "raceId": "symboli-rudolf-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -6433,7 +6433,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "air-groove-quercus-civilis-goal-junior-make-debut-12",
+          "raceId": "air-groove-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -6928,7 +6928,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "mayano-top-gun-sunlight-bouquet-goal-junior-make-debut-12",
+          "raceId": "mayano-top-gun-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -7396,7 +7396,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "haru-urara-new-year-new-urara-goal-junior-make-debut-12",
+          "raceId": "haru-urara-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -7845,7 +7845,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "taiki-shuttle-bubblegum-memories-goal-junior-make-debut-12",
+          "raceId": "taiki-shuttle-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -8293,7 +8293,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "rice-shower-vampire-makeover-goal-junior-make-debut-12",
+          "raceId": "rice-shower-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -9077,7 +9077,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "smart-falcon-twilight-triumph-goal-junior-make-debut-12",
+          "raceId": "smart-falcon-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -9631,7 +9631,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "nice-nature-run-win-goal-junior-make-debut-12",
+          "raceId": "nice-nature-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -9659,7 +9659,7 @@
       "requirement": "Place 3rd or better in the Wakagoma Stakes",
       "alternatives": [
         {
-          "raceId": "nice-nature-run-win-goal-wakagoma-stakes-26",
+          "raceId": "nice-nature-goal-wakagoma-stakes-26",
           "turn": 26,
           "placement": 3,
           "fansNeeded": 350
@@ -10135,7 +10135,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "king-halo-cheerleader-in-noble-white-goal-junior-make-debut-12",
+          "raceId": "king-halo-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0
@@ -10686,7 +10686,7 @@
       "requirement": "Participate in the Junior Make Debut",
       "alternatives": [
         {
-          "raceId": "kitasan-black-cranes-ambition-goal-junior-make-debut-12",
+          "raceId": "kitasan-black-goal-junior-make-debut-12",
           "turn": 12,
           "placement": 0,
           "fansNeeded": 0

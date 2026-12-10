@@ -580,7 +580,7 @@
     "id": "curren-chan-cozy-cute-memory",
     "kind": "support-card",
     "entityId": "curren-chan-cozy-cute-memory",
-    "alt": "Curren Chan (Cozy Cute Memory \u266a)",
+    "alt": "Curren Chan (Cozy Cute Memory ♪)",
     "sourceUrl": "https://gametora.com/images/umamusume/supports/support_card_s_20044.png",
     "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_20044.png",
     "icon": "support-cards/curren-chan-cozy-cute-memory-160.webp",
@@ -955,5 +955,1958 @@
     "detailSourceUrl": "https://gametora.com/images/umamusume/supports/tex_support_card_30146.png",
     "icon": "support-cards/oguri-cap-run-forth-dash-on-ever-forward-160.webp",
     "detail": "support-cards/oguri-cap-run-forth-dash-on-ever-forward-256.webp"
+  },
+  {
+    "id": "race-hakodate-junior-stakes-junior",
+    "kind": "race",
+    "entityId": "hakodate-junior-stakes-junior",
+    "alt": "Hakodate Junior Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3041.png",
+    "icon": "races/3041.webp",
+    "detail": "races/3041.webp"
+  },
+  {
+    "id": "race-niigata-junior-stakes-junior",
+    "kind": "race",
+    "entityId": "niigata-junior-stakes-junior",
+    "alt": "Niigata Junior Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3049.png",
+    "icon": "races/3049.webp",
+    "detail": "races/3049.webp"
+  },
+  {
+    "id": "race-kokura-junior-stakes-junior",
+    "kind": "race",
+    "entityId": "kokura-junior-stakes-junior",
+    "alt": "Kokura Junior Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3052.png",
+    "icon": "races/3052.webp",
+    "detail": "races/3052.webp"
+  },
+  {
+    "id": "race-sapporo-junior-stakes-junior",
+    "kind": "race",
+    "entityId": "sapporo-junior-stakes-junior",
+    "alt": "Sapporo Junior Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3051.png",
+    "icon": "races/3051.webp",
+    "detail": "races/3051.webp"
+  },
+  {
+    "id": "race-saudi-arabia-royal-cup-junior",
+    "kind": "race",
+    "entityId": "saudi-arabia-royal-cup-junior",
+    "alt": "Saudi Arabia Royal Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3057.png",
+    "icon": "races/3057.webp",
+    "detail": "races/3057.webp"
+  },
+  {
+    "id": "race-artemis-stakes-junior",
+    "kind": "race",
+    "entityId": "artemis-stakes-junior",
+    "alt": "Artemis Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3059.png",
+    "icon": "races/3059.webp",
+    "detail": "races/3059.webp"
+  },
+  {
+    "id": "race-daily-hai-junior-stakes-junior",
+    "kind": "race",
+    "entityId": "daily-hai-junior-stakes-junior",
+    "alt": "Daily Hai Junior Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2032.png",
+    "icon": "races/2032.webp",
+    "detail": "races/2032.webp"
+  },
+  {
+    "id": "race-keio-hai-junior-stakes-junior",
+    "kind": "race",
+    "entityId": "keio-hai-junior-stakes-junior",
+    "alt": "Keio Hai Junior Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2030.png",
+    "icon": "races/2030.webp",
+    "detail": "races/2030.webp"
+  },
+  {
+    "id": "race-fantasy-stakes-junior",
+    "kind": "race",
+    "entityId": "fantasy-stakes-junior",
+    "alt": "Fantasy Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3060.png",
+    "icon": "races/3060.webp",
+    "detail": "races/3060.webp"
+  },
+  {
+    "id": "race-kyoto-junior-stakes-junior",
+    "kind": "race",
+    "entityId": "kyoto-junior-stakes-junior",
+    "alt": "Kyoto Junior Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3065.png",
+    "icon": "races/3065.webp",
+    "detail": "races/3065.webp"
+  },
+  {
+    "id": "race-tokyo-sports-hai-junior-stakes-junior",
+    "kind": "race",
+    "entityId": "tokyo-sports-hai-junior-stakes-junior",
+    "alt": "Tokyo Sports Hai Junior Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3064.png",
+    "icon": "races/3064.webp",
+    "detail": "races/3064.webp"
+  },
+  {
+    "id": "race-asahi-hai-futurity-stakes-junior",
+    "kind": "race",
+    "entityId": "asahi-hai-futurity-stakes-junior",
+    "alt": "Asahi Hai Futurity Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1022.png",
+    "icon": "races/1022.webp",
+    "detail": "races/1022.webp"
+  },
+  {
+    "id": "race-hanshin-juvenile-fillies-junior",
+    "kind": "race",
+    "entityId": "hanshin-juvenile-fillies-junior",
+    "alt": "Hanshin Juvenile Fillies",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1021.png",
+    "icon": "races/1021.webp",
+    "detail": "races/1021.webp"
+  },
+  {
+    "id": "race-hopeful-stakes-junior",
+    "kind": "race",
+    "entityId": "hopeful-stakes-junior",
+    "alt": "Hopeful Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1024.png",
+    "icon": "races/1024.webp",
+    "detail": "races/1024.webp"
+  },
+  {
+    "id": "race-zen-nippon-junior-yushun-junior",
+    "kind": "race",
+    "entityId": "zen-nippon-junior-yushun-junior",
+    "alt": "Zen-Nippon Junior Yushun",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1108.png",
+    "icon": "races/1108.webp",
+    "detail": "races/1108.webp"
+  },
+  {
+    "id": "race-fairy-stakes-classic",
+    "kind": "race",
+    "entityId": "fairy-stakes-classic",
+    "alt": "Fairy Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3004.png",
+    "icon": "races/3004.webp",
+    "detail": "races/3004.webp"
+  },
+  {
+    "id": "race-keisei-hai-classic",
+    "kind": "race",
+    "entityId": "keisei-hai-classic",
+    "alt": "Keisei Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3006.png",
+    "icon": "races/3006.webp",
+    "detail": "races/3006.webp"
+  },
+  {
+    "id": "race-shinzan-kinen-classic",
+    "kind": "race",
+    "entityId": "shinzan-kinen-classic",
+    "alt": "Shinzan Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3003.png",
+    "icon": "races/3003.webp",
+    "detail": "races/3003.webp"
+  },
+  {
+    "id": "race-daily-hai-queen-cup-classic",
+    "kind": "race",
+    "entityId": "daily-hai-queen-cup-classic",
+    "alt": "Queen Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3011.png",
+    "icon": "races/3011.webp",
+    "detail": "races/3011.webp"
+  },
+  {
+    "id": "race-kisaragi-sho-classic",
+    "kind": "race",
+    "entityId": "kisaragi-sho-classic",
+    "alt": "Kisaragi Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3009.png",
+    "icon": "races/3009.webp",
+    "detail": "races/3009.webp"
+  },
+  {
+    "id": "race-tokinominoru-kinen-classic",
+    "kind": "race",
+    "entityId": "tokinominoru-kinen-classic",
+    "alt": "Kyodo News Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3012.png",
+    "icon": "races/3012.webp",
+    "detail": "races/3012.webp"
+  },
+  {
+    "id": "race-fillies-revue-classic",
+    "kind": "race",
+    "entityId": "fillies-revue-classic",
+    "alt": "Fillies' Revue",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2008.png",
+    "icon": "races/2008.webp",
+    "detail": "races/2008.webp"
+  },
+  {
+    "id": "race-tulip-sho-classic",
+    "kind": "race",
+    "entityId": "tulip-sho-classic",
+    "alt": "Tulip Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3018.png",
+    "icon": "races/3018.webp",
+    "detail": "races/3018.webp"
+  },
+  {
+    "id": "race-yayoi-sho-classic",
+    "kind": "race",
+    "entityId": "yayoi-sho-classic",
+    "alt": "Yayoi Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2006.png",
+    "icon": "races/2006.webp",
+    "detail": "races/2006.webp"
+  },
+  {
+    "id": "race-spring-stakes-classic",
+    "kind": "race",
+    "entityId": "spring-stakes-classic",
+    "alt": "Spring Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2010.png",
+    "icon": "races/2010.webp",
+    "detail": "races/2010.webp"
+  },
+  {
+    "id": "race-falcon-stakes-classic",
+    "kind": "race",
+    "entityId": "falcon-stakes-classic",
+    "alt": "Falcon Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3021.png",
+    "icon": "races/3021.webp",
+    "detail": "races/3021.webp"
+  },
+  {
+    "id": "race-flower-cup-classic",
+    "kind": "race",
+    "entityId": "flower-cup-classic",
+    "alt": "Flower Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3022.png",
+    "icon": "races/3022.webp",
+    "detail": "races/3022.webp"
+  },
+  {
+    "id": "race-mainichi-hai-classic",
+    "kind": "race",
+    "entityId": "mainichi-hai-classic",
+    "alt": "Mainichi Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3023.png",
+    "icon": "races/3023.webp",
+    "detail": "races/3023.webp"
+  },
+  {
+    "id": "race-oka-sho-classic",
+    "kind": "race",
+    "entityId": "oka-sho-classic",
+    "alt": "Oka Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1004.png",
+    "icon": "races/1004.webp",
+    "detail": "races/1004.webp"
+  },
+  {
+    "id": "race-satsuki-sho-classic",
+    "kind": "race",
+    "entityId": "satsuki-sho-classic",
+    "alt": "Satsuki Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1005.png",
+    "icon": "races/1005.webp",
+    "detail": "races/1005.webp"
+  },
+  {
+    "id": "race-new-zealand-trophy-classic",
+    "kind": "race",
+    "entityId": "new-zealand-trophy-classic",
+    "alt": "New Zealand Trophy",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2013.png",
+    "icon": "races/2013.webp",
+    "detail": "races/2013.webp"
+  },
+  {
+    "id": "race-arlington-cup-classic",
+    "kind": "race",
+    "entityId": "arlington-cup-classic",
+    "alt": "Arlington Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3016.png",
+    "icon": "races/3016.webp",
+    "detail": "races/3016.webp"
+  },
+  {
+    "id": "race-marine-cup-classic",
+    "kind": "race",
+    "entityId": "marine-cup-classic",
+    "alt": "Marine Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3074.png",
+    "icon": "races/3074.webp",
+    "detail": "races/3074.webp"
+  },
+  {
+    "id": "race-aoba-sho-classic",
+    "kind": "race",
+    "entityId": "aoba-sho-classic",
+    "alt": "Aoba Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2016.png",
+    "icon": "races/2016.webp",
+    "detail": "races/2016.webp"
+  },
+  {
+    "id": "race-flora-stakes-classic",
+    "kind": "race",
+    "entityId": "flora-stakes-classic",
+    "alt": "Flora Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2015.png",
+    "icon": "races/2015.webp",
+    "detail": "races/2015.webp"
+  },
+  {
+    "id": "race-nhk-mile-cup-classic",
+    "kind": "race",
+    "entityId": "nhk-mile-cup-classic",
+    "alt": "NHK Mile Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1007.png",
+    "icon": "races/1007.webp",
+    "detail": "races/1007.webp"
+  },
+  {
+    "id": "race-kyoto-shimbun-hai-classic",
+    "kind": "race",
+    "entityId": "kyoto-shimbun-hai-classic",
+    "alt": "Kyoto Shimbun Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2017.png",
+    "icon": "races/2017.webp",
+    "detail": "races/2017.webp"
+  },
+  {
+    "id": "race-oaks-classic",
+    "kind": "race",
+    "entityId": "oaks-classic",
+    "alt": "Japanese Oaks",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1009.png",
+    "icon": "races/1009.webp",
+    "detail": "races/1009.webp"
+  },
+  {
+    "id": "race-tokyo-yushun-japan-derby-classic",
+    "kind": "race",
+    "entityId": "tokyo-yushun-japan-derby-classic",
+    "alt": "Tokyo Yushun (Japanese Derby)",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1010.png",
+    "icon": "races/1010.webp",
+    "detail": "races/1010.webp"
+  },
+  {
+    "id": "race-aoi-stakes-classic",
+    "kind": "race",
+    "entityId": "aoi-stakes-classic",
+    "alt": "Aoi Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/4050.png",
+    "icon": "races/4050.webp",
+    "detail": "races/4050.webp"
+  },
+  {
+    "id": "race-yasuda-kinen-classic",
+    "kind": "race",
+    "entityId": "yasuda-kinen-classic",
+    "alt": "Yasuda Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1011.png",
+    "icon": "races/1011.webp",
+    "detail": "races/1011.webp"
+  },
+  {
+    "id": "race-kanto-oaks-classic",
+    "kind": "race",
+    "entityId": "kanto-oaks-classic",
+    "alt": "Kanto Oaks",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2039.png",
+    "icon": "races/2039.webp",
+    "detail": "races/2039.webp"
+  },
+  {
+    "id": "race-epsom-cup-classic",
+    "kind": "race",
+    "entityId": "epsom-cup-classic",
+    "alt": "Epsom Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3032.png",
+    "icon": "races/3032.webp",
+    "detail": "races/3032.webp"
+  },
+  {
+    "id": "race-mermaid-stakes-classic",
+    "kind": "race",
+    "entityId": "mermaid-stakes-classic",
+    "alt": "Mermaid Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3031.png",
+    "icon": "races/3031.webp",
+    "detail": "races/3031.webp"
+  },
+  {
+    "id": "race-naruo-kinen-classic",
+    "kind": "race",
+    "entityId": "naruo-kinen-classic",
+    "alt": "Naruo Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3030.png",
+    "icon": "races/3030.webp",
+    "detail": "races/3030.webp"
+  },
+  {
+    "id": "race-takarazuka-kinen-classic",
+    "kind": "race",
+    "entityId": "takarazuka-kinen-classic",
+    "alt": "Takarazuka Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1012.png",
+    "icon": "races/1012.webp",
+    "detail": "races/1012.webp"
+  },
+  {
+    "id": "race-hakodate-sprint-stakes-classic",
+    "kind": "race",
+    "entityId": "hakodate-sprint-stakes-classic",
+    "alt": "Hakodate Sprint Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3034.png",
+    "icon": "races/3034.webp",
+    "detail": "races/3034.webp"
+  },
+  {
+    "id": "race-unicorn-stakes-classic",
+    "kind": "race",
+    "entityId": "unicorn-stakes-classic",
+    "alt": "Unicorn Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3033.png",
+    "icon": "races/3033.webp",
+    "detail": "races/3033.webp"
+  },
+  {
+    "id": "race-japan-dirt-derby-classic",
+    "kind": "race",
+    "entityId": "japan-dirt-derby-classic",
+    "alt": "Japan Dirt Derby",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1102.png",
+    "icon": "races/1102.webp",
+    "detail": "races/1102.webp"
+  },
+  {
+    "id": "race-cbc-sho-classic",
+    "kind": "race",
+    "entityId": "cbc-sho-classic",
+    "alt": "CBC Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3035.png",
+    "icon": "races/3035.webp",
+    "detail": "races/3035.webp"
+  },
+  {
+    "id": "race-hakodate-kinen-classic",
+    "kind": "race",
+    "entityId": "hakodate-kinen-classic",
+    "alt": "Hakodate Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3039.png",
+    "icon": "races/3039.webp",
+    "detail": "races/3039.webp"
+  },
+  {
+    "id": "race-procyon-stakes-classic",
+    "kind": "race",
+    "entityId": "procyon-stakes-classic",
+    "alt": "Procyon Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3037.png",
+    "icon": "races/3037.webp",
+    "detail": "races/3037.webp"
+  },
+  {
+    "id": "race-radio-nikkei-sho-classic",
+    "kind": "race",
+    "entityId": "radio-nikkei-sho-classic",
+    "alt": "Radio Nikkei Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3036.png",
+    "icon": "races/3036.webp",
+    "detail": "races/3036.webp"
+  },
+  {
+    "id": "race-sparking-lady-cup-classic",
+    "kind": "race",
+    "entityId": "sparking-lady-cup-classic",
+    "alt": "Sparking Lady Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3073.png",
+    "icon": "races/3073.webp",
+    "detail": "races/3073.webp"
+  },
+  {
+    "id": "race-tanabata-sho-classic",
+    "kind": "race",
+    "entityId": "tanabata-sho-classic",
+    "alt": "Tanabata Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3038.png",
+    "icon": "races/3038.webp",
+    "detail": "races/3038.webp"
+  },
+  {
+    "id": "race-chukyo-kinen-classic",
+    "kind": "race",
+    "entityId": "chukyo-kinen-classic",
+    "alt": "Chukyo Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3040.png",
+    "icon": "races/3040.webp",
+    "detail": "races/3040.webp"
+  },
+  {
+    "id": "race-ibis-summer-dash-classic",
+    "kind": "race",
+    "entityId": "ibis-summer-dash-classic",
+    "alt": "Ibis Summer Dash",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3042.png",
+    "icon": "races/3042.webp",
+    "detail": "races/3042.webp"
+  },
+  {
+    "id": "race-mercury-cup-classic",
+    "kind": "race",
+    "entityId": "mercury-cup-classic",
+    "alt": "Mercury Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3076.png",
+    "icon": "races/3076.webp",
+    "detail": "races/3076.webp"
+  },
+  {
+    "id": "race-queen-stakes-classic",
+    "kind": "race",
+    "entityId": "queen-stakes-classic",
+    "alt": "Queen Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3043.png",
+    "icon": "races/3043.webp",
+    "detail": "races/3043.webp"
+  },
+  {
+    "id": "race-elm-stakes-classic",
+    "kind": "race",
+    "entityId": "elm-stakes-classic",
+    "alt": "Elm Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3047.png",
+    "icon": "races/3047.webp",
+    "detail": "races/3047.webp"
+  },
+  {
+    "id": "race-kokura-kinen-classic",
+    "kind": "race",
+    "entityId": "kokura-kinen-classic",
+    "alt": "Kokura Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3044.png",
+    "icon": "races/3044.webp",
+    "detail": "races/3044.webp"
+  },
+  {
+    "id": "race-leopard-stakes-classic",
+    "kind": "race",
+    "entityId": "leopard-stakes-classic",
+    "alt": "Leopard Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3045.png",
+    "icon": "races/3045.webp",
+    "detail": "races/3045.webp"
+  },
+  {
+    "id": "race-sekiya-kinen-classic",
+    "kind": "race",
+    "entityId": "sekiya-kinen-classic",
+    "alt": "Sekiya Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3046.png",
+    "icon": "races/3046.webp",
+    "detail": "races/3046.webp"
+  },
+  {
+    "id": "race-sapporo-kinen-classic",
+    "kind": "race",
+    "entityId": "sapporo-kinen-classic",
+    "alt": "Sapporo Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2020.png",
+    "icon": "races/2020.webp",
+    "detail": "races/2020.webp"
+  },
+  {
+    "id": "race-cluster-cup-classic",
+    "kind": "race",
+    "entityId": "cluster-cup-classic",
+    "alt": "Cluster Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3077.png",
+    "icon": "races/3077.webp",
+    "detail": "races/3077.webp"
+  },
+  {
+    "id": "race-keeneland-cup-classic",
+    "kind": "race",
+    "entityId": "keeneland-cup-classic",
+    "alt": "Keeneland Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3050.png",
+    "icon": "races/3050.webp",
+    "detail": "races/3050.webp"
+  },
+  {
+    "id": "race-kitakyushu-kinen-classic",
+    "kind": "race",
+    "entityId": "kitakyushu-kinen-classic",
+    "alt": "Kitakyushu Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3048.png",
+    "icon": "races/3048.webp",
+    "detail": "races/3048.webp"
+  },
+  {
+    "id": "race-centaur-stakes-classic",
+    "kind": "race",
+    "entityId": "centaur-stakes-classic",
+    "alt": "Centaur Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2021.png",
+    "icon": "races/2021.webp",
+    "detail": "races/2021.webp"
+  },
+  {
+    "id": "race-prix-niel-classic",
+    "kind": "race",
+    "entityId": "prix-niel-classic",
+    "alt": "Prix Niel",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/17201.png",
+    "icon": "races/17201.webp",
+    "detail": "races/17201.webp"
+  },
+  {
+    "id": "race-rose-stakes-classic",
+    "kind": "race",
+    "entityId": "rose-stakes-classic",
+    "alt": "Rose Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2022.png",
+    "icon": "races/2022.webp",
+    "detail": "races/2022.webp"
+  },
+  {
+    "id": "race-keisei-hai-autumn-handicap-classic",
+    "kind": "race",
+    "entityId": "keisei-hai-autumn-handicap-classic",
+    "alt": "Keisei Hai Autumn Handicap",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3055.png",
+    "icon": "races/3055.webp",
+    "detail": "races/3055.webp"
+  },
+  {
+    "id": "race-niigata-kinen-classic",
+    "kind": "race",
+    "entityId": "niigata-kinen-classic",
+    "alt": "Niigata Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3053.png",
+    "icon": "races/3053.webp",
+    "detail": "races/3053.webp"
+  },
+  {
+    "id": "race-shion-stakes-classic",
+    "kind": "race",
+    "entityId": "shion-stakes-classic",
+    "alt": "Shion Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3054.png",
+    "icon": "races/3054.webp",
+    "detail": "races/3054.webp"
+  },
+  {
+    "id": "race-sprinters-stakes-classic",
+    "kind": "race",
+    "entityId": "sprinters-stakes-classic",
+    "alt": "Sprinters Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1013.png",
+    "icon": "races/1013.webp",
+    "detail": "races/1013.webp"
+  },
+  {
+    "id": "race-kobe-shimbun-hai-classic",
+    "kind": "race",
+    "entityId": "kobe-shimbun-hai-classic",
+    "alt": "Kobe Shimbun Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2024.png",
+    "icon": "races/2024.webp",
+    "detail": "races/2024.webp"
+  },
+  {
+    "id": "race-sankei-sho-all-comers-classic",
+    "kind": "race",
+    "entityId": "sankei-sho-all-comers-classic",
+    "alt": "All Comers",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2025.png",
+    "icon": "races/2025.webp",
+    "detail": "races/2025.webp"
+  },
+  {
+    "id": "race-sazanka-tv-hai-classic",
+    "kind": "race",
+    "entityId": "sazanka-tv-hai-classic",
+    "alt": "Sazanka TV Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2041.png",
+    "icon": "races/2041.webp",
+    "detail": "races/2041.webp"
+  },
+  {
+    "id": "race-st-lite-kinen-classic",
+    "kind": "race",
+    "entityId": "st-lite-kinen-classic",
+    "alt": "St. Lite Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2023.png",
+    "icon": "races/2023.webp",
+    "detail": "races/2023.webp"
+  },
+  {
+    "id": "race-sirius-stakes-classic",
+    "kind": "race",
+    "entityId": "sirius-stakes-classic",
+    "alt": "Sirius Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3056.png",
+    "icon": "races/3056.webp",
+    "detail": "races/3056.webp"
+  },
+  {
+    "id": "race-mile-championship-nambu-hai-classic",
+    "kind": "race",
+    "entityId": "mile-championship-nambu-hai-classic",
+    "alt": "M.C. Nambu Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1110.png",
+    "icon": "races/1110.webp",
+    "detail": "races/1110.webp"
+  },
+  {
+    "id": "race-fuchu-uma-musume-stakes-classic",
+    "kind": "race",
+    "entityId": "fuchu-uma-musume-stakes-classic",
+    "alt": "Fuchu Umamusume Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2028.png",
+    "icon": "races/2028.webp",
+    "detail": "races/2028.webp"
+  },
+  {
+    "id": "race-kyoto-daishoten-classic",
+    "kind": "race",
+    "entityId": "kyoto-daishoten-classic",
+    "alt": "Kyoto Daishoten",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2027.png",
+    "icon": "races/2027.webp",
+    "detail": "races/2027.webp"
+  },
+  {
+    "id": "race-ladies-prelude-classic",
+    "kind": "race",
+    "entityId": "ladies-prelude-classic",
+    "alt": "Ladies' Prelude",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2036.png",
+    "icon": "races/2036.webp",
+    "detail": "races/2036.webp"
+  },
+  {
+    "id": "race-mainichi-okan-classic",
+    "kind": "race",
+    "entityId": "mainichi-okan-classic",
+    "alt": "Mainichi Okan",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2026.png",
+    "icon": "races/2026.webp",
+    "detail": "races/2026.webp"
+  },
+  {
+    "id": "race-tokyo-hai-classic",
+    "kind": "race",
+    "entityId": "tokyo-hai-classic",
+    "alt": "Tokyo Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2037.png",
+    "icon": "races/2037.webp",
+    "detail": "races/2037.webp"
+  },
+  {
+    "id": "race-kikka-sho-classic",
+    "kind": "race",
+    "entityId": "kikka-sho-classic",
+    "alt": "Kikuka Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1015.png",
+    "icon": "races/1015.webp",
+    "detail": "races/1015.webp"
+  },
+  {
+    "id": "race-shuuka-sho-classic",
+    "kind": "race",
+    "entityId": "shuuka-sho-classic",
+    "alt": "Shuka Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1014.png",
+    "icon": "races/1014.webp",
+    "detail": "races/1014.webp"
+  },
+  {
+    "id": "race-tenno-sho-autumn-classic",
+    "kind": "race",
+    "entityId": "tenno-sho-autumn-classic",
+    "alt": "Tenno Sho (Autumn)",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1016.png",
+    "icon": "races/1016.webp",
+    "detail": "races/1016.webp"
+  },
+  {
+    "id": "race-fuji-stakes-classic",
+    "kind": "race",
+    "entityId": "fuji-stakes-classic",
+    "alt": "Fuji Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3058.png",
+    "icon": "races/3058.webp",
+    "detail": "races/3058.webp"
+  },
+  {
+    "id": "race-swan-stakes-classic",
+    "kind": "race",
+    "entityId": "swan-stakes-classic",
+    "alt": "Swan Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2029.png",
+    "icon": "races/2029.webp",
+    "detail": "races/2029.webp"
+  },
+  {
+    "id": "race-jbc-classic-classic",
+    "kind": "race",
+    "entityId": "jbc-classic-classic",
+    "alt": "JBC Classic",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1105.png",
+    "icon": "races/1105.webp",
+    "detail": "races/1105.webp"
+  },
+  {
+    "id": "race-jbc-ladies-classic-classic",
+    "kind": "race",
+    "entityId": "jbc-ladies-classic-classic",
+    "alt": "JBC Ladies’ Classic",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1103.png",
+    "icon": "races/1103.webp",
+    "detail": "races/1103.webp"
+  },
+  {
+    "id": "race-jbc-sprint-classic",
+    "kind": "race",
+    "entityId": "jbc-sprint-classic",
+    "alt": "JBC Sprint",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1104.png",
+    "icon": "races/1104.webp",
+    "detail": "races/1104.webp"
+  },
+  {
+    "id": "race-queen-elizabeth-cup-classic",
+    "kind": "race",
+    "entityId": "queen-elizabeth-cup-classic",
+    "alt": "Queen Elizabeth II Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1017.png",
+    "icon": "races/1017.webp",
+    "detail": "races/1017.webp"
+  },
+  {
+    "id": "race-copa-republica-argentina-classic",
+    "kind": "race",
+    "entityId": "copa-republica-argentina-classic",
+    "alt": "Copa Republica Argentina",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2031.png",
+    "icon": "races/2031.webp",
+    "detail": "races/2031.webp"
+  },
+  {
+    "id": "race-fukushima-kinen-classic",
+    "kind": "race",
+    "entityId": "fukushima-kinen-classic",
+    "alt": "Fukushima Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3063.png",
+    "icon": "races/3063.webp",
+    "detail": "races/3063.webp"
+  },
+  {
+    "id": "race-miyako-stakes-classic",
+    "kind": "race",
+    "entityId": "miyako-stakes-classic",
+    "alt": "Miyako Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3061.png",
+    "icon": "races/3061.webp",
+    "detail": "races/3061.webp"
+  },
+  {
+    "id": "race-musashino-stakes-classic",
+    "kind": "race",
+    "entityId": "musashino-stakes-classic",
+    "alt": "Musashino Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3062.png",
+    "icon": "races/3062.webp",
+    "detail": "races/3062.webp"
+  },
+  {
+    "id": "race-japan-cup-classic",
+    "kind": "race",
+    "entityId": "japan-cup-classic",
+    "alt": "Japan Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1019.png",
+    "icon": "races/1019.webp",
+    "detail": "races/1019.webp"
+  },
+  {
+    "id": "race-mile-championship-classic",
+    "kind": "race",
+    "entityId": "mile-championship-classic",
+    "alt": "Mile Championship",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1018.png",
+    "icon": "races/1018.webp",
+    "detail": "races/1018.webp"
+  },
+  {
+    "id": "race-keihan-hai-classic",
+    "kind": "race",
+    "entityId": "keihan-hai-classic",
+    "alt": "Keihan Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3066.png",
+    "icon": "races/3066.webp",
+    "detail": "races/3066.webp"
+  },
+  {
+    "id": "race-champions-cup-classic",
+    "kind": "race",
+    "entityId": "champions-cup-classic",
+    "alt": "Champions Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1020.png",
+    "icon": "races/1020.webp",
+    "detail": "races/1020.webp"
+  },
+  {
+    "id": "race-stayers-stakes-classic",
+    "kind": "race",
+    "entityId": "stayers-stakes-classic",
+    "alt": "Stayers Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2033.png",
+    "icon": "races/2033.webp",
+    "detail": "races/2033.webp"
+  },
+  {
+    "id": "race-capella-stakes-classic",
+    "kind": "race",
+    "entityId": "capella-stakes-classic",
+    "alt": "Capella Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3069.png",
+    "icon": "races/3069.webp",
+    "detail": "races/3069.webp"
+  },
+  {
+    "id": "race-challenge-cup-classic",
+    "kind": "race",
+    "entityId": "challenge-cup-classic",
+    "alt": "Challenge Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3067.png",
+    "icon": "races/3067.webp",
+    "detail": "races/3067.webp"
+  },
+  {
+    "id": "race-chunichi-shimbun-hai-classic",
+    "kind": "race",
+    "entityId": "chunichi-shimbun-hai-classic",
+    "alt": "Chunichi Shimbun Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3068.png",
+    "icon": "races/3068.webp",
+    "detail": "races/3068.webp"
+  },
+  {
+    "id": "race-queen-sho-classic",
+    "kind": "race",
+    "entityId": "queen-sho-classic",
+    "alt": "Queen Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3075.png",
+    "icon": "races/3075.webp",
+    "detail": "races/3075.webp"
+  },
+  {
+    "id": "race-turquoise-stakes-classic",
+    "kind": "race",
+    "entityId": "turquoise-stakes-classic",
+    "alt": "Turquoise Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3070.png",
+    "icon": "races/3070.webp",
+    "detail": "races/3070.webp"
+  },
+  {
+    "id": "race-arima-kinen-classic",
+    "kind": "race",
+    "entityId": "arima-kinen-classic",
+    "alt": "Arima Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1023.png",
+    "icon": "races/1023.webp",
+    "detail": "races/1023.webp"
+  },
+  {
+    "id": "race-tokyo-daishoten-classic",
+    "kind": "race",
+    "entityId": "tokyo-daishoten-classic",
+    "alt": "Tokyo Daishoten",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1106.png",
+    "icon": "races/1106.webp",
+    "detail": "races/1106.webp"
+  },
+  {
+    "id": "race-hanshin-cup-classic",
+    "kind": "race",
+    "entityId": "hanshin-cup-classic",
+    "alt": "Hanshin Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2034.png",
+    "icon": "races/2034.webp",
+    "detail": "races/2034.webp"
+  },
+  {
+    "id": "race-nikkei-shinshun-hai-senior",
+    "kind": "race",
+    "entityId": "nikkei-shinshun-hai-senior",
+    "alt": "Nikkei Shinshun Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2001.png",
+    "icon": "races/2001.webp",
+    "detail": "races/2001.webp"
+  },
+  {
+    "id": "race-aichi-hai-senior",
+    "kind": "race",
+    "entityId": "aichi-hai-senior",
+    "alt": "Aichi Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3005.png",
+    "icon": "races/3005.webp",
+    "detail": "races/3005.webp"
+  },
+  {
+    "id": "race-kyoto-kimpai-senior",
+    "kind": "race",
+    "entityId": "kyoto-kimpai-senior",
+    "alt": "Kyoto Kimpai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3001.png",
+    "icon": "races/3001.webp",
+    "detail": "races/3001.webp"
+  },
+  {
+    "id": "race-nakayama-kimpai-senior",
+    "kind": "race",
+    "entityId": "nakayama-kimpai-senior",
+    "alt": "Nakayama Kimpai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3002.png",
+    "icon": "races/3002.webp",
+    "detail": "races/3002.webp"
+  },
+  {
+    "id": "race-american-jcc-senior",
+    "kind": "race",
+    "entityId": "american-jcc-senior",
+    "alt": "American JCC",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2003.png",
+    "icon": "races/2003.webp",
+    "detail": "races/2003.webp"
+  },
+  {
+    "id": "race-tokai-stakes-senior",
+    "kind": "race",
+    "entityId": "tokai-stakes-senior",
+    "alt": "Tokai Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2002.png",
+    "icon": "races/2002.webp",
+    "detail": "races/2002.webp"
+  },
+  {
+    "id": "race-negishi-stakes-senior",
+    "kind": "race",
+    "entityId": "negishi-stakes-senior",
+    "alt": "Negishi Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3008.png",
+    "icon": "races/3008.webp",
+    "detail": "races/3008.webp"
+  },
+  {
+    "id": "race-silk-road-stakes-senior",
+    "kind": "race",
+    "entityId": "silk-road-stakes-senior",
+    "alt": "Silk Road Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3007.png",
+    "icon": "races/3007.webp",
+    "detail": "races/3007.webp"
+  },
+  {
+    "id": "race-tck-jo-o-hai-senior",
+    "kind": "race",
+    "entityId": "tck-jo-o-hai-senior",
+    "alt": "TCK Jo-o Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3071.png",
+    "icon": "races/3071.webp",
+    "detail": "races/3071.webp"
+  },
+  {
+    "id": "race-kawasaki-kinen-senior",
+    "kind": "race",
+    "entityId": "kawasaki-kinen-senior",
+    "alt": "Kawasaki Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1107.png",
+    "icon": "races/1107.webp",
+    "detail": "races/1107.webp"
+  },
+  {
+    "id": "race-kyoto-kinen-senior",
+    "kind": "race",
+    "entityId": "kyoto-kinen-senior",
+    "alt": "Kyoto Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2004.png",
+    "icon": "races/2004.webp",
+    "detail": "races/2004.webp"
+  },
+  {
+    "id": "race-tokyo-shimbun-hai-senior",
+    "kind": "race",
+    "entityId": "tokyo-shimbun-hai-senior",
+    "alt": "Tokyo Shimbun Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3010.png",
+    "icon": "races/3010.webp",
+    "detail": "races/3010.webp"
+  },
+  {
+    "id": "race-february-stakes-senior",
+    "kind": "race",
+    "entityId": "february-stakes-senior",
+    "alt": "February Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1001.png",
+    "icon": "races/1001.webp",
+    "detail": "races/1001.webp"
+  },
+  {
+    "id": "race-nakayama-kinen-senior",
+    "kind": "race",
+    "entityId": "nakayama-kinen-senior",
+    "alt": "Nakayama Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2005.png",
+    "icon": "races/2005.webp",
+    "detail": "races/2005.webp"
+  },
+  {
+    "id": "race-diamond-stakes-senior",
+    "kind": "race",
+    "entityId": "diamond-stakes-senior",
+    "alt": "Diamond Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3014.png",
+    "icon": "races/3014.webp",
+    "detail": "races/3014.webp"
+  },
+  {
+    "id": "race-hankyu-hai-senior",
+    "kind": "race",
+    "entityId": "hankyu-hai-senior",
+    "alt": "Hankyu Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3017.png",
+    "icon": "races/3017.webp",
+    "detail": "races/3017.webp"
+  },
+  {
+    "id": "race-kokura-daishoten-senior",
+    "kind": "race",
+    "entityId": "kokura-daishoten-senior",
+    "alt": "Kokura Daishoten",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3015.png",
+    "icon": "races/3015.webp",
+    "detail": "races/3015.webp"
+  },
+  {
+    "id": "race-kyoto-uma-musume-stakes-senior",
+    "kind": "race",
+    "entityId": "kyoto-uma-musume-stakes-senior",
+    "alt": "Kyoto Umamusume Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3013.png",
+    "icon": "races/3013.webp",
+    "detail": "races/3013.webp"
+  },
+  {
+    "id": "race-empress-hai-senior",
+    "kind": "race",
+    "entityId": "empress-hai-senior",
+    "alt": "Empress Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2038.png",
+    "icon": "races/2038.webp",
+    "detail": "races/2038.webp"
+  },
+  {
+    "id": "race-kinko-sho-senior",
+    "kind": "race",
+    "entityId": "kinko-sho-senior",
+    "alt": "Kinko Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2007.png",
+    "icon": "races/2007.webp",
+    "detail": "races/2007.webp"
+  },
+  {
+    "id": "race-nakayama-uma-musume-stakes-senior",
+    "kind": "race",
+    "entityId": "nakayama-uma-musume-stakes-senior",
+    "alt": "Nakayama Umamusume Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3020.png",
+    "icon": "races/3020.webp",
+    "detail": "races/3020.webp"
+  },
+  {
+    "id": "race-ocean-stakes-senior",
+    "kind": "race",
+    "entityId": "ocean-stakes-senior",
+    "alt": "Ocean Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3019.png",
+    "icon": "races/3019.webp",
+    "detail": "races/3019.webp"
+  },
+  {
+    "id": "race-osaka-hai-senior",
+    "kind": "race",
+    "entityId": "osaka-hai-senior",
+    "alt": "Osaka Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1003.png",
+    "icon": "races/1003.webp",
+    "detail": "races/1003.webp"
+  },
+  {
+    "id": "race-takamatsunomiya-kinen-senior",
+    "kind": "race",
+    "entityId": "takamatsunomiya-kinen-senior",
+    "alt": "Takamatsunomiya Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1002.png",
+    "icon": "races/1002.webp",
+    "detail": "races/1002.webp"
+  },
+  {
+    "id": "race-diolite-kinen-senior",
+    "kind": "race",
+    "entityId": "diolite-kinen-senior",
+    "alt": "Diolite Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2040.png",
+    "icon": "races/2040.webp",
+    "detail": "races/2040.webp"
+  },
+  {
+    "id": "race-hanshin-daishoten-senior",
+    "kind": "race",
+    "entityId": "hanshin-daishoten-senior",
+    "alt": "Hanshin Daishoten",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2009.png",
+    "icon": "races/2009.webp",
+    "detail": "races/2009.webp"
+  },
+  {
+    "id": "race-nikkei-sho-senior",
+    "kind": "race",
+    "entityId": "nikkei-sho-senior",
+    "alt": "Nikkei Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2011.png",
+    "icon": "races/2011.webp",
+    "detail": "races/2011.webp"
+  },
+  {
+    "id": "race-march-stakes-senior",
+    "kind": "race",
+    "entityId": "march-stakes-senior",
+    "alt": "March Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3024.png",
+    "icon": "races/3024.webp",
+    "detail": "races/3024.webp"
+  },
+  {
+    "id": "race-hanshin-uma-musume-stakes-senior",
+    "kind": "race",
+    "entityId": "hanshin-uma-musume-stakes-senior",
+    "alt": "Hanshin Umamusume Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2012.png",
+    "icon": "races/2012.webp",
+    "detail": "races/2012.webp"
+  },
+  {
+    "id": "race-antares-stakes-senior",
+    "kind": "race",
+    "entityId": "antares-stakes-senior",
+    "alt": "Antares Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3026.png",
+    "icon": "races/3026.webp",
+    "detail": "races/3026.webp"
+  },
+  {
+    "id": "race-lord-derby-challenge-trophy-senior",
+    "kind": "race",
+    "entityId": "lord-derby-challenge-trophy-senior",
+    "alt": "Lord Derby Challenge Trophy",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3025.png",
+    "icon": "races/3025.webp",
+    "detail": "races/3025.webp"
+  },
+  {
+    "id": "race-marine-cup-senior",
+    "kind": "race",
+    "entityId": "marine-cup-senior",
+    "alt": "Marine Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3074.png",
+    "icon": "races/3074.webp",
+    "detail": "races/3074.webp"
+  },
+  {
+    "id": "race-tenno-sho-spring-senior",
+    "kind": "race",
+    "entityId": "tenno-sho-spring-senior",
+    "alt": "Tenno Sho (Spring)",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1006.png",
+    "icon": "races/1006.webp",
+    "detail": "races/1006.webp"
+  },
+  {
+    "id": "race-yomiuri-milers-cup-senior",
+    "kind": "race",
+    "entityId": "yomiuri-milers-cup-senior",
+    "alt": "Milers Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2014.png",
+    "icon": "races/2014.webp",
+    "detail": "races/2014.webp"
+  },
+  {
+    "id": "race-fukushima-uma-musume-stakes-senior",
+    "kind": "race",
+    "entityId": "fukushima-uma-musume-stakes-senior",
+    "alt": "Fukushima Umamusume Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3027.png",
+    "icon": "races/3027.webp",
+    "detail": "races/3027.webp"
+  },
+  {
+    "id": "race-tokyo-sprint-senior",
+    "kind": "race",
+    "entityId": "tokyo-sprint-senior",
+    "alt": "Tokyo Sprint",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3072.png",
+    "icon": "races/3072.webp",
+    "detail": "races/3072.webp"
+  },
+  {
+    "id": "race-kashiwa-kinen-senior",
+    "kind": "race",
+    "entityId": "kashiwa-kinen-senior",
+    "alt": "Kashiwa Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1109.png",
+    "icon": "races/1109.webp",
+    "detail": "races/1109.webp"
+  },
+  {
+    "id": "race-victoria-mile-senior",
+    "kind": "race",
+    "entityId": "victoria-mile-senior",
+    "alt": "Victoria Mile",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1008.png",
+    "icon": "races/1008.webp",
+    "detail": "races/1008.webp"
+  },
+  {
+    "id": "race-keio-hai-spring-cup-senior",
+    "kind": "race",
+    "entityId": "keio-hai-spring-cup-senior",
+    "alt": "Keio Hai Spring Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2018.png",
+    "icon": "races/2018.webp",
+    "detail": "races/2018.webp"
+  },
+  {
+    "id": "race-niigata-daishoten-senior",
+    "kind": "race",
+    "entityId": "niigata-daishoten-senior",
+    "alt": "Niigata Daishoten",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3028.png",
+    "icon": "races/3028.webp",
+    "detail": "races/3028.webp"
+  },
+  {
+    "id": "race-meguro-kinen-senior",
+    "kind": "race",
+    "entityId": "meguro-kinen-senior",
+    "alt": "Meguro Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2019.png",
+    "icon": "races/2019.webp",
+    "detail": "races/2019.webp"
+  },
+  {
+    "id": "race-heian-stakes-senior",
+    "kind": "race",
+    "entityId": "heian-stakes-senior",
+    "alt": "Heian Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3029.png",
+    "icon": "races/3029.webp",
+    "detail": "races/3029.webp"
+  },
+  {
+    "id": "race-yasuda-kinen-senior",
+    "kind": "race",
+    "entityId": "yasuda-kinen-senior",
+    "alt": "Yasuda Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1011.png",
+    "icon": "races/1011.webp",
+    "detail": "races/1011.webp"
+  },
+  {
+    "id": "race-epsom-cup-senior",
+    "kind": "race",
+    "entityId": "epsom-cup-senior",
+    "alt": "Epsom Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3032.png",
+    "icon": "races/3032.webp",
+    "detail": "races/3032.webp"
+  },
+  {
+    "id": "race-mermaid-stakes-senior",
+    "kind": "race",
+    "entityId": "mermaid-stakes-senior",
+    "alt": "Mermaid Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3031.png",
+    "icon": "races/3031.webp",
+    "detail": "races/3031.webp"
+  },
+  {
+    "id": "race-naruo-kinen-senior",
+    "kind": "race",
+    "entityId": "naruo-kinen-senior",
+    "alt": "Naruo Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3030.png",
+    "icon": "races/3030.webp",
+    "detail": "races/3030.webp"
+  },
+  {
+    "id": "race-takarazuka-kinen-senior",
+    "kind": "race",
+    "entityId": "takarazuka-kinen-senior",
+    "alt": "Takarazuka Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1012.png",
+    "icon": "races/1012.webp",
+    "detail": "races/1012.webp"
+  },
+  {
+    "id": "race-teio-sho-senior",
+    "kind": "race",
+    "entityId": "teio-sho-senior",
+    "alt": "Teio Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1101.png",
+    "icon": "races/1101.webp",
+    "detail": "races/1101.webp"
+  },
+  {
+    "id": "race-hakodate-sprint-stakes-senior",
+    "kind": "race",
+    "entityId": "hakodate-sprint-stakes-senior",
+    "alt": "Hakodate Sprint Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3034.png",
+    "icon": "races/3034.webp",
+    "detail": "races/3034.webp"
+  },
+  {
+    "id": "race-cbc-sho-senior",
+    "kind": "race",
+    "entityId": "cbc-sho-senior",
+    "alt": "CBC Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3035.png",
+    "icon": "races/3035.webp",
+    "detail": "races/3035.webp"
+  },
+  {
+    "id": "race-hakodate-kinen-senior",
+    "kind": "race",
+    "entityId": "hakodate-kinen-senior",
+    "alt": "Hakodate Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3039.png",
+    "icon": "races/3039.webp",
+    "detail": "races/3039.webp"
+  },
+  {
+    "id": "race-procyon-stakes-senior",
+    "kind": "race",
+    "entityId": "procyon-stakes-senior",
+    "alt": "Procyon Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3037.png",
+    "icon": "races/3037.webp",
+    "detail": "races/3037.webp"
+  },
+  {
+    "id": "race-sparking-lady-cup-senior",
+    "kind": "race",
+    "entityId": "sparking-lady-cup-senior",
+    "alt": "Sparking Lady Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3073.png",
+    "icon": "races/3073.webp",
+    "detail": "races/3073.webp"
+  },
+  {
+    "id": "race-tanabata-sho-senior",
+    "kind": "race",
+    "entityId": "tanabata-sho-senior",
+    "alt": "Tanabata Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3038.png",
+    "icon": "races/3038.webp",
+    "detail": "races/3038.webp"
+  },
+  {
+    "id": "race-chukyo-kinen-senior",
+    "kind": "race",
+    "entityId": "chukyo-kinen-senior",
+    "alt": "Chukyo Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3040.png",
+    "icon": "races/3040.webp",
+    "detail": "races/3040.webp"
+  },
+  {
+    "id": "race-ibis-summer-dash-senior",
+    "kind": "race",
+    "entityId": "ibis-summer-dash-senior",
+    "alt": "Ibis Summer Dash",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3042.png",
+    "icon": "races/3042.webp",
+    "detail": "races/3042.webp"
+  },
+  {
+    "id": "race-mercury-cup-senior",
+    "kind": "race",
+    "entityId": "mercury-cup-senior",
+    "alt": "Mercury Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3076.png",
+    "icon": "races/3076.webp",
+    "detail": "races/3076.webp"
+  },
+  {
+    "id": "race-queen-stakes-senior",
+    "kind": "race",
+    "entityId": "queen-stakes-senior",
+    "alt": "Queen Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3043.png",
+    "icon": "races/3043.webp",
+    "detail": "races/3043.webp"
+  },
+  {
+    "id": "race-elm-stakes-senior",
+    "kind": "race",
+    "entityId": "elm-stakes-senior",
+    "alt": "Elm Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3047.png",
+    "icon": "races/3047.webp",
+    "detail": "races/3047.webp"
+  },
+  {
+    "id": "race-kokura-kinen-senior",
+    "kind": "race",
+    "entityId": "kokura-kinen-senior",
+    "alt": "Kokura Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3044.png",
+    "icon": "races/3044.webp",
+    "detail": "races/3044.webp"
+  },
+  {
+    "id": "race-sekiya-kinen-senior",
+    "kind": "race",
+    "entityId": "sekiya-kinen-senior",
+    "alt": "Sekiya Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3046.png",
+    "icon": "races/3046.webp",
+    "detail": "races/3046.webp"
+  },
+  {
+    "id": "race-sapporo-kinen-senior",
+    "kind": "race",
+    "entityId": "sapporo-kinen-senior",
+    "alt": "Sapporo Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2020.png",
+    "icon": "races/2020.webp",
+    "detail": "races/2020.webp"
+  },
+  {
+    "id": "race-cluster-cup-senior",
+    "kind": "race",
+    "entityId": "cluster-cup-senior",
+    "alt": "Cluster Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3077.png",
+    "icon": "races/3077.webp",
+    "detail": "races/3077.webp"
+  },
+  {
+    "id": "race-keeneland-cup-senior",
+    "kind": "race",
+    "entityId": "keeneland-cup-senior",
+    "alt": "Keeneland Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3050.png",
+    "icon": "races/3050.webp",
+    "detail": "races/3050.webp"
+  },
+  {
+    "id": "race-kitakyushu-kinen-senior",
+    "kind": "race",
+    "entityId": "kitakyushu-kinen-senior",
+    "alt": "Kitakyushu Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3048.png",
+    "icon": "races/3048.webp",
+    "detail": "races/3048.webp"
+  },
+  {
+    "id": "race-centaur-stakes-senior",
+    "kind": "race",
+    "entityId": "centaur-stakes-senior",
+    "alt": "Centaur Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2021.png",
+    "icon": "races/2021.webp",
+    "detail": "races/2021.webp"
+  },
+  {
+    "id": "race-prix-foy-senior",
+    "kind": "race",
+    "entityId": "prix-foy-senior",
+    "alt": "Prix Foy",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/17202.png",
+    "icon": "races/17202.webp",
+    "detail": "races/17202.webp"
+  },
+  {
+    "id": "race-keisei-hai-autumn-handicap-senior",
+    "kind": "race",
+    "entityId": "keisei-hai-autumn-handicap-senior",
+    "alt": "Keisei Hai Autumn Handicap",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3055.png",
+    "icon": "races/3055.webp",
+    "detail": "races/3055.webp"
+  },
+  {
+    "id": "race-niigata-kinen-senior",
+    "kind": "race",
+    "entityId": "niigata-kinen-senior",
+    "alt": "Niigata Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3053.png",
+    "icon": "races/3053.webp",
+    "detail": "races/3053.webp"
+  },
+  {
+    "id": "race-sprinters-stakes-senior",
+    "kind": "race",
+    "entityId": "sprinters-stakes-senior",
+    "alt": "Sprinters Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1013.png",
+    "icon": "races/1013.webp",
+    "detail": "races/1013.webp"
+  },
+  {
+    "id": "race-sankei-sho-all-comers-senior",
+    "kind": "race",
+    "entityId": "sankei-sho-all-comers-senior",
+    "alt": "All Comers",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2025.png",
+    "icon": "races/2025.webp",
+    "detail": "races/2025.webp"
+  },
+  {
+    "id": "race-sazanka-tv-hai-senior",
+    "kind": "race",
+    "entityId": "sazanka-tv-hai-senior",
+    "alt": "Sazanka TV Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2041.png",
+    "icon": "races/2041.webp",
+    "detail": "races/2041.webp"
+  },
+  {
+    "id": "race-sirius-stakes-senior",
+    "kind": "race",
+    "entityId": "sirius-stakes-senior",
+    "alt": "Sirius Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3056.png",
+    "icon": "races/3056.webp",
+    "detail": "races/3056.webp"
+  },
+  {
+    "id": "race-mile-championship-nambu-hai-senior",
+    "kind": "race",
+    "entityId": "mile-championship-nambu-hai-senior",
+    "alt": "M.C. Nambu Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1110.png",
+    "icon": "races/1110.webp",
+    "detail": "races/1110.webp"
+  },
+  {
+    "id": "race-fuchu-uma-musume-stakes-senior",
+    "kind": "race",
+    "entityId": "fuchu-uma-musume-stakes-senior",
+    "alt": "Fuchu Umamusume Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2028.png",
+    "icon": "races/2028.webp",
+    "detail": "races/2028.webp"
+  },
+  {
+    "id": "race-kyoto-daishoten-senior",
+    "kind": "race",
+    "entityId": "kyoto-daishoten-senior",
+    "alt": "Kyoto Daishoten",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2027.png",
+    "icon": "races/2027.webp",
+    "detail": "races/2027.webp"
+  },
+  {
+    "id": "race-ladies-prelude-senior",
+    "kind": "race",
+    "entityId": "ladies-prelude-senior",
+    "alt": "Ladies' Prelude",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2036.png",
+    "icon": "races/2036.webp",
+    "detail": "races/2036.webp"
+  },
+  {
+    "id": "race-mainichi-okan-senior",
+    "kind": "race",
+    "entityId": "mainichi-okan-senior",
+    "alt": "Mainichi Okan",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2026.png",
+    "icon": "races/2026.webp",
+    "detail": "races/2026.webp"
+  },
+  {
+    "id": "race-tokyo-hai-senior",
+    "kind": "race",
+    "entityId": "tokyo-hai-senior",
+    "alt": "Tokyo Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2037.png",
+    "icon": "races/2037.webp",
+    "detail": "races/2037.webp"
+  },
+  {
+    "id": "race-tenno-sho-autumn-senior",
+    "kind": "race",
+    "entityId": "tenno-sho-autumn-senior",
+    "alt": "Tenno Sho (Autumn)",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1016.png",
+    "icon": "races/1016.webp",
+    "detail": "races/1016.webp"
+  },
+  {
+    "id": "race-fuji-stakes-senior",
+    "kind": "race",
+    "entityId": "fuji-stakes-senior",
+    "alt": "Fuji Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3058.png",
+    "icon": "races/3058.webp",
+    "detail": "races/3058.webp"
+  },
+  {
+    "id": "race-swan-stakes-senior",
+    "kind": "race",
+    "entityId": "swan-stakes-senior",
+    "alt": "Swan Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2029.png",
+    "icon": "races/2029.webp",
+    "detail": "races/2029.webp"
+  },
+  {
+    "id": "race-jbc-classic-senior",
+    "kind": "race",
+    "entityId": "jbc-classic-senior",
+    "alt": "JBC Classic",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1105.png",
+    "icon": "races/1105.webp",
+    "detail": "races/1105.webp"
+  },
+  {
+    "id": "race-jbc-ladies-classic-senior",
+    "kind": "race",
+    "entityId": "jbc-ladies-classic-senior",
+    "alt": "JBC Ladies’ Classic",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1103.png",
+    "icon": "races/1103.webp",
+    "detail": "races/1103.webp"
+  },
+  {
+    "id": "race-jbc-sprint-senior",
+    "kind": "race",
+    "entityId": "jbc-sprint-senior",
+    "alt": "JBC Sprint",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1104.png",
+    "icon": "races/1104.webp",
+    "detail": "races/1104.webp"
+  },
+  {
+    "id": "race-queen-elizabeth-cup-senior",
+    "kind": "race",
+    "entityId": "queen-elizabeth-cup-senior",
+    "alt": "Queen Elizabeth II Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1017.png",
+    "icon": "races/1017.webp",
+    "detail": "races/1017.webp"
+  },
+  {
+    "id": "race-copa-republica-argentina-senior",
+    "kind": "race",
+    "entityId": "copa-republica-argentina-senior",
+    "alt": "Copa Republica Argentina",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2031.png",
+    "icon": "races/2031.webp",
+    "detail": "races/2031.webp"
+  },
+  {
+    "id": "race-fukushima-kinen-senior",
+    "kind": "race",
+    "entityId": "fukushima-kinen-senior",
+    "alt": "Fukushima Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3063.png",
+    "icon": "races/3063.webp",
+    "detail": "races/3063.webp"
+  },
+  {
+    "id": "race-miyako-stakes-senior",
+    "kind": "race",
+    "entityId": "miyako-stakes-senior",
+    "alt": "Miyako Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3061.png",
+    "icon": "races/3061.webp",
+    "detail": "races/3061.webp"
+  },
+  {
+    "id": "race-musashino-stakes-senior",
+    "kind": "race",
+    "entityId": "musashino-stakes-senior",
+    "alt": "Musashino Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3062.png",
+    "icon": "races/3062.webp",
+    "detail": "races/3062.webp"
+  },
+  {
+    "id": "race-japan-cup-senior",
+    "kind": "race",
+    "entityId": "japan-cup-senior",
+    "alt": "Japan Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1019.png",
+    "icon": "races/1019.webp",
+    "detail": "races/1019.webp"
+  },
+  {
+    "id": "race-mile-championship-senior",
+    "kind": "race",
+    "entityId": "mile-championship-senior",
+    "alt": "Mile Championship",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1018.png",
+    "icon": "races/1018.webp",
+    "detail": "races/1018.webp"
+  },
+  {
+    "id": "race-keihan-hai-senior",
+    "kind": "race",
+    "entityId": "keihan-hai-senior",
+    "alt": "Keihan Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3066.png",
+    "icon": "races/3066.webp",
+    "detail": "races/3066.webp"
+  },
+  {
+    "id": "race-champions-cup-senior",
+    "kind": "race",
+    "entityId": "champions-cup-senior",
+    "alt": "Champions Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1020.png",
+    "icon": "races/1020.webp",
+    "detail": "races/1020.webp"
+  },
+  {
+    "id": "race-stayers-stakes-senior",
+    "kind": "race",
+    "entityId": "stayers-stakes-senior",
+    "alt": "Stayers Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2033.png",
+    "icon": "races/2033.webp",
+    "detail": "races/2033.webp"
+  },
+  {
+    "id": "race-capella-stakes-senior",
+    "kind": "race",
+    "entityId": "capella-stakes-senior",
+    "alt": "Capella Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3069.png",
+    "icon": "races/3069.webp",
+    "detail": "races/3069.webp"
+  },
+  {
+    "id": "race-challenge-cup-senior",
+    "kind": "race",
+    "entityId": "challenge-cup-senior",
+    "alt": "Challenge Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3067.png",
+    "icon": "races/3067.webp",
+    "detail": "races/3067.webp"
+  },
+  {
+    "id": "race-chunichi-shimbun-hai-senior",
+    "kind": "race",
+    "entityId": "chunichi-shimbun-hai-senior",
+    "alt": "Chunichi Shimbun Hai",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3068.png",
+    "icon": "races/3068.webp",
+    "detail": "races/3068.webp"
+  },
+  {
+    "id": "race-queen-sho-senior",
+    "kind": "race",
+    "entityId": "queen-sho-senior",
+    "alt": "Queen Sho",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3075.png",
+    "icon": "races/3075.webp",
+    "detail": "races/3075.webp"
+  },
+  {
+    "id": "race-turquoise-stakes-senior",
+    "kind": "race",
+    "entityId": "turquoise-stakes-senior",
+    "alt": "Turquoise Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/3070.png",
+    "icon": "races/3070.webp",
+    "detail": "races/3070.webp"
+  },
+  {
+    "id": "race-arima-kinen-senior",
+    "kind": "race",
+    "entityId": "arima-kinen-senior",
+    "alt": "Arima Kinen",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1023.png",
+    "icon": "races/1023.webp",
+    "detail": "races/1023.webp"
+  },
+  {
+    "id": "race-tokyo-daishoten-senior",
+    "kind": "race",
+    "entityId": "tokyo-daishoten-senior",
+    "alt": "Tokyo Daishoten",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/1106.png",
+    "icon": "races/1106.webp",
+    "detail": "races/1106.webp"
+  },
+  {
+    "id": "race-hanshin-cup-senior",
+    "kind": "race",
+    "entityId": "hanshin-cup-senior",
+    "alt": "Hanshin Cup",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/2034.png",
+    "icon": "races/2034.webp",
+    "detail": "races/2034.webp"
+  },
+  {
+    "id": "race-tokai-teio-goal-wakagoma-stakes-26",
+    "kind": "race",
+    "entityId": "tokai-teio-goal-wakagoma-stakes-26",
+    "alt": "Wakagoma Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/4009.png",
+    "icon": "races/4009.webp",
+    "detail": "races/4009.webp"
+  },
+  {
+    "id": "race-super-creek-goal-sumire-stakes-28",
+    "kind": "race",
+    "entityId": "super-creek-goal-sumire-stakes-28",
+    "alt": "Sumire Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/4020.png",
+    "icon": "races/4020.webp",
+    "detail": "races/4020.webp"
+  },
+  {
+    "id": "race-nice-nature-goal-wakagoma-stakes-26",
+    "kind": "race",
+    "entityId": "nice-nature-goal-wakagoma-stakes-26",
+    "alt": "Wakagoma Stakes",
+    "sourceUrl": "https://media.gametora.com/umamusume/races/banners/4009.png",
+    "icon": "races/4009.webp",
+    "detail": "races/4009.webp"
   }
 ]
