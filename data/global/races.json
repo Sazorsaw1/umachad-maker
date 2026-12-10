@@ -24,7 +24,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3041
     },
     {
       "id": "niigata-junior-stakes-junior",
@@ -47,7 +48,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3049
     },
     {
       "id": "kokura-junior-stakes-junior",
@@ -70,7 +72,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3052
     },
     {
       "id": "sapporo-junior-stakes-junior",
@@ -93,7 +96,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3051
     },
     {
       "id": "saudi-arabia-royal-cup-junior",
@@ -116,7 +120,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3057
     },
     {
       "id": "artemis-stakes-junior",
@@ -139,7 +144,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3059
     },
     {
       "id": "daily-hai-junior-stakes-junior",
@@ -162,7 +168,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2032
     },
     {
       "id": "keio-hai-junior-stakes-junior",
@@ -185,7 +192,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2030
     },
     {
       "id": "fantasy-stakes-junior",
@@ -208,7 +216,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3060
     },
     {
       "id": "kyoto-junior-stakes-junior",
@@ -231,7 +240,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3065
     },
     {
       "id": "tokyo-sports-hai-junior-stakes-junior",
@@ -254,7 +264,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3064
     },
     {
       "id": "asahi-hai-futurity-stakes-junior",
@@ -277,7 +288,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1022
     },
     {
       "id": "hanshin-juvenile-fillies-junior",
@@ -300,7 +312,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1021
     },
     {
       "id": "hopeful-stakes-junior",
@@ -323,7 +336,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1024
     },
     {
       "id": "zen-nippon-junior-yushun-junior",
@@ -346,7 +360,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1108
     },
     {
       "id": "fairy-stakes-classic",
@@ -369,7 +384,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3004
     },
     {
       "id": "keisei-hai-classic",
@@ -392,7 +408,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3006
     },
     {
       "id": "shinzan-kinen-classic",
@@ -415,7 +432,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3003
     },
     {
       "id": "daily-hai-queen-cup-classic",
@@ -438,7 +456,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3011
     },
     {
       "id": "kisaragi-sho-classic",
@@ -461,7 +480,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3009
     },
     {
       "id": "tokinominoru-kinen-classic",
@@ -484,7 +504,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3012
     },
     {
       "id": "fillies-revue-classic",
@@ -507,7 +528,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2008
     },
     {
       "id": "tulip-sho-classic",
@@ -530,7 +552,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3018
     },
     {
       "id": "yayoi-sho-classic",
@@ -553,7 +576,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2006
     },
     {
       "id": "spring-stakes-classic",
@@ -576,7 +600,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2010
     },
     {
       "id": "falcon-stakes-classic",
@@ -599,7 +624,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3021
     },
     {
       "id": "flower-cup-classic",
@@ -622,7 +648,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3022
     },
     {
       "id": "mainichi-hai-classic",
@@ -645,7 +672,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3023
     },
     {
       "id": "oka-sho-classic",
@@ -668,7 +696,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1004
     },
     {
       "id": "satsuki-sho-classic",
@@ -691,7 +720,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1005
     },
     {
       "id": "new-zealand-trophy-classic",
@@ -714,7 +744,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2013
     },
     {
       "id": "arlington-cup-classic",
@@ -737,7 +768,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3016
     },
     {
       "id": "marine-cup-classic",
@@ -760,7 +792,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3074
     },
     {
       "id": "aoba-sho-classic",
@@ -783,7 +816,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2016
     },
     {
       "id": "flora-stakes-classic",
@@ -806,7 +840,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2015
     },
     {
       "id": "nhk-mile-cup-classic",
@@ -829,7 +864,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1007
     },
     {
       "id": "kyoto-shimbun-hai-classic",
@@ -852,7 +888,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2017
     },
     {
       "id": "oaks-classic",
@@ -875,7 +912,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1009
     },
     {
       "id": "tokyo-yushun-japan-derby-classic",
@@ -898,7 +936,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1010
     },
     {
       "id": "aoi-stakes-classic",
@@ -921,7 +960,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 4050
     },
     {
       "id": "yasuda-kinen-classic",
@@ -944,7 +984,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1011
     },
     {
       "id": "kanto-oaks-classic",
@@ -967,7 +1008,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2039
     },
     {
       "id": "epsom-cup-classic",
@@ -990,7 +1032,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3032
     },
     {
       "id": "mermaid-stakes-classic",
@@ -1013,7 +1056,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3031
     },
     {
       "id": "naruo-kinen-classic",
@@ -1036,7 +1080,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3030
     },
     {
       "id": "takarazuka-kinen-classic",
@@ -1059,7 +1104,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1012
     },
     {
       "id": "hakodate-sprint-stakes-classic",
@@ -1082,7 +1128,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3034
     },
     {
       "id": "unicorn-stakes-classic",
@@ -1105,7 +1152,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3033
     },
     {
       "id": "japan-dirt-derby-classic",
@@ -1128,7 +1176,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1102
     },
     {
       "id": "cbc-sho-classic",
@@ -1151,7 +1200,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3035
     },
     {
       "id": "hakodate-kinen-classic",
@@ -1174,7 +1224,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3039
     },
     {
       "id": "procyon-stakes-classic",
@@ -1197,7 +1248,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3037
     },
     {
       "id": "radio-nikkei-sho-classic",
@@ -1220,7 +1272,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3036
     },
     {
       "id": "sparking-lady-cup-classic",
@@ -1243,7 +1296,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3073
     },
     {
       "id": "tanabata-sho-classic",
@@ -1266,7 +1320,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3038
     },
     {
       "id": "chukyo-kinen-classic",
@@ -1289,7 +1344,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3040
     },
     {
       "id": "ibis-summer-dash-classic",
@@ -1312,7 +1368,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3042
     },
     {
       "id": "mercury-cup-classic",
@@ -1335,7 +1392,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3076
     },
     {
       "id": "queen-stakes-classic",
@@ -1358,7 +1416,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3043
     },
     {
       "id": "elm-stakes-classic",
@@ -1381,7 +1440,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3047
     },
     {
       "id": "kokura-kinen-classic",
@@ -1404,7 +1464,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3044
     },
     {
       "id": "leopard-stakes-classic",
@@ -1427,7 +1488,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3045
     },
     {
       "id": "sekiya-kinen-classic",
@@ -1450,7 +1512,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3046
     },
     {
       "id": "sapporo-kinen-classic",
@@ -1473,7 +1536,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2020
     },
     {
       "id": "cluster-cup-classic",
@@ -1496,7 +1560,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3077
     },
     {
       "id": "keeneland-cup-classic",
@@ -1519,7 +1584,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3050
     },
     {
       "id": "kitakyushu-kinen-classic",
@@ -1542,7 +1608,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3048
     },
     {
       "id": "centaur-stakes-classic",
@@ -1565,7 +1632,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2021
     },
     {
       "id": "prix-niel-classic",
@@ -1588,7 +1656,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 17201
     },
     {
       "id": "rose-stakes-classic",
@@ -1611,7 +1680,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2022
     },
     {
       "id": "keisei-hai-autumn-handicap-classic",
@@ -1634,7 +1704,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3055
     },
     {
       "id": "niigata-kinen-classic",
@@ -1657,7 +1728,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3053
     },
     {
       "id": "shion-stakes-classic",
@@ -1680,7 +1752,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3054
     },
     {
       "id": "sprinters-stakes-classic",
@@ -1703,7 +1776,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1013
     },
     {
       "id": "kobe-shimbun-hai-classic",
@@ -1726,7 +1800,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2024
     },
     {
       "id": "sankei-sho-all-comers-classic",
@@ -1749,7 +1824,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2025
     },
     {
       "id": "sazanka-tv-hai-classic",
@@ -1772,7 +1848,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2041
     },
     {
       "id": "st-lite-kinen-classic",
@@ -1795,7 +1872,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2023
     },
     {
       "id": "sirius-stakes-classic",
@@ -1818,7 +1896,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3056
     },
     {
       "id": "mile-championship-nambu-hai-classic",
@@ -1841,7 +1920,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1110
     },
     {
       "id": "fuchu-uma-musume-stakes-classic",
@@ -1864,7 +1944,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2028
     },
     {
       "id": "kyoto-daishoten-classic",
@@ -1887,7 +1968,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2027
     },
     {
       "id": "ladies-prelude-classic",
@@ -1910,7 +1992,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2036
     },
     {
       "id": "mainichi-okan-classic",
@@ -1933,7 +2016,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2026
     },
     {
       "id": "tokyo-hai-classic",
@@ -1956,7 +2040,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2037
     },
     {
       "id": "kikka-sho-classic",
@@ -1979,7 +2064,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1015
     },
     {
       "id": "shuuka-sho-classic",
@@ -2002,7 +2088,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1014
     },
     {
       "id": "tenno-sho-autumn-classic",
@@ -2025,7 +2112,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1016
     },
     {
       "id": "fuji-stakes-classic",
@@ -2048,7 +2136,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3058
     },
     {
       "id": "swan-stakes-classic",
@@ -2071,7 +2160,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2029
     },
     {
       "id": "jbc-classic-classic",
@@ -2094,7 +2184,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1105
     },
     {
       "id": "jbc-ladies-classic-classic",
@@ -2117,7 +2208,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1103
     },
     {
       "id": "jbc-sprint-classic",
@@ -2140,7 +2232,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1104
     },
     {
       "id": "queen-elizabeth-cup-classic",
@@ -2163,7 +2256,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1017
     },
     {
       "id": "copa-republica-argentina-classic",
@@ -2186,7 +2280,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2031
     },
     {
       "id": "fukushima-kinen-classic",
@@ -2209,7 +2304,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3063
     },
     {
       "id": "miyako-stakes-classic",
@@ -2232,7 +2328,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3061
     },
     {
       "id": "musashino-stakes-classic",
@@ -2255,7 +2352,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3062
     },
     {
       "id": "japan-cup-classic",
@@ -2278,7 +2376,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1019
     },
     {
       "id": "mile-championship-classic",
@@ -2301,7 +2400,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1018
     },
     {
       "id": "keihan-hai-classic",
@@ -2324,7 +2424,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3066
     },
     {
       "id": "champions-cup-classic",
@@ -2347,7 +2448,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1020
     },
     {
       "id": "stayers-stakes-classic",
@@ -2370,7 +2472,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2033
     },
     {
       "id": "capella-stakes-classic",
@@ -2393,7 +2496,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3069
     },
     {
       "id": "challenge-cup-classic",
@@ -2416,7 +2520,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3067
     },
     {
       "id": "chunichi-shimbun-hai-classic",
@@ -2439,7 +2544,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3068
     },
     {
       "id": "queen-sho-classic",
@@ -2462,7 +2568,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3075
     },
     {
       "id": "turquoise-stakes-classic",
@@ -2485,7 +2592,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3070
     },
     {
       "id": "arima-kinen-classic",
@@ -2508,7 +2616,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1023
     },
     {
       "id": "tokyo-daishoten-classic",
@@ -2531,7 +2640,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1106
     },
     {
       "id": "hanshin-cup-classic",
@@ -2554,7 +2664,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2034
     },
     {
       "id": "nikkei-shinshun-hai-senior",
@@ -2577,7 +2688,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2001
     },
     {
       "id": "aichi-hai-senior",
@@ -2600,7 +2712,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3005
     },
     {
       "id": "kyoto-kimpai-senior",
@@ -2623,7 +2736,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3001
     },
     {
       "id": "nakayama-kimpai-senior",
@@ -2646,7 +2760,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3002
     },
     {
       "id": "american-jcc-senior",
@@ -2669,7 +2784,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2003
     },
     {
       "id": "tokai-stakes-senior",
@@ -2692,7 +2808,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2002
     },
     {
       "id": "negishi-stakes-senior",
@@ -2715,7 +2832,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3008
     },
     {
       "id": "silk-road-stakes-senior",
@@ -2738,7 +2856,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3007
     },
     {
       "id": "tck-jo-o-hai-senior",
@@ -2761,7 +2880,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3071
     },
     {
       "id": "kawasaki-kinen-senior",
@@ -2784,7 +2904,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1107
     },
     {
       "id": "kyoto-kinen-senior",
@@ -2807,7 +2928,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2004
     },
     {
       "id": "tokyo-shimbun-hai-senior",
@@ -2830,7 +2952,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3010
     },
     {
       "id": "february-stakes-senior",
@@ -2853,7 +2976,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1001
     },
     {
       "id": "nakayama-kinen-senior",
@@ -2876,7 +3000,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2005
     },
     {
       "id": "diamond-stakes-senior",
@@ -2899,7 +3024,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3014
     },
     {
       "id": "hankyu-hai-senior",
@@ -2922,7 +3048,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3017
     },
     {
       "id": "kokura-daishoten-senior",
@@ -2945,7 +3072,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3015
     },
     {
       "id": "kyoto-uma-musume-stakes-senior",
@@ -2968,7 +3096,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3013
     },
     {
       "id": "empress-hai-senior",
@@ -2991,7 +3120,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2038
     },
     {
       "id": "kinko-sho-senior",
@@ -3014,7 +3144,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2007
     },
     {
       "id": "nakayama-uma-musume-stakes-senior",
@@ -3037,7 +3168,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3020
     },
     {
       "id": "ocean-stakes-senior",
@@ -3060,7 +3192,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3019
     },
     {
       "id": "osaka-hai-senior",
@@ -3083,7 +3216,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1003
     },
     {
       "id": "takamatsunomiya-kinen-senior",
@@ -3106,7 +3240,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1002
     },
     {
       "id": "diolite-kinen-senior",
@@ -3129,7 +3264,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2040
     },
     {
       "id": "hanshin-daishoten-senior",
@@ -3152,7 +3288,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2009
     },
     {
       "id": "nikkei-sho-senior",
@@ -3175,7 +3312,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2011
     },
     {
       "id": "march-stakes-senior",
@@ -3198,7 +3336,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3024
     },
     {
       "id": "hanshin-uma-musume-stakes-senior",
@@ -3221,7 +3360,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2012
     },
     {
       "id": "antares-stakes-senior",
@@ -3244,7 +3384,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3026
     },
     {
       "id": "lord-derby-challenge-trophy-senior",
@@ -3267,7 +3408,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3025
     },
     {
       "id": "marine-cup-senior",
@@ -3290,7 +3432,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3074
     },
     {
       "id": "tenno-sho-spring-senior",
@@ -3313,7 +3456,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1006
     },
     {
       "id": "yomiuri-milers-cup-senior",
@@ -3336,7 +3480,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2014
     },
     {
       "id": "fukushima-uma-musume-stakes-senior",
@@ -3359,7 +3504,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3027
     },
     {
       "id": "tokyo-sprint-senior",
@@ -3382,7 +3528,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3072
     },
     {
       "id": "kashiwa-kinen-senior",
@@ -3405,7 +3552,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1109
     },
     {
       "id": "victoria-mile-senior",
@@ -3428,7 +3576,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1008
     },
     {
       "id": "keio-hai-spring-cup-senior",
@@ -3451,7 +3600,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2018
     },
     {
       "id": "niigata-daishoten-senior",
@@ -3474,7 +3624,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3028
     },
     {
       "id": "meguro-kinen-senior",
@@ -3497,7 +3648,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2019
     },
     {
       "id": "heian-stakes-senior",
@@ -3520,7 +3672,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3029
     },
     {
       "id": "yasuda-kinen-senior",
@@ -3543,7 +3696,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1011
     },
     {
       "id": "epsom-cup-senior",
@@ -3566,7 +3720,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3032
     },
     {
       "id": "mermaid-stakes-senior",
@@ -3589,7 +3744,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3031
     },
     {
       "id": "naruo-kinen-senior",
@@ -3612,7 +3768,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3030
     },
     {
       "id": "takarazuka-kinen-senior",
@@ -3635,7 +3792,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1012
     },
     {
       "id": "teio-sho-senior",
@@ -3658,7 +3816,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1101
     },
     {
       "id": "hakodate-sprint-stakes-senior",
@@ -3681,7 +3840,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3034
     },
     {
       "id": "cbc-sho-senior",
@@ -3704,7 +3864,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3035
     },
     {
       "id": "hakodate-kinen-senior",
@@ -3727,7 +3888,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3039
     },
     {
       "id": "procyon-stakes-senior",
@@ -3750,7 +3912,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3037
     },
     {
       "id": "sparking-lady-cup-senior",
@@ -3773,7 +3936,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3073
     },
     {
       "id": "tanabata-sho-senior",
@@ -3796,7 +3960,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3038
     },
     {
       "id": "chukyo-kinen-senior",
@@ -3819,7 +3984,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3040
     },
     {
       "id": "ibis-summer-dash-senior",
@@ -3842,7 +4008,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3042
     },
     {
       "id": "mercury-cup-senior",
@@ -3865,7 +4032,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3076
     },
     {
       "id": "queen-stakes-senior",
@@ -3888,7 +4056,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3043
     },
     {
       "id": "elm-stakes-senior",
@@ -3911,7 +4080,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3047
     },
     {
       "id": "kokura-kinen-senior",
@@ -3934,7 +4104,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3044
     },
     {
       "id": "sekiya-kinen-senior",
@@ -3957,7 +4128,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3046
     },
     {
       "id": "sapporo-kinen-senior",
@@ -3980,7 +4152,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2020
     },
     {
       "id": "cluster-cup-senior",
@@ -4003,7 +4176,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3077
     },
     {
       "id": "keeneland-cup-senior",
@@ -4026,7 +4200,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3050
     },
     {
       "id": "kitakyushu-kinen-senior",
@@ -4049,7 +4224,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3048
     },
     {
       "id": "centaur-stakes-senior",
@@ -4072,7 +4248,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2021
     },
     {
       "id": "prix-foy-senior",
@@ -4095,7 +4272,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 17202
     },
     {
       "id": "keisei-hai-autumn-handicap-senior",
@@ -4118,7 +4296,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3055
     },
     {
       "id": "niigata-kinen-senior",
@@ -4141,7 +4320,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3053
     },
     {
       "id": "sprinters-stakes-senior",
@@ -4164,7 +4344,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1013
     },
     {
       "id": "sankei-sho-all-comers-senior",
@@ -4187,7 +4368,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2025
     },
     {
       "id": "sazanka-tv-hai-senior",
@@ -4210,7 +4392,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2041
     },
     {
       "id": "sirius-stakes-senior",
@@ -4233,7 +4416,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3056
     },
     {
       "id": "mile-championship-nambu-hai-senior",
@@ -4256,7 +4440,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1110
     },
     {
       "id": "fuchu-uma-musume-stakes-senior",
@@ -4279,7 +4464,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2028
     },
     {
       "id": "kyoto-daishoten-senior",
@@ -4302,7 +4488,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2027
     },
     {
       "id": "ladies-prelude-senior",
@@ -4325,7 +4512,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2036
     },
     {
       "id": "mainichi-okan-senior",
@@ -4348,7 +4536,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2026
     },
     {
       "id": "tokyo-hai-senior",
@@ -4371,7 +4560,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2037
     },
     {
       "id": "tenno-sho-autumn-senior",
@@ -4394,7 +4584,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1016
     },
     {
       "id": "fuji-stakes-senior",
@@ -4417,7 +4608,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3058
     },
     {
       "id": "swan-stakes-senior",
@@ -4440,7 +4632,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2029
     },
     {
       "id": "jbc-classic-senior",
@@ -4463,7 +4656,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1105
     },
     {
       "id": "jbc-ladies-classic-senior",
@@ -4486,7 +4680,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1103
     },
     {
       "id": "jbc-sprint-senior",
@@ -4509,7 +4704,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1104
     },
     {
       "id": "queen-elizabeth-cup-senior",
@@ -4532,7 +4728,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1017
     },
     {
       "id": "copa-republica-argentina-senior",
@@ -4555,7 +4752,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2031
     },
     {
       "id": "fukushima-kinen-senior",
@@ -4578,7 +4776,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3063
     },
     {
       "id": "miyako-stakes-senior",
@@ -4601,7 +4800,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3061
     },
     {
       "id": "musashino-stakes-senior",
@@ -4624,7 +4824,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3062
     },
     {
       "id": "japan-cup-senior",
@@ -4647,7 +4848,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1019
     },
     {
       "id": "mile-championship-senior",
@@ -4670,7 +4872,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1018
     },
     {
       "id": "keihan-hai-senior",
@@ -4693,7 +4896,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3066
     },
     {
       "id": "champions-cup-senior",
@@ -4716,7 +4920,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1020
     },
     {
       "id": "stayers-stakes-senior",
@@ -4739,7 +4944,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2033
     },
     {
       "id": "capella-stakes-senior",
@@ -4762,7 +4968,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3069
     },
     {
       "id": "challenge-cup-senior",
@@ -4785,7 +4992,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3067
     },
     {
       "id": "chunichi-shimbun-hai-senior",
@@ -4808,7 +5016,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3068
     },
     {
       "id": "queen-sho-senior",
@@ -4831,7 +5040,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3075
     },
     {
       "id": "turquoise-stakes-senior",
@@ -4854,7 +5064,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 3070
     },
     {
       "id": "arima-kinen-senior",
@@ -4877,7 +5088,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1023
     },
     {
       "id": "tokyo-daishoten-senior",
@@ -4900,7 +5112,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 1106
     },
     {
       "id": "hanshin-cup-senior",
@@ -4923,7 +5136,8 @@
       "sources": [
         "GameTora public data files races and ura-races",
         "Track names checked against the race's usual venue"
-      ]
+      ],
+      "bannerId": 2034
     },
     {
       "id": "special-week-goal-junior-make-debut-12",
@@ -5015,7 +5229,8 @@
       "goalOnly": true,
       "sources": [
         "GameTora ura-objectives race record"
-      ]
+      ],
+      "bannerId": 4009
     },
     {
       "id": "maruzensky-goal-junior-make-debut-12",
@@ -5222,7 +5437,8 @@
       "goalOnly": true,
       "sources": [
         "GameTora ura-objectives race record"
-      ]
+      ],
+      "bannerId": 4020
     },
     {
       "id": "mejiro-mcqueen-goal-junior-make-debut-12",
@@ -5475,7 +5691,8 @@
       "goalOnly": true,
       "sources": [
         "GameTora ura-objectives race record"
-      ]
+      ],
+      "bannerId": 4009
     },
     {
       "id": "king-halo-goal-junior-make-debut-12",

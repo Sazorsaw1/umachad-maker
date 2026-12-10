@@ -1,6 +1,6 @@
 # UmaChad Maker
 
-I got tired of planning Uma Musume careers across a pile of tabs, so I made a small planner for the Global server. You pick a trainee and a scenario. It suggests a support deck, a race schedule, and some stat numbers to aim for. The suggestions come from rules and JSON in this repo. The site does not scrape anything while it runs, and a plan is a starting point, not a promise that the run will go well.
+I got tired of planning Uma Musume careers across a pile of tabs, so I made a small planner for the Global server. You pick a scenario, then a trainee. The deck stays empty until you turn on Deck recommendation. After that you get a race schedule and some stat numbers to aim for. The suggestions come from rules and JSON in this repo. The site does not scrape anything while it runs, and a plan is a starting point, not a promise that the run will go well.
 
 ![Career plan, with the support deck in one row](docs/screenshots/plan-desktop.png)
 
@@ -12,7 +12,7 @@ Images are small thumbnails used only to identify game content, and they will be
 
 ## What it does
 
-You can search the trainees in the dataset and filter them by distance and running style, then pick one of the five Global scenarios. The deck is six slots in a row (two rows of three on a phone). The first five are recommendations for that trainee. The last slot is always marked Borrow. It stays empty until you turn borrowing on, and then it fills with one extra card. If you have marked cards you own, you can limit the first five to that box.
+You start with one of the five Global scenarios, then search the trainees and filter them by distance and running style. The deck is six slots in a row (two rows of three on a phone). Deck recommendation fills the first five for that trainee. The last slot is always marked Borrow, and borrowed cards are not limited to the cards you own. You can also add or replace any slot yourself. If you have marked cards you own, both the picker and the recommendation can stick to that box.
 
 The schedule puts required career goals on their dates and then suggests optional G1, G2, and G3 races that fit the trainee's surface and distance. If a goal needs fans or a certain number of races, it tries to add those before the deadline. Three optional races in a row get a warning. You can pin or drop a card, drop an optional race, or switch a goal that has a branch, and the plan updates. Required goals stay put.
 

@@ -2,16 +2,17 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: ["./src/**/*.{ts,tsx}"],
+  darkMode: "class",
   theme: {
     extend: {
       colors: {
-        paper: "#f4efe6",
-        ink: "#1c1714",
-        crimson: "#8e1e2d",
-        turf: "#1d6a45",
-        gold: "#8d6b2f",
-        card: "#fffaf3",
-        line: "#e3d6c4",
+        paper: "rgb(var(--c-paper) / <alpha-value>)",
+        ink: "rgb(var(--c-ink) / <alpha-value>)",
+        crimson: "rgb(var(--c-crimson) / <alpha-value>)",
+        turf: "rgb(var(--c-turf) / <alpha-value>)",
+        gold: "rgb(var(--c-gold) / <alpha-value>)",
+        card: "rgb(var(--c-card) / <alpha-value>)",
+        line: "rgb(var(--c-line) / <alpha-value>)",
       },
       fontFamily: {
         display: ["var(--font-display)", "Georgia", "serif"],

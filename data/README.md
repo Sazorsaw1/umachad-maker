@@ -18,6 +18,10 @@ Checked against the GameTora public data files on 3 Dec 2026, with these spot ch
 - Racetrack names were checked by matching famous races to their venues (February Stakes at Tokyo, Arima Kinen at Nakayama, Kikuka Sho at Kyoto, Sapporo Kinen at Sapporo, and the same for the other JRA and NAR courses in `scripts/compile_dataset.py`).
 - Support-card numbers are the max-level effects from GameTora's public card file, using GameTora's own level interpolation. They are not retyped by hand.
 
+## Race images
+
+Small English race banners come from GameTora at `images/umamusume/races/banners/en/{banner id}.png`, fetched once while compiling and saved as WebP under `public/img/races/`. The banner id is the one on GameTora's race record (`bannerId` on each race). Classic and senior runnings of the same race share a file. Junior Make Debut has no banner in that set, so the schedule draws a grade-and-surface placeholder instead. The same image switch in `src/config/images.ts` hides these banners. They are Cygames art, used only as thumbnails, and they come out on request.
+
 ## What is unverified or interpreted
 
 - **Race-count goals** (Oguri Cap's "Place 2nd or better in 3 G1 races", and the few others) are assembled from the same grade and placement codes. The codes match named race goals, but the sentence itself was not copied from a guide. Those goals have `"interpreted": true`.

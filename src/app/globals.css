@@ -4,19 +4,38 @@
 
 :root {
   color-scheme: light;
-  background: #f4efe6;
+  --c-paper: 244 239 230;
+  --c-ink: 28 23 20;
+  --c-crimson: 142 30 45;
+  --c-turf: 29 106 69;
+  --c-gold: 141 107 47;
+  --c-card: 255 250 243;
+  --c-line: 227 214 196;
+  --page-bg:
+    radial-gradient(1200px 400px at 10% -10%, rgba(142, 30, 45, 0.08), transparent 50%),
+    linear-gradient(180deg, #f7f2ea 0%, #f4efe6 40%, #efe6d8 100%);
+}
+
+.dark {
+  color-scheme: dark;
+  --c-paper: 22 19 17;
+  --c-ink: 244 239 230;
+  --c-crimson: 214 96 110;
+  --c-turf: 111 184 146;
+  --c-gold: 224 192 122;
+  --c-card: 42 36 32;
+  --c-line: 92 80 68;
+  --page-bg: linear-gradient(180deg, #161311 0%, #100e0c 100%);
 }
 
 body {
   min-height: 100vh;
-  background:
-    radial-gradient(1200px 400px at 10% -10%, rgba(142, 30, 45, 0.08), transparent 50%),
-    linear-gradient(180deg, #f7f2ea 0%, #f4efe6 40%, #efe6d8 100%);
-  color: #1c1714;
+  background: var(--page-bg);
+  color: rgb(var(--c-ink));
 }
 
 ::selection {
-  background: #1d6a45;
+  background: rgb(var(--c-turf));
   color: #fffaf3;
 }
 
@@ -28,3 +47,7 @@ body {
 .grade-good { color: #1d6a45; }
 .grade-mid { color: #8d6b2f; }
 .grade-low { color: #8a8178; }
+
+.dark .grade-good { color: #8ddeaf; }
+.dark .grade-mid { color: #e0c07a; }
+.dark .grade-low { color: #b7aea4; }

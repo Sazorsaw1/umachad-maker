@@ -13,11 +13,13 @@ const STYLES: Style[] = ["front", "pace", "late", "end"];
 export function TraineeList({
   characters,
   images,
+  scenarioId,
   version,
   updated,
 }: {
   characters: Character[];
   images: ImageRecord[];
+  scenarioId: string;
   version: string;
   updated: string;
 }) {
@@ -38,9 +40,9 @@ export function TraineeList({
 
   return (
     <div>
-      <p className="font-display text-3xl leading-tight text-ink sm:text-4xl">Pick a trainee.</p>
+      <h1 className="font-display text-3xl leading-tight text-ink sm:text-4xl">Pick a trainee.</h1>
       <p className="mt-3 max-w-reading text-base leading-relaxed text-ink/80">
-        Global server only. Choose someone, then a career scenario, and UmaChad Maker will suggest a six-card deck, a race schedule, and stat targets.
+        The scenario is already chosen. Pick who you are raising, then build the deck.
       </p>
       <p className="mt-2 text-sm text-ink/60">Dataset {version} · {updated}</p>
 
@@ -87,7 +89,7 @@ export function TraineeList({
           const image = imageById.get(character.id);
           return (
             <li key={character.id}>
-              <Link href={`/trainee/${character.id}`} className="flex items-center gap-3 px-3 py-3 hover:bg-paper">
+              <Link href={`/plan?scenario=${scenarioId}&character=${character.id}`} className="flex items-center gap-3 px-3 py-3 hover:bg-paper">
                 <Thumb
                   name={character.nameEn}
                   alt={image?.alt ?? character.nameEn}

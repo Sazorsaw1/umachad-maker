@@ -102,9 +102,17 @@ export function validateDataDir(dir: string): ValidationIssue[] {
       if (!scenarioIds.has(scenarioId)) issues.push({ file: "support-cards.json", message: `${card.id} unknown scenario ${scenarioId}` });
     }
   }
+  const bannerIds = new Set(
+    races.data.races.map((race) => race.bannerId).filter((id): id is number => typeof id === "number"),
+  );
   for (const image of images.data.images) {
-    const pool = image.kind === "character" ? characterIds : cardIds;
-    if (!pool.has(image.entityId)) issues.push({ file: "images.json", message: `${image.id} missing entity` });
+    if (image.kind === "race") {
+      const bannerId = Number(image.entityId.replace(/^banner-/, ""));
+      if (!bannerIds.has(bannerId)) issues.push({ file: "images.json", message: `${image.id} missing race banner` });
+    } else {
+      const pool = image.kind === "character" ? characterIds : cardIds;
+      if (!pool.has(image.entityId)) issues.push({ file: "images.json", message: `${image.id} missing entity` });
+    }
     if (!image.icon.endsWith(".webp") || !image.detail.endsWith(".webp")) {
       issues.push({ file: "images.json", message: `${image.id} is not webp` });
     }

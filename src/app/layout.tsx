@@ -20,9 +20,14 @@ export const metadata: Metadata = {
   description: "Plan an Umamusume: Pretty Derby (Global) career: a support deck, a race schedule, and stat targets.",
 };
 
+const themeScript = `(function(){try{var t=localStorage.getItem("umachad.theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}var r=document.documentElement;if(t==="dark")r.classList.add("dark");else r.classList.remove("dark");r.style.colorScheme=t}catch(e){}})();`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className={`${display.variable} ${sans.variable} font-sans antialiased`}>
         <Header />
         <main className="mx-auto min-h-[70vh] max-w-5xl px-4 py-8">{children}</main>

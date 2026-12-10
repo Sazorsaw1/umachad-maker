@@ -113,6 +113,7 @@ export const raceSchema = z.object({
   fansSource: z.string(),
   fansNeeded: z.number().int().nonnegative(),
   raceId: z.number().int().optional(),
+  bannerId: z.number().int().optional(),
   goalOnly: z.boolean().optional(),
   sources: z.array(z.string()).min(1),
 });
@@ -220,7 +221,7 @@ export const scenarioEventsFileSchema = z.object({
 
 export const imageSchema = z.object({
   id: z.string(),
-  kind: z.enum(["character", "support-card"]),
+  kind: z.enum(["character", "support-card", "race"]),
   entityId: z.string(),
   alt: z.string(),
   icon: z.string(),
