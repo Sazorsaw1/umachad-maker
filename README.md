@@ -2,7 +2,7 @@
 
 I got tired of planning Uma Musume careers across a pile of tabs, so I made a small planner for the Global server. You pick a scenario, then a trainee. The deck stays empty until you turn on Deck recommendation. After that you get a race schedule and some stat numbers to aim for. The suggestions come from rules and JSON in this repo. The site does not scrape anything while it runs, and a plan is a starting point, not a promise that the run will go well.
 
-![Career plan, with the support deck in one row](docs/screenshots/plan-desktop.png)
+![Career plan after choosing a scenario and a trainee](docs/screenshots/deck-on-desktop.png)
 
 ## Disclaimer
 
