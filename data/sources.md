@@ -1,6 +1,6 @@
 # Sources
 
-Compiled 3 Dec 2026. The app does not call these sites.
+Compiled 3 Dec 2026. Outfit variants, initial stats, and scenario banners were checked again on 10 Dec 2026. The app does not call these sites.
 
 ## GameTora
 
@@ -8,7 +8,9 @@ Public data files at `https://gametora.com/data/umamusume/`, reached through `ht
 
 Used for trainee names, aptitudes, release dates, unique skills, career goals (`ura-objectives`), the turn calendar (`career-calendar`), race dates and distances (`races`, `ura-races`), support-card effects (`support-cards`, `support_effects`), skill names and tags (`skills`), and scenario titles, dates, and linked characters (`scenarios`).
 
-Thumbnail files were retrieved from `https://gametora.com/images/umamusume/` and resized locally. GameTora does not publish a reuse license for those files. They are stored only as small identification thumbnails, credited to Cygames, Inc., and removed on request. The site does not hotlink GameTora.
+Outfit rows are extra `character-cards` entries that share a trainee's English name and have a Global `release_en`. Japan-only cards are left out. Each outfit keeps that card's aptitudes and epithet. Goals are copied from the one `ura-objectives` list for that character id, because the file is not split by outfit.
+
+Thumbnail files were retrieved from `https://gametora.com/images/umamusume/` and resized locally. Scenario banners were retrieved from `https://media.gametora.com/umamusume/scenarios/hero/` (hero image 1 URA Finale, 2 Unity Cup, 4 Trackblazer, 3 Grand Concert, 5 Grandmasters) on 10 Dec 2026. GameTora does not publish a reuse license for those files. They are stored only as small identification thumbnails, credited to Cygames, Inc., and removed on request. The site does not hotlink GameTora.
 
 Pages used as a spot check:
 

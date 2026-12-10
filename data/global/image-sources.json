@@ -18,6 +18,15 @@
     "detail": "characters/air-groove-256.webp"
   },
   {
+    "id": "air-groove-quercus-civilis",
+    "kind": "character",
+    "entityId": "air-groove-quercus-civilis",
+    "alt": "Air Groove (Quercus Civilis)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1018_101802.png",
+    "icon": "characters/air-groove-quercus-civilis-160.webp",
+    "detail": "characters/air-groove-quercus-civilis-256.webp"
+  },
+  {
     "id": "daiwa-scarlet",
     "kind": "character",
     "entityId": "daiwa-scarlet",
@@ -25,6 +34,15 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1009_100901.png",
     "icon": "characters/daiwa-scarlet-160.webp",
     "detail": "characters/daiwa-scarlet-256.webp"
+  },
+  {
+    "id": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+    "kind": "character",
+    "entityId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+    "alt": "Daiwa Scarlet (Nuit \u00c9toil\u00e9e de Scarlet)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1009_100902.png",
+    "icon": "characters/daiwa-scarlet-nuit-etoilee-de-scarlet-160.webp",
+    "detail": "characters/daiwa-scarlet-nuit-etoilee-de-scarlet-256.webp"
   },
   {
     "id": "el-condor-pasa",
@@ -36,6 +54,15 @@
     "detail": "characters/el-condor-pasa-256.webp"
   },
   {
+    "id": "el-condor-pasa-kukulkan-warrior",
+    "kind": "character",
+    "entityId": "el-condor-pasa-kukulkan-warrior",
+    "alt": "El Condor Pasa (Kukulkan Warrior)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1014_101402.png",
+    "icon": "characters/el-condor-pasa-kukulkan-warrior-160.webp",
+    "detail": "characters/el-condor-pasa-kukulkan-warrior-256.webp"
+  },
+  {
     "id": "gold-ship",
     "kind": "character",
     "entityId": "gold-ship",
@@ -43,6 +70,15 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1007_100701.png",
     "icon": "characters/gold-ship-160.webp",
     "detail": "characters/gold-ship-256.webp"
+  },
+  {
+    "id": "gold-ship-run-ruin-launcher",
+    "kind": "character",
+    "entityId": "gold-ship-run-ruin-launcher",
+    "alt": "Gold Ship (RUN! RUIN! LAUNCHER!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1007_100702.png",
+    "icon": "characters/gold-ship-run-ruin-launcher-160.webp",
+    "detail": "characters/gold-ship-run-ruin-launcher-256.webp"
   },
   {
     "id": "grass-wonder",
@@ -54,6 +90,15 @@
     "detail": "characters/grass-wonder-256.webp"
   },
   {
+    "id": "grass-wonder-saintly-jade-cleric",
+    "kind": "character",
+    "entityId": "grass-wonder-saintly-jade-cleric",
+    "alt": "Grass Wonder (Saintly Jade Cleric)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1011_101102.png",
+    "icon": "characters/grass-wonder-saintly-jade-cleric-160.webp",
+    "detail": "characters/grass-wonder-saintly-jade-cleric-256.webp"
+  },
+  {
     "id": "haru-urara",
     "kind": "character",
     "entityId": "haru-urara",
@@ -61,6 +106,15 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1052_105201.png",
     "icon": "characters/haru-urara-160.webp",
     "detail": "characters/haru-urara-256.webp"
+  },
+  {
+    "id": "haru-urara-new-year-new-urara",
+    "kind": "character",
+    "entityId": "haru-urara-new-year-new-urara",
+    "alt": "Haru Urara (New Year \u266a New Urara!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1052_105202.png",
+    "icon": "characters/haru-urara-new-year-new-urara-160.webp",
+    "detail": "characters/haru-urara-new-year-new-urara-256.webp"
   },
   {
     "id": "king-halo",
@@ -72,6 +126,15 @@
     "detail": "characters/king-halo-256.webp"
   },
   {
+    "id": "king-halo-cheerleader-in-noble-white",
+    "kind": "character",
+    "entityId": "king-halo-cheerleader-in-noble-white",
+    "alt": "King Halo (Cheerleader in Noble White)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1061_106102.png",
+    "icon": "characters/king-halo-cheerleader-in-noble-white-160.webp",
+    "detail": "characters/king-halo-cheerleader-in-noble-white-256.webp"
+  },
+  {
     "id": "kitasan-black",
     "kind": "character",
     "entityId": "kitasan-black",
@@ -79,6 +142,15 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1068_106801.png",
     "icon": "characters/kitasan-black-160.webp",
     "detail": "characters/kitasan-black-256.webp"
+  },
+  {
+    "id": "kitasan-black-cranes-ambition",
+    "kind": "character",
+    "entityId": "kitasan-black-cranes-ambition",
+    "alt": "Kitasan Black (Crane's Ambition)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1068_106802.png",
+    "icon": "characters/kitasan-black-cranes-ambition-160.webp",
+    "detail": "characters/kitasan-black-cranes-ambition-256.webp"
   },
   {
     "id": "maruzensky",
@@ -90,6 +162,15 @@
     "detail": "characters/maruzensky-256.webp"
   },
   {
+    "id": "maruzensky-hot-summer-night",
+    "kind": "character",
+    "entityId": "maruzensky-hot-summer-night",
+    "alt": "Maruzensky (Hot\u2606Summer Night)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1004_100402.png",
+    "icon": "characters/maruzensky-hot-summer-night-160.webp",
+    "detail": "characters/maruzensky-hot-summer-night-256.webp"
+  },
+  {
     "id": "mayano-top-gun",
     "kind": "character",
     "entityId": "mayano-top-gun",
@@ -99,6 +180,15 @@
     "detail": "characters/mayano-top-gun-256.webp"
   },
   {
+    "id": "mayano-top-gun-sunlight-bouquet",
+    "kind": "character",
+    "entityId": "mayano-top-gun-sunlight-bouquet",
+    "alt": "Mayano Top Gun (Sunlight Bouquet)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1024_102402.png",
+    "icon": "characters/mayano-top-gun-sunlight-bouquet-160.webp",
+    "detail": "characters/mayano-top-gun-sunlight-bouquet-256.webp"
+  },
+  {
     "id": "mejiro-mcqueen",
     "kind": "character",
     "entityId": "mejiro-mcqueen",
@@ -106,6 +196,24 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1013_101301.png",
     "icon": "characters/mejiro-mcqueen-160.webp",
     "detail": "characters/mejiro-mcqueen-256.webp"
+  },
+  {
+    "id": "mejiro-mcqueen-end-of-the-skies",
+    "kind": "character",
+    "entityId": "mejiro-mcqueen-end-of-the-skies",
+    "alt": "Mejiro McQueen (End of the Skies)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1013_101302.png",
+    "icon": "characters/mejiro-mcqueen-end-of-the-skies-160.webp",
+    "detail": "characters/mejiro-mcqueen-end-of-the-skies-256.webp"
+  },
+  {
+    "id": "mejiro-mcqueen-fair-lady-of-the-waves",
+    "kind": "character",
+    "entityId": "mejiro-mcqueen-fair-lady-of-the-waves",
+    "alt": "Mejiro McQueen (Fair Lady of the Waves)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1013_101303.png",
+    "icon": "characters/mejiro-mcqueen-fair-lady-of-the-waves-160.webp",
+    "detail": "characters/mejiro-mcqueen-fair-lady-of-the-waves-256.webp"
   },
   {
     "id": "mr-c-b",
@@ -126,6 +234,15 @@
     "detail": "characters/nice-nature-256.webp"
   },
   {
+    "id": "nice-nature-run-win",
+    "kind": "character",
+    "entityId": "nice-nature-run-win",
+    "alt": "Nice Nature (Run & Win)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1060_106002.png",
+    "icon": "characters/nice-nature-run-win-160.webp",
+    "detail": "characters/nice-nature-run-win-256.webp"
+  },
+  {
     "id": "oguri-cap",
     "kind": "character",
     "entityId": "oguri-cap",
@@ -135,6 +252,15 @@
     "detail": "characters/oguri-cap-256.webp"
   },
   {
+    "id": "oguri-cap-ashen-miracle",
+    "kind": "character",
+    "entityId": "oguri-cap-ashen-miracle",
+    "alt": "Oguri Cap (Ashen Miracle)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1006_100602.png",
+    "icon": "characters/oguri-cap-ashen-miracle-160.webp",
+    "detail": "characters/oguri-cap-ashen-miracle-256.webp"
+  },
+  {
     "id": "rice-shower",
     "kind": "character",
     "entityId": "rice-shower",
@@ -142,6 +268,15 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1030_103001.png",
     "icon": "characters/rice-shower-160.webp",
     "detail": "characters/rice-shower-256.webp"
+  },
+  {
+    "id": "rice-shower-vampire-makeover",
+    "kind": "character",
+    "entityId": "rice-shower-vampire-makeover",
+    "alt": "Rice Shower (Vampire Makeover!)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1030_103002.png",
+    "icon": "characters/rice-shower-vampire-makeover-160.webp",
+    "detail": "characters/rice-shower-vampire-makeover-256.webp"
   },
   {
     "id": "silence-suzuka",
@@ -162,6 +297,15 @@
     "detail": "characters/smart-falcon-256.webp"
   },
   {
+    "id": "smart-falcon-twilight-triumph",
+    "kind": "character",
+    "entityId": "smart-falcon-twilight-triumph",
+    "alt": "Smart Falcon (Twilight Triumph)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1046_104602.png",
+    "icon": "characters/smart-falcon-twilight-triumph-160.webp",
+    "detail": "characters/smart-falcon-twilight-triumph-256.webp"
+  },
+  {
     "id": "special-week",
     "kind": "character",
     "entityId": "special-week",
@@ -169,6 +313,24 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1001_100101.png",
     "icon": "characters/special-week-160.webp",
     "detail": "characters/special-week-256.webp"
+  },
+  {
+    "id": "special-week-hoppn-happy-heart",
+    "kind": "character",
+    "entityId": "special-week-hoppn-happy-heart",
+    "alt": "Special Week (Hopp'n\u266aHappy Heart)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1001_100102.png",
+    "icon": "characters/special-week-hoppn-happy-heart-160.webp",
+    "detail": "characters/special-week-hoppn-happy-heart-256.webp"
+  },
+  {
+    "id": "special-week-ruler-of-japan",
+    "kind": "character",
+    "entityId": "special-week-ruler-of-japan",
+    "alt": "Special Week (Ruler of Japan)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1001_100103.png",
+    "icon": "characters/special-week-ruler-of-japan-160.webp",
+    "detail": "characters/special-week-ruler-of-japan-256.webp"
   },
   {
     "id": "super-creek",
@@ -180,6 +342,15 @@
     "detail": "characters/super-creek-256.webp"
   },
   {
+    "id": "super-creek-chiffon-wrapped-mummy",
+    "kind": "character",
+    "entityId": "super-creek-chiffon-wrapped-mummy",
+    "alt": "Super Creek (Chiffon-Wrapped Mummy)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1045_104502.png",
+    "icon": "characters/super-creek-chiffon-wrapped-mummy-160.webp",
+    "detail": "characters/super-creek-chiffon-wrapped-mummy-256.webp"
+  },
+  {
     "id": "symboli-rudolf",
     "kind": "character",
     "entityId": "symboli-rudolf",
@@ -187,6 +358,15 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1017_101701.png",
     "icon": "characters/symboli-rudolf-160.webp",
     "detail": "characters/symboli-rudolf-256.webp"
+  },
+  {
+    "id": "symboli-rudolf-archer-by-moonlight",
+    "kind": "character",
+    "entityId": "symboli-rudolf-archer-by-moonlight",
+    "alt": "Symboli Rudolf (Archer by Moonlight)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1017_101702.png",
+    "icon": "characters/symboli-rudolf-archer-by-moonlight-160.webp",
+    "detail": "characters/symboli-rudolf-archer-by-moonlight-256.webp"
   },
   {
     "id": "taiki-shuttle",
@@ -198,6 +378,15 @@
     "detail": "characters/taiki-shuttle-256.webp"
   },
   {
+    "id": "taiki-shuttle-bubblegum-memories",
+    "kind": "character",
+    "entityId": "taiki-shuttle-bubblegum-memories",
+    "alt": "Taiki Shuttle (Bubblegum\u2606Memories)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1010_101002.png",
+    "icon": "characters/taiki-shuttle-bubblegum-memories-160.webp",
+    "detail": "characters/taiki-shuttle-bubblegum-memories-256.webp"
+  },
+  {
     "id": "tokai-teio",
     "kind": "character",
     "entityId": "tokai-teio",
@@ -205,6 +394,15 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1003_100301.png",
     "icon": "characters/tokai-teio-160.webp",
     "detail": "characters/tokai-teio-256.webp"
+  },
+  {
+    "id": "tokai-teio-beyond-the-horizon",
+    "kind": "character",
+    "entityId": "tokai-teio-beyond-the-horizon",
+    "alt": "Tokai Teio (Beyond the Horizon)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1003_100302.png",
+    "icon": "characters/tokai-teio-beyond-the-horizon-160.webp",
+    "detail": "characters/tokai-teio-beyond-the-horizon-256.webp"
   },
   {
     "id": "twin-turbo",
@@ -223,6 +421,60 @@
     "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1008_100801.png",
     "icon": "characters/vodka-160.webp",
     "detail": "characters/vodka-256.webp"
+  },
+  {
+    "id": "vodka-fiery-aqua-vitae",
+    "kind": "character",
+    "entityId": "vodka-fiery-aqua-vitae",
+    "alt": "Vodka (Fiery Aqua Vitae)",
+    "sourceUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1008_100802.png",
+    "icon": "characters/vodka-fiery-aqua-vitae-160.webp",
+    "detail": "characters/vodka-fiery-aqua-vitae-256.webp"
+  },
+  {
+    "id": "scenario-ura-finale",
+    "kind": "scenario",
+    "entityId": "ura-finale",
+    "alt": "The Beginning: URA Finale",
+    "sourceUrl": "https://media.gametora.com/umamusume/scenarios/hero/1.png",
+    "icon": "scenarios/ura-finale-160.webp",
+    "detail": "scenarios/ura-finale-480.webp"
+  },
+  {
+    "id": "scenario-unity-cup",
+    "kind": "scenario",
+    "entityId": "unity-cup",
+    "alt": "Unity Cup: Shine On, Team Spirit!",
+    "sourceUrl": "https://media.gametora.com/umamusume/scenarios/hero/2.png",
+    "icon": "scenarios/unity-cup-160.webp",
+    "detail": "scenarios/unity-cup-480.webp"
+  },
+  {
+    "id": "scenario-trackblazer",
+    "kind": "scenario",
+    "entityId": "trackblazer",
+    "alt": "Trackblazer: Start of the Climax",
+    "sourceUrl": "https://media.gametora.com/umamusume/scenarios/hero/4.png",
+    "icon": "scenarios/trackblazer-160.webp",
+    "detail": "scenarios/trackblazer-480.webp"
+  },
+  {
+    "id": "scenario-grand-concert",
+    "kind": "scenario",
+    "entityId": "grand-concert",
+    "alt": "Brighter Together Our Grand Concert",
+    "sourceUrl": "https://media.gametora.com/umamusume/scenarios/hero/3.png",
+    "icon": "scenarios/grand-concert-160.webp",
+    "detail": "scenarios/grand-concert-480.webp"
+  },
+  {
+    "id": "scenario-grandmasters",
+    "kind": "scenario",
+    "entityId": "grandmasters",
+    "alt": "Grandmasters Legacies Immortal",
+    "sourceUrl": "https://media.gametora.com/umamusume/scenarios/hero/5.png",
+    "icon": "scenarios/grandmasters-160.webp",
+    "detail": "scenarios/grandmasters-480.webp"
   },
   {
     "id": "daiwa-scarlet-nothing-hard-work-can-t-solve",

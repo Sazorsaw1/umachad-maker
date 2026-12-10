@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "updated": "2026-12-03",
+  "version": "0.1.1",
+  "updated": "2026-12-10",
   "schemaVersion": 1,
   "characters": [
     {
@@ -71,6 +71,40 @@
       "verified": true
     },
     {
+      "id": "air-groove-quercus-civilis",
+      "nameEn": "Air Groove (Quercus Civilis)",
+      "nameJp": "エアグルーヴ",
+      "titleEn": "Quercus Civilis",
+      "rarity": 3,
+      "globalRelease": "2025-08-28",
+      "cardId": 101802,
+      "charId": 1018,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "C",
+        "mile": "B",
+        "medium": "A",
+        "long": "E",
+        "front": "D",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      },
+      "preferredStyles": [
+        "pace",
+        "late"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110181",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/101802-air-groove",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/101802-air-groove"
+      ],
+      "verified": true
+    },
+    {
       "id": "daiwa-scarlet",
       "nameEn": "Daiwa Scarlet",
       "nameJp": "ダイワスカーレット",
@@ -101,6 +135,40 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/100901-daiwa-scarlet"
+      ],
+      "verified": true
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "nameEn": "Daiwa Scarlet (Nuit Étoilée de Scarlet)",
+      "nameJp": "ダイワスカーレット",
+      "titleEn": "Nuit Étoilée de Scarlet",
+      "rarity": 3,
+      "globalRelease": "2026-09-28",
+      "cardId": 100902,
+      "charId": 1009,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "F",
+        "mile": "B",
+        "medium": "A",
+        "long": "A",
+        "front": "A",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      },
+      "preferredStyles": [
+        "pace",
+        "front"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110091",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/100902-daiwa-scarlet",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/100902-daiwa-scarlet"
       ],
       "verified": true
     },
@@ -139,6 +207,40 @@
       "verified": true
     },
     {
+      "id": "el-condor-pasa-kukulkan-warrior",
+      "nameEn": "El Condor Pasa (Kukulkan Warrior)",
+      "nameJp": "エルコンドルパサー",
+      "titleEn": "Kukulkan Warrior",
+      "rarity": 3,
+      "globalRelease": "2025-09-21",
+      "cardId": 101402,
+      "charId": 1014,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "B",
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "B",
+        "front": "E",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "preferredStyles": [
+        "pace",
+        "late"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110141",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/101402-el-condor-pasa",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/101402-el-condor-pasa"
+      ],
+      "verified": true
+    },
+    {
       "id": "gold-ship",
       "nameEn": "Gold Ship",
       "nameJp": "ゴールドシップ",
@@ -168,6 +270,39 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/100701-gold-ship"
+      ],
+      "verified": true
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher",
+      "nameEn": "Gold Ship (RUN! RUIN! LAUNCHER!)",
+      "nameJp": "ゴールドシップ",
+      "titleEn": "RUN! RUIN! LAUNCHER!",
+      "rarity": 3,
+      "globalRelease": "2026-07-02",
+      "cardId": 100702,
+      "charId": 1007,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "B",
+        "end": "A"
+      },
+      "preferredStyles": [
+        "end"
+      ],
+      "defaultStyle": "end",
+      "uniqueSkillId": "110071",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/100702-gold-ship",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/100702-gold-ship"
       ],
       "verified": true
     },
@@ -206,6 +341,40 @@
       "verified": true
     },
     {
+      "id": "grass-wonder-saintly-jade-cleric",
+      "nameEn": "Grass Wonder (Saintly Jade Cleric)",
+      "nameJp": "グラスワンダー",
+      "titleEn": "Saintly Jade Cleric",
+      "rarity": 3,
+      "globalRelease": "2025-09-21",
+      "cardId": 101102,
+      "charId": 1011,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "G",
+        "mile": "A",
+        "medium": "B",
+        "long": "A",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      },
+      "preferredStyles": [
+        "pace",
+        "late"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110111",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/101102-grass-wonder",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/101102-grass-wonder"
+      ],
+      "verified": true
+    },
+    {
       "id": "haru-urara",
       "nameEn": "Haru Urara",
       "nameJp": "ハルウララ",
@@ -235,6 +404,39 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/105201-haru-urara"
+      ],
+      "verified": true
+    },
+    {
+      "id": "haru-urara-new-year-new-urara",
+      "nameEn": "Haru Urara (New Year ♪ New Urara!)",
+      "nameJp": "ハルウララ",
+      "titleEn": "New Year ♪ New Urara!",
+      "rarity": 3,
+      "globalRelease": "2026-01-29",
+      "cardId": 105202,
+      "charId": 1052,
+      "aptitudes": {
+        "turf": "G",
+        "dirt": "A",
+        "sprint": "A",
+        "mile": "A",
+        "medium": "G",
+        "long": "G",
+        "front": "G",
+        "pace": "G",
+        "late": "A",
+        "end": "B"
+      },
+      "preferredStyles": [
+        "late"
+      ],
+      "defaultStyle": "late",
+      "uniqueSkillId": "110521",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/105202-haru-urara",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/105202-haru-urara"
       ],
       "verified": true
     },
@@ -272,6 +474,39 @@
       "verified": true
     },
     {
+      "id": "king-halo-cheerleader-in-noble-white",
+      "nameEn": "King Halo (Cheerleader in Noble White)",
+      "nameJp": "キングヘイロー",
+      "titleEn": "Cheerleader in Noble White",
+      "rarity": 3,
+      "globalRelease": "2026-04-26",
+      "cardId": 106102,
+      "charId": 1061,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "A",
+        "mile": "B",
+        "medium": "B",
+        "long": "C",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      },
+      "preferredStyles": [
+        "late"
+      ],
+      "defaultStyle": "late",
+      "uniqueSkillId": "110611",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/106102-king-halo",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/106102-king-halo"
+      ],
+      "verified": true
+    },
+    {
       "id": "kitasan-black",
       "nameEn": "Kitasan Black",
       "nameJp": "キタサンブラック",
@@ -305,6 +540,39 @@
       "verified": true
     },
     {
+      "id": "kitasan-black-cranes-ambition",
+      "nameEn": "Kitasan Black (Crane's Ambition)",
+      "nameJp": "キタサンブラック",
+      "titleEn": "Crane's Ambition",
+      "rarity": 3,
+      "globalRelease": "2026-10-20",
+      "cardId": 106802,
+      "charId": 1068,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "E",
+        "mile": "C",
+        "medium": "A",
+        "long": "A",
+        "front": "A",
+        "pace": "B",
+        "late": "C",
+        "end": "G"
+      },
+      "preferredStyles": [
+        "front"
+      ],
+      "defaultStyle": "front",
+      "uniqueSkillId": "110681",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/106802-kitasan-black",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/106802-kitasan-black"
+      ],
+      "verified": true
+    },
+    {
       "id": "maruzensky",
       "nameEn": "Maruzensky",
       "nameJp": "マルゼンスキー",
@@ -334,6 +602,39 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/100401-maruzensky"
+      ],
+      "verified": true
+    },
+    {
+      "id": "maruzensky-hot-summer-night",
+      "nameEn": "Maruzensky (Hot☆Summer Night)",
+      "nameJp": "マルゼンスキー",
+      "titleEn": "Hot☆Summer Night",
+      "rarity": 3,
+      "globalRelease": "2025-10-14",
+      "cardId": 100402,
+      "charId": 1004,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "D",
+        "sprint": "B",
+        "mile": "A",
+        "medium": "B",
+        "long": "C",
+        "front": "A",
+        "pace": "E",
+        "late": "G",
+        "end": "G"
+      },
+      "preferredStyles": [
+        "front"
+      ],
+      "defaultStyle": "front",
+      "uniqueSkillId": "110041",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/100402-maruzensky",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/100402-maruzensky"
       ],
       "verified": true
     },
@@ -372,6 +673,40 @@
       "verified": true
     },
     {
+      "id": "mayano-top-gun-sunlight-bouquet",
+      "nameEn": "Mayano Top Gun (Sunlight Bouquet)",
+      "nameJp": "マヤノトップガン",
+      "titleEn": "Sunlight Bouquet",
+      "rarity": 3,
+      "globalRelease": "2025-08-28",
+      "cardId": 102402,
+      "charId": 1024,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "E",
+        "sprint": "D",
+        "mile": "D",
+        "medium": "A",
+        "long": "A",
+        "front": "A",
+        "pace": "A",
+        "late": "B",
+        "end": "B"
+      },
+      "preferredStyles": [
+        "pace",
+        "front"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110241",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/102402-mayano-top-gun",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/102402-mayano-top-gun"
+      ],
+      "verified": true
+    },
+    {
       "id": "mejiro-mcqueen",
       "nameEn": "Mejiro McQueen",
       "nameJp": "メジロマックイーン",
@@ -401,6 +736,72 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/101301-mejiro-mcqueen"
+      ],
+      "verified": true
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies",
+      "nameEn": "Mejiro McQueen (End of the Skies)",
+      "nameJp": "メジロマックイーン",
+      "titleEn": "End of the Skies",
+      "rarity": 3,
+      "globalRelease": "2025-07-16",
+      "cardId": 101302,
+      "charId": 1013,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "E",
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "D",
+        "end": "F"
+      },
+      "preferredStyles": [
+        "pace"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110131",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/101302-mejiro-mcqueen",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/101302-mejiro-mcqueen"
+      ],
+      "verified": true
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "nameEn": "Mejiro McQueen (Fair Lady of the Waves)",
+      "nameJp": "メジロマックイーン",
+      "titleEn": "Fair Lady of the Waves",
+      "rarity": 3,
+      "globalRelease": "2026-07-02",
+      "cardId": 101303,
+      "charId": 1013,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "E",
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "D",
+        "end": "F"
+      },
+      "preferredStyles": [
+        "pace"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "120131",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/101303-mejiro-mcqueen",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/101303-mejiro-mcqueen"
       ],
       "verified": true
     },
@@ -472,6 +873,39 @@
       "verified": true
     },
     {
+      "id": "nice-nature-run-win",
+      "nameEn": "Nice Nature (Run & Win)",
+      "nameJp": "ナイスネイチャ",
+      "titleEn": "Run & Win",
+      "rarity": 3,
+      "globalRelease": "2026-04-26",
+      "cardId": 106002,
+      "charId": 1060,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A",
+        "front": "F",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      },
+      "preferredStyles": [
+        "late"
+      ],
+      "defaultStyle": "late",
+      "uniqueSkillId": "110601",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/106002-nice-nature",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/106002-nice-nature"
+      ],
+      "verified": true
+    },
+    {
       "id": "oguri-cap",
       "nameEn": "Oguri Cap",
       "nameJp": "オグリキャップ",
@@ -506,6 +940,40 @@
       "verified": true
     },
     {
+      "id": "oguri-cap-ashen-miracle",
+      "nameEn": "Oguri Cap (Ashen Miracle)",
+      "nameJp": "オグリキャップ",
+      "titleEn": "Ashen Miracle",
+      "rarity": 3,
+      "globalRelease": "2026-01-05",
+      "cardId": 100602,
+      "charId": 1006,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "B",
+        "sprint": "E",
+        "mile": "A",
+        "medium": "A",
+        "long": "B",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      },
+      "preferredStyles": [
+        "pace",
+        "late"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110061",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/100602-oguri-cap",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/100602-oguri-cap"
+      ],
+      "verified": true
+    },
+    {
       "id": "rice-shower",
       "nameEn": "Rice Shower",
       "nameJp": "ライスシャワー",
@@ -535,6 +1003,39 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/103001-rice-shower"
+      ],
+      "verified": true
+    },
+    {
+      "id": "rice-shower-vampire-makeover",
+      "nameEn": "Rice Shower (Vampire Makeover!)",
+      "nameJp": "ライスシャワー",
+      "titleEn": "Vampire Makeover!",
+      "rarity": 3,
+      "globalRelease": "2025-11-24",
+      "cardId": 103002,
+      "charId": 1030,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "E",
+        "mile": "C",
+        "medium": "A",
+        "long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      },
+      "preferredStyles": [
+        "pace"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110301",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/103002-rice-shower",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/103002-rice-shower"
       ],
       "verified": true
     },
@@ -605,6 +1106,39 @@
       "verified": true
     },
     {
+      "id": "smart-falcon-twilight-triumph",
+      "nameEn": "Smart Falcon (Twilight Triumph)",
+      "nameJp": "スマートファルコン",
+      "titleEn": "Twilight Triumph",
+      "rarity": 3,
+      "globalRelease": "2026-07-22",
+      "cardId": 104602,
+      "charId": 1046,
+      "aptitudes": {
+        "turf": "E",
+        "dirt": "A",
+        "sprint": "B",
+        "mile": "A",
+        "medium": "A",
+        "long": "E",
+        "front": "A",
+        "pace": "D",
+        "late": "G",
+        "end": "G"
+      },
+      "preferredStyles": [
+        "front"
+      ],
+      "defaultStyle": "front",
+      "uniqueSkillId": "110461",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/104602-smart-falcon",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/104602-smart-falcon"
+      ],
+      "verified": true
+    },
+    {
       "id": "special-week",
       "nameEn": "Special Week",
       "nameJp": "スペシャルウィーク",
@@ -639,6 +1173,74 @@
       "verified": true
     },
     {
+      "id": "special-week-hoppn-happy-heart",
+      "nameEn": "Special Week (Hopp'n♪Happy Heart)",
+      "nameJp": "スペシャルウィーク",
+      "titleEn": "Hopp'n♪Happy Heart",
+      "rarity": 3,
+      "globalRelease": "2025-10-14",
+      "cardId": 100102,
+      "charId": 1001,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "F",
+        "mile": "C",
+        "medium": "A",
+        "long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "preferredStyles": [
+        "pace",
+        "late"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110011",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/100102-special-week",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/100102-special-week"
+      ],
+      "verified": true
+    },
+    {
+      "id": "special-week-ruler-of-japan",
+      "nameEn": "Special Week (Ruler of Japan)",
+      "nameJp": "スペシャルウィーク",
+      "titleEn": "Ruler of Japan",
+      "rarity": 3,
+      "globalRelease": "2026-06-25",
+      "cardId": 100103,
+      "charId": 1001,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "F",
+        "mile": "C",
+        "medium": "A",
+        "long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "preferredStyles": [
+        "pace",
+        "late"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "120011",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/100103-special-week",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/100103-special-week"
+      ],
+      "verified": true
+    },
+    {
       "id": "super-creek",
       "nameEn": "Super Creek",
       "nameJp": "スーパークリーク",
@@ -668,6 +1270,39 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/104501-super-creek"
+      ],
+      "verified": true
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy",
+      "nameEn": "Super Creek (Chiffon-Wrapped Mummy)",
+      "nameJp": "スーパークリーク",
+      "titleEn": "Chiffon-Wrapped Mummy",
+      "rarity": 3,
+      "globalRelease": "2025-11-24",
+      "cardId": 104502,
+      "charId": 1045,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "G",
+        "mile": "G",
+        "medium": "A",
+        "long": "A",
+        "front": "D",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      },
+      "preferredStyles": [
+        "pace"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110451",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/104502-super-creek",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/104502-super-creek"
       ],
       "verified": true
     },
@@ -706,6 +1341,40 @@
       "verified": true
     },
     {
+      "id": "symboli-rudolf-archer-by-moonlight",
+      "nameEn": "Symboli Rudolf (Archer by Moonlight)",
+      "nameJp": "シンボリルドルフ",
+      "titleEn": "Archer by Moonlight",
+      "rarity": 3,
+      "globalRelease": "2025-12-14",
+      "cardId": 101702,
+      "charId": 1017,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "E",
+        "mile": "C",
+        "medium": "A",
+        "long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "preferredStyles": [
+        "pace",
+        "late"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110171",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/101702-symboli-rudolf",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/101702-symboli-rudolf"
+      ],
+      "verified": true
+    },
+    {
       "id": "taiki-shuttle",
       "nameEn": "Taiki Shuttle",
       "nameJp": "タイキシャトル",
@@ -739,6 +1408,39 @@
       "verified": true
     },
     {
+      "id": "taiki-shuttle-bubblegum-memories",
+      "nameEn": "Taiki Shuttle (Bubblegum☆Memories)",
+      "nameJp": "タイキシャトル",
+      "titleEn": "Bubblegum☆Memories",
+      "rarity": 3,
+      "globalRelease": "2026-06-11",
+      "cardId": 101002,
+      "charId": 1010,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "B",
+        "sprint": "A",
+        "mile": "A",
+        "medium": "E",
+        "long": "G",
+        "front": "C",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      },
+      "preferredStyles": [
+        "pace"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110101",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/101002-taiki-shuttle",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/101002-taiki-shuttle"
+      ],
+      "verified": true
+    },
+    {
       "id": "tokai-teio",
       "nameEn": "Tokai Teio",
       "nameJp": "トウカイテイオー",
@@ -768,6 +1470,39 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/100301-tokai-teio"
+      ],
+      "verified": true
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon",
+      "nameEn": "Tokai Teio (Beyond the Horizon)",
+      "nameJp": "トウカイテイオー",
+      "titleEn": "Beyond the Horizon",
+      "rarity": 3,
+      "globalRelease": "2025-07-16",
+      "cardId": 100302,
+      "charId": 1003,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "F",
+        "mile": "E",
+        "medium": "A",
+        "long": "B",
+        "front": "D",
+        "pace": "A",
+        "late": "C",
+        "end": "E"
+      },
+      "preferredStyles": [
+        "pace"
+      ],
+      "defaultStyle": "pace",
+      "uniqueSkillId": "110031",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/100302-tokai-teio",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/100302-tokai-teio"
       ],
       "verified": true
     },
@@ -834,6 +1569,39 @@
       "sources": [
         "GameTora public data file character-cards",
         "https://gametora.com/umamusume/characters/100801-vodka"
+      ],
+      "verified": true
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae",
+      "nameEn": "Vodka (Fiery Aqua Vitae)",
+      "nameJp": "ウオッカ",
+      "titleEn": "Fiery Aqua Vitae",
+      "rarity": 3,
+      "globalRelease": "2026-09-28",
+      "cardId": 100802,
+      "charId": 1008,
+      "aptitudes": {
+        "turf": "A",
+        "dirt": "G",
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "E",
+        "front": "C",
+        "pace": "B",
+        "late": "A",
+        "end": "F"
+      },
+      "preferredStyles": [
+        "late"
+      ],
+      "defaultStyle": "late",
+      "uniqueSkillId": "110081",
+      "gametoraUrl": "https://gametora.com/umamusume/characters/100802-vodka",
+      "sources": [
+        "GameTora public data file character-cards",
+        "https://gametora.com/umamusume/characters/100802-vodka"
       ],
       "verified": true
     }

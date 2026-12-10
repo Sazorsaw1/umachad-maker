@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GradeLetter } from "@/components/Grades";
+import { ScenarioArt } from "@/components/ScenarioArt";
 import { Thumb } from "@/components/Thumb";
 import { dataset } from "@/lib/dataset";
 import { STYLE_LABEL } from "@/lib/grades";
@@ -13,16 +14,24 @@ export default async function TraineePage({ params }: { params: Promise<{ id: st
   const { id } = await params;
   const character = dataset.characters.find((item) => item.id === id);
   if (!character) notFound();
-  const image = dataset.images.find((item) => item.entityId === character.id);
+  const image = dataset.images.find((item) => item.kind === "character" && item.entityId === character.id);
   const goals = dataset.goals.filter((goal) => goal.characterId === character.id);
+  const horse = character.nameEn.replace(/ \([^)]*\)$/, "");
+  const alternate = character.nameEn.includes("(");
 
   return (
     <div className="max-w-reading">
       <Link href="/" className="text-sm text-turf underline-offset-4 hover:underline">All trainees</Link>
       <div className="mt-4 flex items-start gap-4">
-        <Thumb name={character.nameEn} alt={image?.alt ?? character.nameEn} icon={image?.icon} detail={image?.detail} size="detail" eager />
+        <Thumb name={horse} alt={image?.alt ?? character.nameEn} icon={image?.icon} detail={image?.detail} size="detail" eager />
         <div>
-          <h1 className="font-display text-3xl leading-tight">{character.nameEn}</h1>
+          <h1 className="font-display text-3xl leading-tight">{horse}</h1>
+          {character.titleEn ? (
+            <p className="mt-1 text-sm font-medium text-ink">
+              {alternate ? "Alternate outfit · " : ""}
+              {character.titleEn}
+            </p>
+          ) : null}
           <p className="text-ink/60">{character.nameJp}</p>
           <p className="mt-1 text-sm">
             {character.preferredStyles.map((style) => STYLE_LABEL[style]).join(" / ")}
@@ -63,22 +72,28 @@ export default async function TraineePage({ params }: { params: Promise<{ id: st
         {dataset.scenarios.map((scenario) => {
           const count = scenario.keepsCharacterGoals ? goals.length : 0;
           return (
-            <li key={scenario.id} className="rounded-xl border border-line bg-card p-4">
-              <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 className="font-medium">{scenario.nameEn}</h3>
-                <span className="text-sm text-ink/50">Since {scenario.globalStart}</span>
+            <li key={scenario.id} className="overflow-hidden rounded-xl border border-line bg-card">
+              <ScenarioArt
+                name={scenario.nameEn}
+                image={dataset.images.find((item) => item.kind === "scenario" && item.entityId === scenario.id)}
+              />
+              <div className="p-4">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="font-medium">{scenario.nameEn}</h3>
+                  <span className="text-sm text-ink/50">Since {scenario.globalStart}</span>
+                </div>
+                <p className="mt-1 text-sm leading-relaxed text-ink/75">{scenario.summary}</p>
+                <p className="mt-2 text-xs text-ink/50">
+                  {scenario.keepsCharacterGoals ? `${count} career goals in this dataset.` : "No fixed trainee goals."}
+                  {" "}Caps {scenario.statCaps.speed}/{scenario.statCaps.stamina}/{scenario.statCaps.power}/{scenario.statCaps.guts}/{scenario.statCaps.wit}.
+                </p>
+                <Link
+                  href={`/plan?character=${character.id}&scenario=${scenario.id}`}
+                  className="mt-3 inline-block rounded-md bg-crimson px-3 py-2 text-sm text-paper"
+                >
+                  Plan this career
+                </Link>
               </div>
-              <p className="mt-1 text-sm leading-relaxed text-ink/75">{scenario.summary}</p>
-              <p className="mt-2 text-xs text-ink/50">
-                {scenario.keepsCharacterGoals ? `${count} career goals in this dataset.` : "No fixed trainee goals."}
-                {" "}Caps {scenario.statCaps.speed}/{scenario.statCaps.stamina}/{scenario.statCaps.power}/{scenario.statCaps.guts}/{scenario.statCaps.wit}.
-              </p>
-              <Link
-                href={`/plan?character=${character.id}&scenario=${scenario.id}`}
-                className="mt-3 inline-block rounded-md bg-crimson px-3 py-2 text-sm text-paper"
-              >
-                Plan this career
-              </Link>
             </li>
           );
         })}

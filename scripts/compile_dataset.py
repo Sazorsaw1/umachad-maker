@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import unicodedata
 import urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -30,11 +31,11 @@ CACHE = Path("/tmp/gt")
 MANIFEST_URL = "https://gametora.com/data/manifests/umamusume.json"
 UA = "Mozilla/5.0 (compatible; umachad-maker offline compile; fan project)"
 
-VERSION = "0.1.0"
-UPDATED = "2026-12-03"
+VERSION = "0.1.1"
+UPDATED = "2026-12-10"
 SCHEMA = 1
 
-# Base outfits only. Alts (different card ids) stay out of v0.1.
+# Every Global-released outfit of these trainees. JP-only cards (no release_en) stay out.
 TRAINEE_NAMES = [
     "Special Week",
     "Silence Suzuka",
@@ -102,6 +103,11 @@ EFFECT_KEYS = {
     6: "gutsBonus",
     7: "witBonus",
     8: "trainingEffectiveness",
+    9: "initialSpeed",
+    10: "initialStamina",
+    11: "initialPower",
+    12: "initialGuts",
+    13: "initialWit",
     14: "initialBond",
     15: "raceBonus",
     16: "fanBonus",
@@ -178,6 +184,17 @@ PLACEMENT = {
 
 def load(name: str):
     return json.loads((CACHE / name).read_text())
+
+
+def outfit_extra(title: str) -> str:
+    """Slug for an outfit epithet. Apostrophes are dropped and accents are folded.
+
+    The shared slug() keeps existing ids stable, so this is only for new outfit ids.
+    """
+    text = unicodedata.normalize("NFKD", title)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    text = text.replace("'", "").replace("’", "")
+    return slug(text)
 
 
 def slug(text: str) -> str:
@@ -372,7 +389,7 @@ def main() -> None:
                     fans_by_grade[race["grade"]].append(race["fans_gained"])
     grade_median = {g: int(median(v)) for g, v in fans_by_grade.items()}
 
-    base_cards = []
+    outfit_cards = []
     missing = []
     for name in TRAINEE_NAMES:
         matches = [c for c in cards if c.get("name_en") == name and c.get("release_en")]
@@ -380,23 +397,39 @@ def main() -> None:
             missing.append(name)
             continue
         matches.sort(key=lambda c: c["card_id"])
-        base_cards.append(matches[0])
+        for index, card in enumerate(matches):
+            outfit_cards.append((card, index == 0))
     if missing:
         raise SystemExit(f"Missing Global trainees: {missing}")
 
+    def outfit_id(card: dict, is_base: bool) -> str:
+        root = slug(card["name_en"])
+        if is_base:
+            return root
+        title = (card.get("title_en_gl") or "").strip("[]")
+        extra = outfit_extra(title) if title else str(card["card_id"])
+        return f"{root}-{extra}"
+
+    # Support cards link to the original outfit. Later outfits share char_id.
     char_id_to_slug = {}
     characters = []
-    for card in base_cards:
-        cid = slug(card["name_en"])
-        char_id_to_slug[card["char_id"]] = cid
+    seen_ids = set()
+    for card, is_base in outfit_cards:
+        cid = outfit_id(card, is_base)
+        if cid in seen_ids:
+            cid = f"{cid}-{card['card_id']}"
+        seen_ids.add(cid)
+        if is_base:
+            char_id_to_slug[card["char_id"]] = cid
         apt = card["aptitude"]
         unique_ids = card.get("skills_unique") or []
+        title = (card.get("title_en_gl") or "").strip("[]")
         characters.append(
             {
                 "id": cid,
-                "nameEn": card["name_en"],
+                "nameEn": card["name_en"] if is_base else f"{card['name_en']} ({title})" if title else card["name_en"],
                 "nameJp": card["name_jp"],
-                "titleEn": (card.get("title_en_gl") or "").strip("[]"),
+                "titleEn": title,
                 "rarity": card["rarity"],
                 "globalRelease": card["release_en"],
                 "cardId": card["card_id"],
@@ -413,12 +446,15 @@ def main() -> None:
                 "verified": True,
             }
         )
-    characters.sort(key=lambda c: c["id"])
+    characters.sort(key=lambda c: (c["nameEn"].split(" (")[0], c["globalRelease"], c["cardId"]))
 
     # Scenarios (Global only).
     scenario_rows = []
     gt_scenario = {s["id"]: s for s in scenarios}
-    for gt_id, meta in SCENARIO_META.items():
+    # URA Finals, Unity Cup, Trackblazer, Grand Concert, Grandmasters. Anything else stays out
+    # until it has a Global start date and an entry in SCENARIO_META.
+    for gt_id in (1, 2, 4, 3, 5):
+        meta = SCENARIO_META[gt_id]
         src = gt_scenario[gt_id]
         start = datetime.fromtimestamp(src["start_en"], timezone.utc).date().isoformat()
         caps = None
@@ -541,8 +577,11 @@ def main() -> None:
 
     goals = []
     referenced_skill_ids = set()
-    for card in base_cards:
-        cid = char_id_to_slug[card["char_id"]]
+    outfit_by_card = {card["card_id"]: outfit_id(card, is_base) for card, is_base in outfit_cards}
+    for card, is_base in outfit_cards:
+        cid = outfit_by_card[card["card_id"]]
+        if cid not in {c["id"] for c in characters}:
+            cid = next(c["id"] for c in characters if c["cardId"] == card["card_id"])
         if card.get("skills_unique"):
             referenced_skill_ids.add(card["skills_unique"][0])
         entry = next(o for o in objectives if o["char_id"] == card["char_id"])
@@ -854,6 +893,26 @@ def main() -> None:
                 "detail": f"characters/{c['id']}-256.webp",
             }
         )
+    scenario_heroes = {
+        "ura-finale": 1,
+        "unity-cup": 2,
+        "trackblazer": 4,
+        "grand-concert": 3,
+        "grandmasters": 5,
+    }
+    for row in scenario_rows:
+        hero = scenario_heroes[row["id"]]
+        image_plan.append(
+            {
+                "id": f"scenario-{row['id']}",
+                "kind": "scenario",
+                "entityId": row["id"],
+                "alt": row["nameEn"],
+                "sourceUrl": f"https://media.gametora.com/umamusume/scenarios/hero/{hero}.png",
+                "icon": f"scenarios/{row['id']}-160.webp",
+                "detail": f"scenarios/{row['id']}-480.webp",
+            }
+        )
     for s in support_rows:
         image_plan.append(
             {
@@ -873,7 +932,7 @@ def main() -> None:
     def dump(name: str, payload: dict) -> None:
         (OUT / name).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
 
-    envelope_note = "Global server only. Compiled offline from GameTora public data files on 2026-12-03. JP-only rows are not included."
+    envelope_note = "Global server only. Compiled offline from GameTora public data files on 2026-12-10. JP-only rows are not included."
     dump(
         "meta.json",
         {

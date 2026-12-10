@@ -1,10 +1,10 @@
 {
-  "version": "0.1.0",
-  "updated": "2026-12-03",
+  "version": "0.1.1",
+  "updated": "2026-12-10",
   "schemaVersion": 1,
   "credit": "Cygames, Inc.",
   "sourceSite": "https://gametora.com",
-  "retrieved": "2026-12-03",
+  "retrieved": "2026-12-10",
   "note": "Low-resolution WebP thumbnails for identification. Removed on request. Full-resolution art is not stored.",
   "images": [
     {
@@ -15,7 +15,7 @@
       "icon": "characters/agnes-tachyon-160.webp",
       "detail": "characters/agnes-tachyon-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -26,7 +26,18 @@
       "icon": "characters/air-groove-160.webp",
       "detail": "characters/air-groove-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "air-groove-quercus-civilis",
+      "kind": "character",
+      "entityId": "air-groove-quercus-civilis",
+      "alt": "Air Groove (Quercus Civilis)",
+      "icon": "characters/air-groove-quercus-civilis-160.webp",
+      "detail": "characters/air-groove-quercus-civilis-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -37,7 +48,18 @@
       "icon": "characters/daiwa-scarlet-160.webp",
       "detail": "characters/daiwa-scarlet-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "kind": "character",
+      "entityId": "daiwa-scarlet-nuit-etoilee-de-scarlet",
+      "alt": "Daiwa Scarlet (Nuit Étoilée de Scarlet)",
+      "icon": "characters/daiwa-scarlet-nuit-etoilee-de-scarlet-160.webp",
+      "detail": "characters/daiwa-scarlet-nuit-etoilee-de-scarlet-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -48,7 +70,18 @@
       "icon": "characters/el-condor-pasa-160.webp",
       "detail": "characters/el-condor-pasa-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "el-condor-pasa-kukulkan-warrior",
+      "kind": "character",
+      "entityId": "el-condor-pasa-kukulkan-warrior",
+      "alt": "El Condor Pasa (Kukulkan Warrior)",
+      "icon": "characters/el-condor-pasa-kukulkan-warrior-160.webp",
+      "detail": "characters/el-condor-pasa-kukulkan-warrior-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -59,7 +92,18 @@
       "icon": "characters/gold-ship-160.webp",
       "detail": "characters/gold-ship-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "gold-ship-run-ruin-launcher",
+      "kind": "character",
+      "entityId": "gold-ship-run-ruin-launcher",
+      "alt": "Gold Ship (RUN! RUIN! LAUNCHER!)",
+      "icon": "characters/gold-ship-run-ruin-launcher-160.webp",
+      "detail": "characters/gold-ship-run-ruin-launcher-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -70,7 +114,18 @@
       "icon": "characters/grass-wonder-160.webp",
       "detail": "characters/grass-wonder-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "grass-wonder-saintly-jade-cleric",
+      "kind": "character",
+      "entityId": "grass-wonder-saintly-jade-cleric",
+      "alt": "Grass Wonder (Saintly Jade Cleric)",
+      "icon": "characters/grass-wonder-saintly-jade-cleric-160.webp",
+      "detail": "characters/grass-wonder-saintly-jade-cleric-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -81,7 +136,18 @@
       "icon": "characters/haru-urara-160.webp",
       "detail": "characters/haru-urara-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "haru-urara-new-year-new-urara",
+      "kind": "character",
+      "entityId": "haru-urara-new-year-new-urara",
+      "alt": "Haru Urara (New Year ♪ New Urara!)",
+      "icon": "characters/haru-urara-new-year-new-urara-160.webp",
+      "detail": "characters/haru-urara-new-year-new-urara-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -92,7 +158,18 @@
       "icon": "characters/king-halo-160.webp",
       "detail": "characters/king-halo-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "king-halo-cheerleader-in-noble-white",
+      "kind": "character",
+      "entityId": "king-halo-cheerleader-in-noble-white",
+      "alt": "King Halo (Cheerleader in Noble White)",
+      "icon": "characters/king-halo-cheerleader-in-noble-white-160.webp",
+      "detail": "characters/king-halo-cheerleader-in-noble-white-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -103,7 +180,18 @@
       "icon": "characters/kitasan-black-160.webp",
       "detail": "characters/kitasan-black-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "kitasan-black-cranes-ambition",
+      "kind": "character",
+      "entityId": "kitasan-black-cranes-ambition",
+      "alt": "Kitasan Black (Crane's Ambition)",
+      "icon": "characters/kitasan-black-cranes-ambition-160.webp",
+      "detail": "characters/kitasan-black-cranes-ambition-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -114,7 +202,18 @@
       "icon": "characters/maruzensky-160.webp",
       "detail": "characters/maruzensky-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "maruzensky-hot-summer-night",
+      "kind": "character",
+      "entityId": "maruzensky-hot-summer-night",
+      "alt": "Maruzensky (Hot☆Summer Night)",
+      "icon": "characters/maruzensky-hot-summer-night-160.webp",
+      "detail": "characters/maruzensky-hot-summer-night-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -125,7 +224,18 @@
       "icon": "characters/mayano-top-gun-160.webp",
       "detail": "characters/mayano-top-gun-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "mayano-top-gun-sunlight-bouquet",
+      "kind": "character",
+      "entityId": "mayano-top-gun-sunlight-bouquet",
+      "alt": "Mayano Top Gun (Sunlight Bouquet)",
+      "icon": "characters/mayano-top-gun-sunlight-bouquet-160.webp",
+      "detail": "characters/mayano-top-gun-sunlight-bouquet-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -136,7 +246,29 @@
       "icon": "characters/mejiro-mcqueen-160.webp",
       "detail": "characters/mejiro-mcqueen-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "mejiro-mcqueen-end-of-the-skies",
+      "kind": "character",
+      "entityId": "mejiro-mcqueen-end-of-the-skies",
+      "alt": "Mejiro McQueen (End of the Skies)",
+      "icon": "characters/mejiro-mcqueen-end-of-the-skies-160.webp",
+      "detail": "characters/mejiro-mcqueen-end-of-the-skies-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "kind": "character",
+      "entityId": "mejiro-mcqueen-fair-lady-of-the-waves",
+      "alt": "Mejiro McQueen (Fair Lady of the Waves)",
+      "icon": "characters/mejiro-mcqueen-fair-lady-of-the-waves-160.webp",
+      "detail": "characters/mejiro-mcqueen-fair-lady-of-the-waves-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -147,7 +279,7 @@
       "icon": "characters/mr-c-b-160.webp",
       "detail": "characters/mr-c-b-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -158,7 +290,18 @@
       "icon": "characters/nice-nature-160.webp",
       "detail": "characters/nice-nature-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "nice-nature-run-win",
+      "kind": "character",
+      "entityId": "nice-nature-run-win",
+      "alt": "Nice Nature (Run & Win)",
+      "icon": "characters/nice-nature-run-win-160.webp",
+      "detail": "characters/nice-nature-run-win-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -169,7 +312,18 @@
       "icon": "characters/oguri-cap-160.webp",
       "detail": "characters/oguri-cap-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "oguri-cap-ashen-miracle",
+      "kind": "character",
+      "entityId": "oguri-cap-ashen-miracle",
+      "alt": "Oguri Cap (Ashen Miracle)",
+      "icon": "characters/oguri-cap-ashen-miracle-160.webp",
+      "detail": "characters/oguri-cap-ashen-miracle-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -180,7 +334,18 @@
       "icon": "characters/rice-shower-160.webp",
       "detail": "characters/rice-shower-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "rice-shower-vampire-makeover",
+      "kind": "character",
+      "entityId": "rice-shower-vampire-makeover",
+      "alt": "Rice Shower (Vampire Makeover!)",
+      "icon": "characters/rice-shower-vampire-makeover-160.webp",
+      "detail": "characters/rice-shower-vampire-makeover-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -191,7 +356,7 @@
       "icon": "characters/silence-suzuka-160.webp",
       "detail": "characters/silence-suzuka-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -202,7 +367,18 @@
       "icon": "characters/smart-falcon-160.webp",
       "detail": "characters/smart-falcon-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "smart-falcon-twilight-triumph",
+      "kind": "character",
+      "entityId": "smart-falcon-twilight-triumph",
+      "alt": "Smart Falcon (Twilight Triumph)",
+      "icon": "characters/smart-falcon-twilight-triumph-160.webp",
+      "detail": "characters/smart-falcon-twilight-triumph-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -213,7 +389,29 @@
       "icon": "characters/special-week-160.webp",
       "detail": "characters/special-week-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "special-week-hoppn-happy-heart",
+      "kind": "character",
+      "entityId": "special-week-hoppn-happy-heart",
+      "alt": "Special Week (Hopp'n♪Happy Heart)",
+      "icon": "characters/special-week-hoppn-happy-heart-160.webp",
+      "detail": "characters/special-week-hoppn-happy-heart-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "special-week-ruler-of-japan",
+      "kind": "character",
+      "entityId": "special-week-ruler-of-japan",
+      "alt": "Special Week (Ruler of Japan)",
+      "icon": "characters/special-week-ruler-of-japan-160.webp",
+      "detail": "characters/special-week-ruler-of-japan-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -224,7 +422,18 @@
       "icon": "characters/super-creek-160.webp",
       "detail": "characters/super-creek-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "super-creek-chiffon-wrapped-mummy",
+      "kind": "character",
+      "entityId": "super-creek-chiffon-wrapped-mummy",
+      "alt": "Super Creek (Chiffon-Wrapped Mummy)",
+      "icon": "characters/super-creek-chiffon-wrapped-mummy-160.webp",
+      "detail": "characters/super-creek-chiffon-wrapped-mummy-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -235,7 +444,18 @@
       "icon": "characters/symboli-rudolf-160.webp",
       "detail": "characters/symboli-rudolf-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "symboli-rudolf-archer-by-moonlight",
+      "kind": "character",
+      "entityId": "symboli-rudolf-archer-by-moonlight",
+      "alt": "Symboli Rudolf (Archer by Moonlight)",
+      "icon": "characters/symboli-rudolf-archer-by-moonlight-160.webp",
+      "detail": "characters/symboli-rudolf-archer-by-moonlight-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -246,7 +466,18 @@
       "icon": "characters/taiki-shuttle-160.webp",
       "detail": "characters/taiki-shuttle-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "taiki-shuttle-bubblegum-memories",
+      "kind": "character",
+      "entityId": "taiki-shuttle-bubblegum-memories",
+      "alt": "Taiki Shuttle (Bubblegum☆Memories)",
+      "icon": "characters/taiki-shuttle-bubblegum-memories-160.webp",
+      "detail": "characters/taiki-shuttle-bubblegum-memories-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -257,7 +488,18 @@
       "icon": "characters/tokai-teio-160.webp",
       "detail": "characters/tokai-teio-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "tokai-teio-beyond-the-horizon",
+      "kind": "character",
+      "entityId": "tokai-teio-beyond-the-horizon",
+      "alt": "Tokai Teio (Beyond the Horizon)",
+      "icon": "characters/tokai-teio-beyond-the-horizon-160.webp",
+      "detail": "characters/tokai-teio-beyond-the-horizon-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -268,7 +510,7 @@
       "icon": "characters/twin-turbo-160.webp",
       "detail": "characters/twin-turbo-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -279,7 +521,73 @@
       "icon": "characters/vodka-160.webp",
       "detail": "characters/vodka-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "vodka-fiery-aqua-vitae",
+      "kind": "character",
+      "entityId": "vodka-fiery-aqua-vitae",
+      "alt": "Vodka (Fiery Aqua Vitae)",
+      "icon": "characters/vodka-fiery-aqua-vitae-160.webp",
+      "detail": "characters/vodka-fiery-aqua-vitae-256.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "scenario-ura-finale",
+      "kind": "scenario",
+      "entityId": "ura-finale",
+      "alt": "The Beginning: URA Finale",
+      "icon": "scenarios/ura-finale-160.webp",
+      "detail": "scenarios/ura-finale-480.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "scenario-unity-cup",
+      "kind": "scenario",
+      "entityId": "unity-cup",
+      "alt": "Unity Cup: Shine On, Team Spirit!",
+      "icon": "scenarios/unity-cup-160.webp",
+      "detail": "scenarios/unity-cup-480.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "scenario-trackblazer",
+      "kind": "scenario",
+      "entityId": "trackblazer",
+      "alt": "Trackblazer: Start of the Climax",
+      "icon": "scenarios/trackblazer-160.webp",
+      "detail": "scenarios/trackblazer-480.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "scenario-grand-concert",
+      "kind": "scenario",
+      "entityId": "grand-concert",
+      "alt": "Brighter Together Our Grand Concert",
+      "icon": "scenarios/grand-concert-160.webp",
+      "detail": "scenarios/grand-concert-480.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
+      "credit": "Cygames, Inc."
+    },
+    {
+      "id": "scenario-grandmasters",
+      "kind": "scenario",
+      "entityId": "grandmasters",
+      "alt": "Grandmasters Legacies Immortal",
+      "icon": "scenarios/grandmasters-160.webp",
+      "detail": "scenarios/grandmasters-480.webp",
+      "sourceSite": "https://gametora.com",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -290,7 +598,7 @@
       "icon": "support-cards/daiwa-scarlet-nothing-hard-work-can-t-solve-160.webp",
       "detail": "support-cards/daiwa-scarlet-nothing-hard-work-can-t-solve-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -301,7 +609,7 @@
       "icon": "support-cards/hishi-amazon-reach-the-top-160.webp",
       "detail": "support-cards/hishi-amazon-reach-the-top-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -312,7 +620,7 @@
       "icon": "support-cards/air-groove-nothing-escapes-the-vice-prez-160.webp",
       "detail": "support-cards/air-groove-nothing-escapes-the-vice-prez-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -323,7 +631,7 @@
       "icon": "support-cards/mayano-top-gun-cute-cute-160.webp",
       "detail": "support-cards/mayano-top-gun-cute-cute-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -334,7 +642,7 @@
       "icon": "support-cards/matikanefukukitaru-fate-s-forecast-160.webp",
       "detail": "support-cards/matikanefukukitaru-fate-s-forecast-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -345,7 +653,7 @@
       "icon": "support-cards/aoi-kiryuin-trainers-teamwork-160.webp",
       "detail": "support-cards/aoi-kiryuin-trainers-teamwork-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -356,7 +664,7 @@
       "icon": "support-cards/sweep-tosho-lamplit-training-of-a-witch-to-be-160.webp",
       "detail": "support-cards/sweep-tosho-lamplit-training-of-a-witch-to-be-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -367,7 +675,7 @@
       "icon": "support-cards/zenno-rob-roy-the-perfect-book-for-you-160.webp",
       "detail": "support-cards/zenno-rob-roy-the-perfect-book-for-you-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -378,7 +686,7 @@
       "icon": "support-cards/seeking-the-pearl-the-world-s-my-oyster-160.webp",
       "detail": "support-cards/seeking-the-pearl-the-world-s-my-oyster-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -389,7 +697,7 @@
       "icon": "support-cards/sakura-bakushin-o-the-perfect-morning-greeting-160.webp",
       "detail": "support-cards/sakura-bakushin-o-the-perfect-morning-greeting-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -400,7 +708,7 @@
       "icon": "support-cards/curren-chan-cozy-cute-memory-160.webp",
       "detail": "support-cards/curren-chan-cozy-cute-memory-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -411,7 +719,7 @@
       "icon": "support-cards/silence-suzuka-beyond-this-shining-moment-160.webp",
       "detail": "support-cards/silence-suzuka-beyond-this-shining-moment-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -422,7 +730,7 @@
       "icon": "support-cards/vodka-wild-rider-160.webp",
       "detail": "support-cards/vodka-wild-rider-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -433,7 +741,7 @@
       "icon": "support-cards/grass-wonder-fairest-fleur-160.webp",
       "detail": "support-cards/grass-wonder-fairest-fleur-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -444,7 +752,7 @@
       "icon": "support-cards/el-condor-pasa-champion-s-passion-160.webp",
       "detail": "support-cards/el-condor-pasa-champion-s-passion-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -455,7 +763,7 @@
       "icon": "support-cards/seiun-sky-foolproof-plan-160.webp",
       "detail": "support-cards/seiun-sky-foolproof-plan-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -466,7 +774,7 @@
       "icon": "support-cards/fine-motion-wave-of-gratitude-160.webp",
       "detail": "support-cards/fine-motion-wave-of-gratitude-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -477,7 +785,7 @@
       "icon": "support-cards/ines-fujin-watch-my-star-fly-160.webp",
       "detail": "support-cards/ines-fujin-watch-my-star-fly-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -488,7 +796,7 @@
       "icon": "support-cards/sakura-bakushin-o-eat-fast-yum-fast-160.webp",
       "detail": "support-cards/sakura-bakushin-o-eat-fast-yum-fast-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -499,7 +807,7 @@
       "icon": "support-cards/super-creek-piece-of-mind-160.webp",
       "detail": "support-cards/super-creek-piece-of-mind-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -510,7 +818,7 @@
       "icon": "support-cards/haru-urara-urara-s-day-off-160.webp",
       "detail": "support-cards/haru-urara-urara-s-day-off-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -521,7 +829,7 @@
       "icon": "support-cards/biko-pegasus-double-carrot-punch-160.webp",
       "detail": "support-cards/biko-pegasus-double-carrot-punch-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -532,7 +840,7 @@
       "icon": "support-cards/tazuna-hayakawa-tracen-reception-160.webp",
       "detail": "support-cards/tazuna-hayakawa-tracen-reception-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -543,7 +851,7 @@
       "icon": "support-cards/mejiro-palmer-go-ahead-and-laugh-160.webp",
       "detail": "support-cards/mejiro-palmer-go-ahead-and-laugh-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -554,7 +862,7 @@
       "icon": "support-cards/kitasan-black-fire-at-my-heels-160.webp",
       "detail": "support-cards/kitasan-black-fire-at-my-heels-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -565,7 +873,7 @@
       "icon": "support-cards/satono-diamond-the-will-to-overtake-160.webp",
       "detail": "support-cards/satono-diamond-the-will-to-overtake-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -576,7 +884,7 @@
       "icon": "support-cards/matikanetannhauser-just-keep-going-160.webp",
       "detail": "support-cards/matikanetannhauser-just-keep-going-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -587,7 +895,7 @@
       "icon": "support-cards/rice-shower-happiness-just-around-the-bend-160.webp",
       "detail": "support-cards/rice-shower-happiness-just-around-the-bend-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -598,7 +906,7 @@
       "icon": "support-cards/riko-kashimoto-planned-perfection-160.webp",
       "detail": "support-cards/riko-kashimoto-planned-perfection-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -609,7 +917,7 @@
       "icon": "support-cards/nakayama-festa-43-8-1-160.webp",
       "detail": "support-cards/nakayama-festa-43-8-1-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -620,7 +928,7 @@
       "icon": "support-cards/sweep-tosho-it-s-all-mine-160.webp",
       "detail": "support-cards/sweep-tosho-it-s-all-mine-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -631,7 +939,7 @@
       "icon": "support-cards/light-hello-from-the-ground-up-160.webp",
       "detail": "support-cards/light-hello-from-the-ground-up-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -642,7 +950,7 @@
       "icon": "support-cards/nice-nature-daring-to-dream-160.webp",
       "detail": "support-cards/nice-nature-daring-to-dream-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -653,7 +961,7 @@
       "icon": "support-cards/king-halo-tonight-we-waltz-160.webp",
       "detail": "support-cards/king-halo-tonight-we-waltz-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -664,7 +972,7 @@
       "icon": "support-cards/tamamo-cross-beware-halloween-night-160.webp",
       "detail": "support-cards/tamamo-cross-beware-halloween-night-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -675,7 +983,7 @@
       "icon": "support-cards/zenno-rob-roy-magical-heroine-160.webp",
       "detail": "support-cards/zenno-rob-roy-magical-heroine-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -686,7 +994,7 @@
       "icon": "support-cards/the-throne-s-assemblage-esteemed-and-adored-160.webp",
       "detail": "support-cards/the-throne-s-assemblage-esteemed-and-adored-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -697,7 +1005,7 @@
       "icon": "support-cards/curren-chan-cutie-pie-with-shining-eyes-160.webp",
       "detail": "support-cards/curren-chan-cutie-pie-with-shining-eyes-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -708,7 +1016,7 @@
       "icon": "support-cards/narita-brian-the-whistling-arrow-s-taunt-160.webp",
       "detail": "support-cards/narita-brian-the-whistling-arrow-s-taunt-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -719,7 +1027,7 @@
       "icon": "support-cards/yukino-bijin-dancing-light-into-the-night-160.webp",
       "detail": "support-cards/yukino-bijin-dancing-light-into-the-night-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -730,7 +1038,7 @@
       "icon": "support-cards/manhattan-cafe-my-solo-spun-in-spiraling-runs-160.webp",
       "detail": "support-cards/manhattan-cafe-my-solo-spun-in-spiraling-runs-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -741,7 +1049,7 @@
       "icon": "support-cards/admire-vega-lucky-star-in-the-sky-160.webp",
       "detail": "support-cards/admire-vega-lucky-star-in-the-sky-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -752,7 +1060,7 @@
       "icon": "support-cards/sasami-anshinzawa-this-might-sting-160.webp",
       "detail": "support-cards/sasami-anshinzawa-this-might-sting-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -763,7 +1071,7 @@
       "icon": "support-cards/team-sirius-passing-the-dream-on-160.webp",
       "detail": "support-cards/team-sirius-passing-the-dream-on-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -774,7 +1082,7 @@
       "icon": "support-cards/nakayama-festa-trusting-the-dice-160.webp",
       "detail": "support-cards/nakayama-festa-trusting-the-dice-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -785,7 +1093,7 @@
       "icon": "support-cards/air-groove-are-you-merry-160.webp",
       "detail": "support-cards/air-groove-are-you-merry-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -796,7 +1104,7 @@
       "icon": "support-cards/ancestors-guides-chasing-eternal-glory-160.webp",
       "detail": "support-cards/ancestors-guides-chasing-eternal-glory-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     },
     {
@@ -807,7 +1115,7 @@
       "icon": "support-cards/oguri-cap-run-forth-dash-on-ever-forward-160.webp",
       "detail": "support-cards/oguri-cap-run-forth-dash-on-ever-forward-256.webp",
       "sourceSite": "https://gametora.com",
-      "retrieved": "2026-12-03",
+      "retrieved": "2026-12-10",
       "credit": "Cygames, Inc."
     }
   ]

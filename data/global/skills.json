@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "updated": "2026-12-03",
+  "version": "0.1.1",
+  "updated": "2026-12-10",
   "schemaVersion": 1,
   "skills": [
     {
@@ -333,6 +333,305 @@
       "styles": [],
       "isRecovery": false,
       "description": "Moderately increase velocity when positioned toward the front on the third corner in the second half of the race. Or, kick forward hard when toward the front on the backstretch late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110011",
+      "nameEn": "Dazzl'n ♪ Diver",
+      "nameJp": "わやかわ♪マリンダイヴ",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Recover endurance by relaxing after activating 2 skills when positioned midpack mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110031",
+      "nameEn": "Certain Victory",
+      "nameJp": "絶対は、ボクだ",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Greatly increase velocity with an indomitable fighting spirit on the final straight after being on the heels of another runner toward the front on the final corner or later.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110041",
+      "nameEn": "A Kiss for Courage",
+      "nameJp": "グッときて♪Chu",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Increase velocity enthusiastically when positioned toward the front in the second half of the race after recovering endurance with a skill.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110061",
+      "nameEn": "Festive Miracle",
+      "nameJp": "聖夜のミラクルラン！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Control breathing and kick forward hard toward victory in the second half of the race after recovering endurance with skills at least 3 times.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110071",
+      "nameEn": "564 Escapades",
+      "nameJp": "Adventure of 564",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Slightly increase velocity sometime in the second half of the race. If you've got any cool rare skills lying around, go ahead and activate 2 regardless of their conditions—it's on the house.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110081",
+      "nameEn": "Into High Gear!",
+      "nameJp": "Into High Gear!",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "If positioned midpack on a downhill mid-race or later, increase velocity for a moderate duration after the downhill. If it's at Tokyo Racecourse, also kick into high gear.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110091",
+      "nameEn": "Queen's Lumination",
+      "nameJp": "Queen's Lumination",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Moderately increase velocity continuously when toward the front on a straight in the second half of the race. Effect increases if leading and close to the runner behind.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110101",
+      "nameEn": "Joyful Voyage!",
+      "nameJp": "Joyful Voyage!",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "If positioned toward the front with 200m remaining, increase velocity. Then, if also positioned near the leading Umamusume, gather strength to move slightly forward.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110111",
+      "nameEn": "Superior Heal",
+      "nameJp": "ゲインヒール・スペリアー",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Greatly recover endurance with a gentle light when overtaken toward the back mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110131",
+      "nameEn": "Legacy of the Strong",
+      "nameJp": "最強の名を懸けて",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase velocity continuously when pressured toward the front late-race on the final corner or later.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110141",
+      "nameEn": "Condor's Fury",
+      "nameJp": "コンドル猛撃波",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase acceleration with blazing passion when aiming for the front from midpack on the final corner.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110171",
+      "nameEn": "Arrows Whistle, Shadows Disperse",
+      "nameJp": "翳り退く、さざめきの矢",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Burning spirit increases velocity continuously on the last corner and later when pressured while in the front of the pack late-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110181",
+      "nameEn": "Eternal Moments",
+      "nameJp": "薫風、永遠なる瞬間を",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase velocity when starting to make a move from a position toward the front mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110241",
+      "nameEn": "Flowery☆Maneuver",
+      "nameJp": "フラワリー☆マニューバ",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase velocity when passing another runner toward the front on the final corner or later. If passing toward the back, increase acceleration instead.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110301",
+      "nameEn": "Every Rose Has Its Fangs",
+      "nameJp": "Drain for rose",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Drain endurance from runners in front and moderately increase velocity when well-positioned mid-race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110451",
+      "nameEn": "Give Mummy a Hug ♡",
+      "nameJp": "ぐるぐるマミートリック♡",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Increase ability to break out of the pack when well-positioned and close to the runner ahead on the final straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110461",
+      "nameEn": "α-star*",
+      "nameJp": "α-star*",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": true,
+      "description": "Moderately increase velocity steadily when positioned toward the lead around halfway through the race. Also moderately recover endurance if it's a dirt race.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110521",
+      "nameEn": "114th Time's the Charm",
+      "nameJp": "113転び114起き",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Give max effort when far from the lead on the final corner, moderately increasing velocity steadily for a duration proportional to distance from the lead.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110601",
+      "nameEn": "Go☆Go☆Goal!",
+      "nameJp": "Go☆Go☆for it!",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "If the user passes another runner on the final corner or later, increase velocity from the midpack onward on the final straight. If the user isn't one of the top favorites, muster resolve to keep steadily increasing velocity.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110611",
+      "nameEn": "Louder! Tracen Cheer!",
+      "nameJp": "轟！トレセン応援団！！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "If the user stays toward the very back during the first half of the race without being rushed, unleash fighting spirit to increase acceleration on the final straight.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "110681",
+      "nameEn": "Bring on the Banquet!",
+      "nameJp": "あっぱれ大盤振る舞い！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "Surge ahead for a moderate duration and very slightly increase acceleration when positioned toward the front on a late-race corner far from the finish.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "120011",
+      "nameEn": "Dreams Donned with Pride!",
+      "nameJp": "威風堂々、夢錦！",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "If the user activates another skill on the final corner late-race, take the crowd's cheers to heart and moderately increase velocity. If racing at Nakayama Racecourse, greatly increase velocity instead.",
+      "sources": [
+        "GameTora public data file skills"
+      ]
+    },
+    {
+      "id": "120131",
+      "nameEn": "Your Smile Sparkles as the Waves",
+      "nameJp": "きらめくは海、まばゆきは君",
+      "rarity": "unique",
+      "distances": [],
+      "styles": [],
+      "isRecovery": false,
+      "description": "When positioned in the front part of the pack in the second half of the race, start a long spurt based on remaining endurance, slightly increasing velocity continuously.",
       "sources": [
         "GameTora public data file skills"
       ]

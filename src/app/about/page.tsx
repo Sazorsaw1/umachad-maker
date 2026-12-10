@@ -9,7 +9,7 @@ export default function AboutPage() {
         It is not affiliated with or endorsed by Cygames, Inc. Umamusume: Pretty Derby and all related characters, names, and artwork are trademarks and copyright of Cygames, Inc.
       </p>
       <p>
-        Images are small WebP thumbnails used only to identify trainees and support cards. They will be removed on request.
+        Images are small WebP thumbnails used only to identify trainees, outfits, support cards, and scenario banners. They will be removed on request.
         To turn them off immediately, set <code className="rounded bg-line px-1">enabled</code> to <code className="rounded bg-line px-1">false</code> in <code className="rounded bg-line px-1">src/config/images.ts</code>, or use the Images switch on a plan.
         You can also point <code className="rounded bg-line px-1">publicPath</code> at a replacement directory. Full-resolution art, audio, and ripped client files are not in this repository.
       </p>

@@ -4,19 +4,21 @@ UmaChad Maker plans careers from JSON in this folder. The site and CI never down
 
 ## Version
 
-`0.1.0`, compiled 3 Dec 2026. Global server only. Counts are in `global/meta.json`.
+`0.1.1`, compiled 10 Dec 2026. Global server only. Counts are in `global/meta.json`.
 
-This is a starter subset, not the full roster. UmamusumeDB counted about 116 trainees and 267 support cards on Global as of 30 Nov 2026, and Mr. C.B. plus Twin Turbo arrived with Grandmasters on 1 Dec 2026. v0.1 keeps 25 trainees and 48 support cards chosen for spread (distance, style, dirt, and the December banner) and for effect strength at max level. Missing rows are omitted. They are not filled with guesses.
+This is a starter subset, not the full roster. UmamusumeDB counted about 116 trainees and 267 support cards on Global as of 30 Nov 2026, and Mr. C.B. plus Twin Turbo arrived with Grandmasters on 1 Dec 2026. v0.1 keeps 25 base trainees and 48 support cards chosen for spread (distance, style, dirt, and the December banner) and for effect strength at max level. v0.1.1 adds each of those trainees' other Global-released outfits as its own row. Missing rows are omitted. They are not filled with guesses.
 
 ## What is verified
 
-Checked against the GameTora public data files on 3 Dec 2026, with these spot checks:
+Checked against the GameTora public data files on 3 Dec 2026, and again for outfits, initial stats, and scenario banners on 10 Dec 2026, with these spot checks:
 
 - Special Week's URA goals match the GameTora objectives page: participate in the debut, 5th in Kisaragi Sho, 5th in the Japanese Derby, 3rd in Kikuka Sho, 3rd in Tenno Sho (Spring), 2nd in the Japan Cup, win Arima Kinen. Dates match the turn calendar (debut is Junior Late June, the Derby is Classic Late May, Tenno Sho Spring is Senior Late April).
 - Placement codes: 0 participate, 1 win, 2 second or better, 3 third or better, 5 fifth or better.
 - Scenario names, Global start dates, linked characters, and base stat caps for all five live scenarios. Grandmasters' Global date is 1 Dec 2026 in both GameTora and Game8. Uma Musume Hub's Grandmasters page still said "not available" when checked the same day; that page is stale. Game8's guide of 1 Dec 2026 and GameTora's `start_en` are the sources used here.
 - Racetrack names were checked by matching famous races to their venues (February Stakes at Tokyo, Arima Kinen at Nakayama, Kikuka Sho at Kyoto, Sapporo Kinen at Sapporo, and the same for the other JRA and NAR courses in `scripts/compile_dataset.py`).
-- Support-card numbers are the max-level effects from GameTora's public card file, using GameTora's own level interpolation. They are not retyped by hand.
+- Support-card numbers are the max-level effects from GameTora's public card file, using GameTora's own level interpolation. They are not retyped by hand. The stored keys include friendship bonus, mood effect, stat bonuses, training effectiveness, race bonus, fan bonus, initial stats, initial bond, hint levels, hint frequency, specialty priority, and failure protection, plus a few other effects the card file publishes (skill points, energy cost, wit friendship recovery). A card that does not have an effect omits that key. The planner shows n/a for an omitted key. It does not store a guessed zero.
+- Outfit variants use the same GameTora character-card row as the base trainee: aptitudes, unique skill, release date, and the epithet in `title_en_gl`. A card with no `release_en` is Japan-only and is not added. Career goals come from GameTora's `ura-objectives` file, which has one list per character id. Each outfit gets its own copy of that list. Where two outfits share a character id, the goal text matches. Aptitudes are still read from the outfit's own card, and they differ for some Global outfits (Vodka, Daiwa Scarlet, and Haru Urara in this set).
+- Scenario order in `scenarios.json` is URA Finale, Unity Cup, Trackblazer, Grand Concert, then Grandmasters. Scenario banners are the GameTora hero images at `https://media.gametora.com/umamusume/scenarios/hero/{id}.png`, resized to WebP. Project L'Arc and later scenarios have no Global start date in that file, so they are not included.
 
 ## What is unverified or interpreted
 

@@ -27,7 +27,7 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
       scenarioId,
       ownedIds: prefs.ownedIds,
       useOwnedOnly: prefs.useOwnedOnly,
-      allowBorrow: prefs.allowBorrow,
+      allowBorrow: true,
       pinnedIds: prefs.pinnedIds,
       excludedIds: prefs.excludedIds,
       disabledRaceIds: prefs.disabledRaceIds,
@@ -47,7 +47,8 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
   return (
     <div>
       <p className="text-sm text-ink/60">
-        <Link href={`/trainee/${character.id}`} className="text-turf underline-offset-4 hover:underline">{character.nameEn}</Link>
+        <Link href={`/trainee/${character.id}`} className="text-turf underline-offset-4 hover:underline">{character.nameEn.replace(/ \([^)]*\)$/, "")}</Link>
+        {character.titleEn ? <span className="text-ink/80"> · {character.titleEn}</span> : null}
         {" · "}{scenario.nameEn}
       </p>
       <h1 className="mt-1 font-display text-3xl leading-tight">Career plan</h1>
@@ -61,10 +62,6 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
           <label className="flex items-center gap-2">
             <input type="checkbox" checked={prefs.useOwnedOnly} onChange={(event) => update({ useOwnedOnly: event.target.checked })} />
             Owned cards only
-          </label>
-          <label className="flex items-center gap-2">
-            <input type="checkbox" checked={prefs.allowBorrow} onChange={(event) => update({ allowBorrow: event.target.checked })} />
-            Borrow one card
           </label>
           <label>
             Aptitude at least{" "}
@@ -82,7 +79,7 @@ export function PlanClient({ characterId, scenarioId }: { characterId: string; s
           </label>
           <Link href="/box" className="text-turf underline">Edit card box ({prefs.ownedIds.length})</Link>
         </div>
-        <p className="mt-2 text-ink/60">The last slot is the borrow slot. It stays labeled Borrow either way, and it fills with one recommended borrow when this is checked. Pins and exclusions update the plan immediately.</p>
+        <p className="mt-2 text-ink/60">The last slot is the borrow slot. With Owned cards only, it recommends one card outside your box. Pins and exclusions update the plan immediately.</p>
       </section>
 
       <div className="mt-8">

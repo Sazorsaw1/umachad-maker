@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "updated": "2026-12-03",
+  "version": "0.1.1",
+  "updated": "2026-12-10",
   "schemaVersion": 1,
   "supportCards": [
     {
@@ -59,6 +59,7 @@
         "friendshipBonus": 43,
         "motivationBonus": 40,
         "staminaBonus": 1,
+        "initialPower": 20,
         "initialBond": 25,
         "raceBonus": 10,
         "fanBonus": 15,
@@ -135,6 +136,7 @@
         "friendshipBonus": 37.5,
         "motivationBonus": 20,
         "trainingEffectiveness": 10,
+        "initialStamina": 30,
         "raceBonus": 5,
         "fanBonus": 15,
         "specialtyPriority": 55,
@@ -212,6 +214,7 @@
       "charId": 9004,
       "effects": {
         "trainingEffectiveness": 5,
+        "initialWit": 20,
         "initialBond": 25,
         "failureProtection": 37.5,
         "energyCostReduction": 26
@@ -287,7 +290,8 @@
         "initialBond": 20,
         "hintLevels": 3,
         "hintFrequency": 50,
-        "specialtyPriority": 60
+        "specialtyPriority": 60,
+        "initialStamina": 20
       },
       "hintSkillIds": [
         "200362",
@@ -362,6 +366,7 @@
         "friendshipBonus": 32,
         "powerBonus": 1,
         "trainingEffectiveness": 5,
+        "initialPower": 20,
         "initialBond": 20,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -401,6 +406,7 @@
         "friendshipBonus": 32,
         "speedBonus": 1,
         "trainingEffectiveness": 10,
+        "initialSpeed": 20,
         "initialBond": 30,
         "hintLevels": 2,
         "hintFrequency": 30,
@@ -437,6 +443,7 @@
       "effects": {
         "friendshipBonus": 35,
         "motivationBonus": 55,
+        "initialSpeed": 30,
         "initialBond": 25,
         "raceBonus": 5,
         "fanBonus": 15,
@@ -523,6 +530,7 @@
         "friendshipBonus": 35,
         "motivationBonus": 55,
         "gutsBonus": 1,
+        "initialGuts": 30,
         "initialBond": 40,
         "raceBonus": 5,
         "fanBonus": 15,
@@ -563,6 +571,7 @@
         "motivationBonus": 40,
         "powerBonus": 1,
         "trainingEffectiveness": 10,
+        "initialPower": 20,
         "initialBond": 25,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -641,6 +650,7 @@
         "motivationBonus": 30,
         "witBonus": 1,
         "trainingEffectiveness": 15,
+        "initialWit": 35,
         "raceBonus": 10,
         "fanBonus": 20,
         "specialtyPriority": 35,
@@ -684,7 +694,8 @@
         "fanBonus": 15,
         "hintLevels": 3,
         "hintFrequency": 50,
-        "specialtyPriority": 80
+        "specialtyPriority": 80,
+        "initialGuts": 20
       },
       "hintSkillIds": [
         "200732",
@@ -718,6 +729,7 @@
         "motivationBonus": 40,
         "speedBonus": 1,
         "trainingEffectiveness": 10,
+        "initialSpeed": 20,
         "initialBond": 40,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -757,6 +769,7 @@
         "friendshipBonus": 37.5,
         "staminaBonus": 1,
         "trainingEffectiveness": 15,
+        "initialStamina": 35,
         "initialBond": 30,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -793,6 +806,7 @@
         "friendshipBonus": 32,
         "motivationBonus": 30,
         "trainingEffectiveness": 15,
+        "initialGuts": 35,
         "raceBonus": 10,
         "fanBonus": 10,
         "specialtyPriority": 50,
@@ -825,6 +839,7 @@
         "friendshipBonus": 25,
         "speedBonus": 1,
         "trainingEffectiveness": 20,
+        "initialSpeed": 35,
         "initialBond": 30,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -861,6 +876,7 @@
       "charId": 9001,
       "effects": {
         "trainingEffectiveness": 10,
+        "initialSpeed": 30,
         "initialBond": 30,
         "failureProtection": 43,
         "energyCostReduction": 31.25
@@ -896,7 +912,8 @@
         "hintLevels": 3,
         "hintFrequency": 40,
         "specialtyPriority": 65,
-        "trainingEffectiveness": 5
+        "trainingEffectiveness": 5,
+        "initialGuts": 20
       },
       "hintSkillIds": [
         "200042",
@@ -974,6 +991,7 @@
         "motivationBonus": 55,
         "gutsBonus": 1,
         "trainingEffectiveness": 10,
+        "initialStamina": 20,
         "initialBond": 40,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -1013,6 +1031,7 @@
         "motivationBonus": 30,
         "gutsBonus": 1,
         "trainingEffectiveness": 5,
+        "initialGuts": 55,
         "raceBonus": 5,
         "fanBonus": 10,
         "specialtyPriority": 65
@@ -1091,6 +1110,7 @@
       "charId": 9006,
       "effects": {
         "trainingEffectiveness": 10,
+        "initialStamina": 30,
         "initialBond": 30,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -1125,6 +1145,7 @@
         "motivationBonus": 30,
         "staminaBonus": 1,
         "trainingEffectiveness": 10,
+        "initialStamina": 30,
         "initialBond": 25,
         "hintLevels": 3,
         "hintFrequency": 50,
@@ -1165,6 +1186,7 @@
       "effects": {
         "friendshipBonus": 48.5,
         "motivationBonus": 30,
+        "initialSpeed": 25,
         "raceBonus": 10,
         "fanBonus": 20,
         "specialtyPriority": 65,
@@ -1202,6 +1224,8 @@
       "charId": 9008,
       "effects": {
         "trainingEffectiveness": 10,
+        "initialSpeed": 30,
+        "initialGuts": 30,
         "initialBond": 30,
         "raceBonus": 5,
         "fanBonus": 10,
@@ -1277,6 +1301,7 @@
         "friendshipBonus": 43,
         "trainingEffectiveness": 10,
         "powerBonus": 1,
+        "initialPower": 30,
         "initialBond": 20,
         "hintLevels": 3,
         "hintFrequency": 50,
@@ -1314,6 +1339,7 @@
         "friendshipBonus": 37.5,
         "motivationBonus": 60,
         "staminaBonus": 1,
+        "initialPower": 30,
         "initialBond": 35,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -1392,6 +1418,7 @@
         "friendshipBonus": 35,
         "speedBonus": 1,
         "trainingEffectiveness": 5,
+        "initialSpeed": 20,
         "initialBond": 35,
         "raceBonus": 10,
         "fanBonus": 15,
@@ -1502,6 +1529,7 @@
         "friendshipBonus": 32,
         "gutsBonus": 1,
         "trainingEffectiveness": 10,
+        "initialGuts": 25,
         "initialBond": 40,
         "raceBonus": 10,
         "fanBonus": 20,
@@ -1536,6 +1564,7 @@
       "effects": {
         "friendshipBonus": 48.5,
         "staminaBonus": 2,
+        "initialStamina": 20,
         "initialBond": 25,
         "raceBonus": 10,
         "fanBonus": 15,
@@ -1638,6 +1667,7 @@
       "effects": {
         "friendshipBonus": 15,
         "motivationBonus": 20,
+        "initialGuts": 30,
         "initialBond": 20,
         "raceBonus": 5,
         "fanBonus": 10,
@@ -1760,6 +1790,7 @@
         "staminaBonus": 1,
         "powerBonus": 1,
         "trainingEffectiveness": 10,
+        "initialPower": 35,
         "initialBond": 20,
         "witFriendshipRecovery": 2
       },
