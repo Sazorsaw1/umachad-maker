@@ -56,6 +56,18 @@ This repo does not include full-resolution art, ripped client files, audio, trai
 
 Next.js (App Router), TypeScript, Tailwind, Zod, and Vitest. The data is static JSON. There is no backend.
 
+## AI pull request review
+
+Pull requests can get an automated [PR-Agent](https://github.com/the-pr-agent/pr-agent) review from Google Gemini. The workflow uses the free Gemini API tier only: `gemini/gemini-3.8-flash`, with fallback models turned off so it cannot switch to a paid default.
+
+Owner setup:
+
+1. In [Google AI Studio](https://aistudio.google.com/apikey), create an API key in a project that has no billing account.
+2. Add that key as the repository Actions secret `GEMINI_API_KEY`. Do not commit the key.
+3. Push a pull request, or comment `/review` on one. `/describe`, `/improve`, and `/ask` also work as comment commands. Auto review and auto describe run when a non-draft PR is opened, reopened, or marked ready. Auto improve stays off to save free quota.
+
+If `GEMINI_API_KEY` is missing, the PR-Agent job skips and logs that. The free tier may let Google use submitted code to improve its products. This repository is public.
+
 ## License
 
 The code is [MIT](LICENSE). That license does not cover the game's names or artwork, which stay with Cygames, Inc.
