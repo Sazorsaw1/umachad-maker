@@ -1,0 +1,12 @@
+# Free-tier Gemini only. Keep fallback_models empty so PR-Agent cannot
+# switch to its paid OpenAI defaults (gpt-6.1-sol / gpt-6-luna).
+[config]
+model = "gemini/gemini-3.8-flash"
+model_weak = "gemini/gemini-3.8-flash"
+fallback_models = []
+
+[github_action_config]
+auto_review = true
+auto_describe = true
+auto_improve = false
+pr_actions = ["opened", "reopened", "ready_for_review"]

@@ -1,0 +1,48 @@
+# Advisory AI review for pull requests via PR-Agent and Google Gemini.
+# Free-tier only: Gemini Flash, no fallback models, key from GEMINI_API_KEY.
+# Image pin: PR-Agent v0.51.0 (0.51.0-github_action).
+name: PR Agent
+
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  pr_agent_job:
+    name: PR Agent
+    if: >-
+      github.event.sender.type != 'Bot' &&
+      (
+        (github.event_name == 'pull_request' && github.event.pull_request.draft == false) ||
+        (github.event_name == 'issue_comment' && github.event.issue.pull_request)
+      )
+    runs-on: ubuntu-latest
+    env:
+      HAS_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY != '' }}
+    steps:
+      - name: Skip when GEMINI_API_KEY is missing
+        if: env.HAS_GEMINI_API_KEY != 'true'
+        run: |
+          echo "::notice::GEMINI_API_KEY is not set. Skipping PR-Agent so other CI is unaffected."
+          echo "Add a Google AI Studio API key from a project without billing as the repository Actions secret GEMINI_API_KEY, then reopen the PR or comment /review."
+
+      - name: PR Agent
+        if: env.HAS_GEMINI_API_KEY == 'true'
+        uses: docker://pragent/pr-agent@sha256:94c7134dc1d6addde4e3d62738d6076996e3cf0ef561fc5e15eb72d46667e2dd
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          config.model: "gemini/gemini-3.8-flash"
+          config.model_weak: "gemini/gemini-3.8-flash"
+          config.fallback_models: "[]"
+          GOOGLE_AI_STUDIO.GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          github_action_config.auto_review: "true"
+          github_action_config.auto_describe: "true"
+          github_action_config.auto_improve: "false"
+          github_action_config.pr_actions: '["opened", "reopened", "ready_for_review"]'
